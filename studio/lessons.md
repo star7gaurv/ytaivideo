@@ -1,0 +1,6 @@
+# Lessons learned (apply to all productions; newest first)
+- Never cite a past still showing the same camera angle as the new shot; the model copies it.
+- ScreenWeaver default reference-sheet templates say "3D Animated Film Previs"; replace with photorealistic wording for live-action productions.
+- Sheet templates differ by model (nano-banana-2 vs gpt-image-2.5-sunburst); add the period/setting line to every place sheet.
+- Draft cost scales with references: about 7 credits with 2, 9 with 3, 12 with 4-5, 19 with 7 (1 credit = $0.005).
+- Verify facts (clothing, architecture, history) before putting them in rules or prompts; unconfirmed claims stay labelled.

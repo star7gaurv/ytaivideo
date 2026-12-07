@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
 """Expand shots/scene-NN.md into the exact action texts ScreenWeaver receives.
 
-Usage: python3 -I tools/compile_prompts.py [--check] [scene numbers...]
+Usage: python3 -I tools/compile_prompts.py [--prod SLUG] [--check] [scene numbers...]
+  --prod   production folder under productions/ (default: maurya)
   --check  only validate (every handle known, every {{VO:...}} resolved), print counts.
 Output (default): prints  label<TAB>expanded text  for each shot of the given scenes.
 """
 import json, os, re, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_slug = "maurya"
+if "--prod" in sys.argv:
+    _i = sys.argv.index("--prod")
+    _slug = sys.argv[_i + 1]
+    del sys.argv[_i:_i + 2]
+ROOT = os.path.join(REPO, "productions", _slug)
 IDS = json.load(open(os.path.join(ROOT, "entities", "ids.json"), encoding="utf-8"))
 HANDLE = re.compile(r"@(characters|places|objects)\.([a-z0-9_]+)")
 VO = re.compile(r"\{\{VO:([^}]+)\}\}")

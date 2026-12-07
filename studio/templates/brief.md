@@ -1,0 +1,11 @@
+# Production brief: <title>   (slug: <slug>)
+- Niche / topic:
+- Audience and goal:
+- Length and aspect ratio:
+- Narration language and voice:
+- Tone and references:
+- Visual style (photoreal live-action / other):
+- Hook idea (first 15 s):
+- Packaging: title options, thumbnail concept:
+- ScreenWeaver project id:
+- Approved by owner: (date)
