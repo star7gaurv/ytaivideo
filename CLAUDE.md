@@ -3,6 +3,7 @@
 This repository is the single source of truth for the AI short film "Maurya: Rise and Fall", produced in ScreenWeaver (project id `ZV8ltFyMoY1z1myWrYu4`). Read this file first in every session, then `rules/`, then the scene you work on. Update the vault after every approval, correction or new ruling, and commit.
 
 ## Read order
+0. `rules/director-and-memory-protocol.md` - the director role and the vault update procedure.
 1. `rules/user-rulings.md` - the owner's rulings, quoted. These override everything else.
 2. `rules/prompt-rules.md` - how prompts are written and what went wrong before.
 3. `rules/workflow.md` - approval flow, credits, ScreenWeaver mechanics.
