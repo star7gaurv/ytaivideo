@@ -18,3 +18,7 @@ Newest first. Record every inconsistency found, every fix, every open item.
 - "unstitched draped cloth" claim withdrawn (unconfirmed). Checked 2026-12-07 against ScreenWeaver: it is removed from the rules, but the AMBHI description still contains "Dressed only in unstitched draped cloth of that ancient period". Not yet changed in ScreenWeaver.
 - Stone throne sheet regenerated as a low flat boulder matching the village.
 - Village description made "a little bit rich".
+
+## 2026-12-07 (prompts export)
+- prompts/sheets.md: 11 reference-sheet prompts exported verbatim. Remaining sheets (about 24) and shot panel prompts not yet exported.
+- Observed inconsistency: sheet templates differ in model (nano-banana-2 vs gpt-image-2.5-sunburst) and in photoreal wording; Template A lacks the period/ancient-India line that the lane and path sheets carry.
