@@ -6,7 +6,7 @@ This repository is the single source of truth for the AI short film "Maurya: Ris
 1. `rules/user-rulings.md` - the owner's rulings, quoted. These override everything else.
 2. `rules/prompt-rules.md` - how prompts are written and what went wrong before.
 3. `rules/workflow.md` - approval flow, credits, ScreenWeaver mechanics.
-4. `characters/`, `locations/`, `props.md` - canonical descriptions and ids.
+4. `characters/`, `locations/`, `props.md` - canonical notes; `entities/` - verbatim ScreenWeaver descriptions and `ids.json`; `story/` - the script (Hindi narration and dialogue, never edited); `shots/` - every shot prompt.
 5. `specs/scene-NN.json` (machine source) and `scenes/scene-NN.md` (generated, readable).
 6. `continuity-log.md` and `credits.md`.
 
@@ -25,3 +25,6 @@ This repository is the single source of truth for the AI short film "Maurya: Ris
 - Do not cite a past still that shows the same camera angle as the new shot; the model copies it.
 - Do not run `run_generations` with `maxCredits` before the estimate has been read.
 - Do not claim a fix was applied unless the tool result shows it.
+
+## Keep in sync
+- Any prompt, description or script change goes into the vault first (story/, shots/, entities/), then into ScreenWeaver, then `python3 -I tools/compile_prompts.py --check` and `python3 -I tools/lint.py specs/scene-04.json`, then commit.

@@ -3,6 +3,9 @@
 Newest first. Record every inconsistency found, every fix, every open item.
 
 ## 2026-12-07
+- Vault export: full script (story/), all 213 shot prompts (shots/), all 69 entity descriptions (entities/) copied from ScreenWeaver. Shot prompts are stored with handles and {{VO:...}} placeholders; `python3 -I tools/compile_prompts.py --check` validates them (213 shots, 0 errors).
+- Proposed AMBHI wording (awaiting owner approval): replace "Dressed only in unstitched draped cloth of that ancient period:" with "Dressed in the plain fine cotton clothing of that period:" and replace "No stitched coat, tunic or sherwani" with "No coat, tunic or sherwani". This removes the unconfirmed claim and keeps the exclusions.
+- Shot S24 text says the staff is in the LEFT hand (open fix, Scene 3).
 - Location plan approved: quarrel starts in the potter's lane (S39, S40); arrival and approach on the village path (S37, S41, S48); court at the tree (S38, S42-S47, S49-S58). S42 and S43 stay at the tree because the dialogue ("महाराज...") is spoken to the king. S49 stays at the tree because it follows the verdict. Dusk shots S59-S61 have no location sheet yet.
 - S37 originally blocked the path with children and the boulder: regenerated with an open path (approved).
 - S39 first draft reused the tree/boulder background: rejected; redone in the lane.
@@ -12,6 +15,6 @@ Newest first. Record every inconsistency found, every fix, every open item.
 - Headman's son keeps rendering older and plumper than ten (accepted so far; consistent across shots).
 
 ## 2026-12-06
-- "unstitched draped cloth" claim withdrawn (unconfirmed); removed from descriptions.
+- "unstitched draped cloth" claim withdrawn (unconfirmed). Checked 2026-12-07 against ScreenWeaver: it is removed from the rules, but the AMBHI description still contains "Dressed only in unstitched draped cloth of that ancient period". Not yet changed in ScreenWeaver.
 - Stone throne sheet regenerated as a low flat boulder matching the village.
 - Village description made "a little bit rich".

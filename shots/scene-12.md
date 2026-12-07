@@ -1,0 +1,33 @@
+# Scene 12 shot prompts
+
+Format as in [[scene-01]]. Source: [[../story/scene-12]].
+
+## S148 | extreme-long | crane | 9s
+A wide view of @places.pataliputra_city beside the meeting rivers. @characters.narrator (V.O., confident, informative): "{{VO:अब साम्राज्य पश्चिम में}}"
+
+## S149 | insert | none | 6s
+Hands divide a large map into provinces at @places.pataliputra_and_the_provinces. @characters.narrator keeps speaking
+
+## S150 | medium | none | 6s
+Officials sort palm-leaf records at @places.pataliputra_and_the_provinces. @characters.narrator (V.O.): "{{VO:इतने बड़े राज्य को}}"
+
+## S151 | medium-long | none | 6s
+Farmers bring grain to the treasury at @places.pataliputra_and_the_provinces. @characters.narrator keeps speaking
+
+## S152 | extreme-long | pan-follow | 6s
+Loaded carts travel long roads at @places.pataliputra_and_the_provinces. @characters.narrator keeps speaking
+
+## S153 | long | none | 9s
+Workers raise the bank of the lake at @places.sudarshana_lake. @characters.narrator keeps speaking
+
+## S154 | close-up | pan-right | 9s
+Light moves across the rock inscription of Junagadh beside @places.sudarshana_lake. @characters.narrator keeps speaking
+
+## S155 | medium-close-up | none | 10s
+A quiet informant whispers in a doorway at @places.pataliputra_and_the_provinces. @characters.narrator (V.O.): "{{VO:गुप्तचर दूर-दूर के}}"
+
+## S156 | insert | none | 12s
+A hand turns the leaves of the Arthashastra at @places.pataliputra_and_the_provinces. @characters.narrator keeps speaking
+
+## S157 | medium | none | 9s
+In 1905, a scholar unties an old palm-leaf manuscript in @places.manuscript_room_1905. @characters.narrator (V.O.): "{{VO:सदियों तक यह ग्रंथ}}"

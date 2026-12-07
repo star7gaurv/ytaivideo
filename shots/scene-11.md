@@ -1,0 +1,39 @@
+# Scene 11 shot prompts
+
+Format as in [[scene-01]]. Source: [[../story/scene-11]].
+
+## S136 | medium | none | 9s
+In a brief memory, the late conqueror's generals quarrel over a spread map near @places.north_western_frontier_and_pataliputra_court. @characters.narrator (V.O., steady, assured): "{{VO:पश्चिम से आने वाली}}"
+
+## S137 | long | camera-follow | 9s
+Years later, @characters.seleucus rides east at the head of his army toward the Indus at @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
+
+## S138 | extreme-long | none | 8s
+Across the river at @places.north_western_frontier_and_pataliputra_court, Greek bronze and red face Mauryan saffron and cream, war elephants looming behind the Mauryan lines. @characters.narrator keeps speaking
+
+## S139 | medium-long | none | 7s
+@characters.chandragupta stands before his lines at @places.north_western_frontier_and_pataliputra_court. @characters.narrator (V.O.): "{{VO:इधर चंद्रगुप्त सिंधु}}"
+
+## S140 | medium-long | none | 7s
+@characters.seleucus faces him from the far bank at @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
+
+## S141 | extreme-long | none | 6s
+The two armies clash in dust at @places.north_western_frontier_and_pataliputra_court, seen from afar. @characters.narrator (V.O.): "{{VO:दोनों शक्तियाँ टकराईं}}"
+
+## S142 | medium | none | 8s
+@characters.seleucus and a now mature @characters.chandragupta sit across a low table and seal a treaty at @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
+
+## S143 | extreme-long | pan-left | 7s
+A long line of elephants walks west from @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
+
+## S144 | medium-long | none | 7s
+In @places.pataliputra_court_and_streets, @characters.megasthenes bows before @characters.chandragupta. @characters.narrator (V.O.): "{{VO:आगे चलकर सेल्यूकस}}"
+
+## S145 | ots | none | 9s
+@characters.megasthenes sits by a window overlooking @places.pataliputra_city and writes. @characters.narrator keeps speaking
+
+## S146 | medium | dolly-in | 11s
+Calcutta, 1793: by candlelight in @places.calcutta_study, a scholar, William Jones, compares a Greek text with Sanskrit manuscripts. @characters.narrator keeps speaking
+
+## S147 | extreme-long | none | 7s
+@places.pataliputra_city spreads wide and calm in daylight. @characters.narrator keeps speaking

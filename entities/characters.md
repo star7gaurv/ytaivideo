@@ -1,0 +1,80 @@
+# Character descriptions (verbatim from ScreenWeaver)
+
+Exported 2026-12-07. The description is the text ScreenWeaver feeds into each character's reference-sheet prompt. Edit here first, then apply to ScreenWeaver. Handles map to ids in [[ids.json]]. `sheet: no` means no reference sheet image exists yet.
+
+## DHANANDA (`@characters.dhananda`, sheet: yes)
+King Dhananda of Magadha: a heavy-set man in his forties with a rounded face, long black curled hair, a thick upturned moustache, a small red forehead mark and a proud scornful expression. He wears a tall ornate golden crown with gems and a round golden halo plate behind it, a short sculpted gold breastplate with broad gold shoulder pieces, layered gold bead necklaces, gold armlets and wide gold wrist cuffs, a jewelled gold waist belt, and a deep red and gold brocade lower garment with a long gold-bordered front pleat. Bare midriff, bare feet.
+
+## NARRATOR (`@characters.narrator`, sheet: no)
+Voice-over storyteller only. Never appears on screen; do not draw this character. Deep, calm, clear Hindi narration.
+
+## CHANAKYA (`@characters.chanakya`, sheet: yes)
+Chanakya with hair tied: lean middle-aged Brahmin teacher of ancient India, sharp calm eyes, front and sides of the head shaved, a broad band of long dark hair from the top down into a neatly knotted tuft (shikha) at the back, plain coarse off-white cloth draped over the left shoulder, pleated lower garment, sandals, upright posture. He always holds his simple wooden staff in his RIGHT hand, arm bent, the staff reaching about chest height. Keep the staff hand, hair, drape and back posture exactly as in his reference sheet.
+
+## CHANAKYA LOOSE HAIR (`@characters.chanakya_loose_hair`, sheet: yes)
+Chanakya after the insult: exactly the same man as in his reference sheet, with the same face, shaved head, lean body, plain coarse off-white drape, sandals and wooden staff, which he always holds in his RIGHT hand. The only change: his long tuft (shikha), growing from the back of the crown, is now untied and hangs long, black and loose over one shoulder. The rest of the head stays shaved.
+
+## BOY CHANDRAGUPTA (`@characters.boy_chandragupta`, sheet: yes)
+Chandragupta as a village boy of about ten: lean, bright fearless eyes, shoulder-length dark hair, simple short cotton cloth, barefoot, upright regal posture.
+
+## POTTER'S SON (`@characters.potter_s_son`, sheet: yes)
+Potter's son: small village boy of about eight in ancient India (4th century BCE), thin build, short untidy black hair, large anxious eyes (tearful in his scene), clay-stained hands, patched undyed coarse cotton lower cloth reaching the knees, a faded earth-brown cotton cloth across one shoulder, barefoot. No ornaments.
+
+## HEADMAN'S SON (`@characters.headman_s_son`, sheet: yes)
+Headman's son: well-fed village boy of about ten in ancient India (4th century BCE), rounder face, black hair neatly tied in a top knot, proud expression, clean deep ochre dyed cotton lower cloth reaching the knees, a rust-red cotton shoulder cloth, one small gold ornament on a cord at the neck, simple leather sandals, proud folded arms in his scene.
+
+## GUARDIAN (`@characters.guardian`, sheet: yes)
+The guardian of the boy Chandragupta, a lean middle-aged village man of about forty-five in ancient India (4th century BCE): weathered kind face, short dark hair streaked with grey, a short greying beard, plain undyed coarse cotton lower cloth reaching the knees, a faded cotton cloth across one shoulder, simple leather sandals, work-worn hands, a modest dignified bearing.
+
+## CHANDRAGUPTA (`@characters.chandragupta`, sheet: yes)
+Chandragupta Maurya as a grown warrior and emperor: athletic, steady intelligent eyes, shoulder-length dark hair, short beard in later years, plain leather and cloth war dress, saffron and cream royal cloth and a simple gold circlet as emperor.
+
+## CHANDRAGUPTA ASCETIC (`@characters.chandragupta_ascetic`, sheet: no)
+The former emperor as a Jain ascetic: older, thin, serene face, shaven head, no ornaments, no weapon, humble bearing.
+
+## ALEXANDER (`@characters.alexander`, sheet: yes)
+Alexander: young Macedonian conqueror of about thirty, clean-shaven, wavy light brown hair, bronze cuirass, red cloak, intense restless gaze.
+
+## PORUS (`@characters.porus`, sheet: yes)
+King Porus: very tall powerful Indian king, thick moustache, topknot, ancient Indian armour and ornaments, dignified unbroken bearing.
+
+## AMBHI (`@characters.ambhi`, sheet: yes)
+King Ambhi of Taxila, 4th century BCE: a slim Indian ruler with a trimmed beard and a careful diplomatic smile. Dressed only in unstitched draped cloth of that ancient period: a fine cream cotton and muted ochre antariya (lower drape) with a cloth waist sash, a draped shawl over one shoulder, mostly bare chest and arms. A simple low wrapped cloth head-dress with a knot at the front. Heavy plain gold earrings, a broad gold necklace, armlets and bangles. Flat plain leather sandals. No stitched coat, tunic or sherwani, no tall plumed turban, no pearl strings on the head, no embroidered pointed shoes, nothing from medieval or Mughal fashion.
+
+> FLAG (2026-12-07): this description still contains "unstitched draped cloth" and "Dressed only in", a claim the owner ruled NOT confirmed (rules/user-rulings.md). Proposed wording is in continuity-log.md; not applied to ScreenWeaver.
+
+## SELEUCUS (`@characters.seleucus`, sheet: no)
+Seleucus: mature Macedonian general and king, strong build, short greying beard, bronze armour, deep red cloak, plain royal headband.
+
+## MEGASTHENES (`@characters.megasthenes`, sheet: no)
+Megasthenes: Greek envoy of middle age, short beard, draped Greek tunic and cloak, writing tablet and reed pen, observant eyes.
+
+## BHADRABAHU (`@characters.bhadrabahu`, sheet: no)
+Bhadrabahu: elderly Jain monk, shaven head, thin frame, serene compassionate face, austere monastic appearance shown modestly.
+
+## BINDUSARA (`@characters.bindusara`, sheet: no)
+Bindusara: second Mauryan emperor, young to middle-aged, composed face, trimmed beard, saffron and cream royal cloth, gold circlet.
+
+## ASHOKA (`@characters.ashoka`, sheet: yes)
+Ashoka before and during Kalinga: strong broad-shouldered warrior prince, hard eyes, dark hair and moustache, war armour and royal ornaments, a sword always near.
+
+## ASHOKA AFTER KALINGA (`@characters.ashoka_after_kalinga`, sheet: no)
+Ashoka after the Kalinga war: the same strong face, now calm and humbled, simple undyed cloth, no crown or armour, minimal ornament, gentle downcast eyes.
+
+## MAHENDRA (`@characters.mahendra`, sheet: no)
+Mahendra: young Buddhist monk, shaven head, plain ochre robe, calm gentle face.
+
+## SANGHAMITRA (`@characters.sanghamitra`, sheet: no)
+Sanghamitra: young Buddhist nun, shaven head, plain ochre robe covering the body, serene determined face, holds a young sapling with care.
+
+## BRIHADRATHA (`@characters.brihadratha`, sheet: no)
+Brihadratha: last Mauryan emperor, soft tired face, faded royal cloth, crown that sits heavily.
+
+## PUSHYAMITRA (`@characters.pushyamitra`, sheet: no)
+Pushyamitra Shunga: stern army commander, lean hard face, thick moustache, practical dark armour, sword at the hip.
+
+## VILLAGE MOTHER (`@characters.village_mother`, sheet: no)
+A village woman of ancient India, about thirty, warm tired face, simple earth-toned cotton drape, hair tied back, a few plain bangles.
+
+## HUNGRY CHILD (`@characters.hungry_child`, sheet: no)
+A village boy of about six, tousled hair, simple short cotton cloth, expressive eyes.
