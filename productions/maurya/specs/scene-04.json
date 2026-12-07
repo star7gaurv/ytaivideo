@@ -2,33 +2,400 @@
   "scene": 4,
   "title": "Village and Chandragupta",
   "project_id": "ZV8ltFyMoY1z1myWrYu4",
-  "locations": ["path", "tree", "lane", "dusk-village"],
-  "forbidden_terms": ["unstitched", "draped cloth"],
+  "locations": [
+    "path",
+    "tree",
+    "lane",
+    "dusk-village"
+  ],
+  "forbidden_terms": [
+    "unstitched",
+    "draped cloth"
+  ],
   "shots": [
-    {"id": "S37", "shot_id": "9c0fb26c-6204-4bef-901f-aac4ebce99a1", "location": "path", "shot_value": "long", "camera": "dolly-in, from the village entrance along the open path", "characters": ["chanakya"], "background_characters": ["boy-chandragupta", "headmans-son", "potters-son"], "looks": {"chanakya": "toward the tree"}, "staff_hand": "right", "status": "approved", "panel_media": "abac0d74-03c2-4e6e-acb2-5afa9745c219-0", "duration_s": 7},
-    {"id": "S38", "shot_id": "2902d2ea-d93a-45bd-816c-0bcb8c22dc24", "location": "tree", "shot_value": "medium-long", "camera": "eye level, static, path side looking toward the tree", "characters": ["boy-chandragupta"], "looks": {}, "status": "approved", "panel_media": "8644ca88-69b4-467b-9959-30cded636435-0", "duration_s": 6},
-    {"id": "S39", "shot_id": "713ec4c7-2cb0-4da0-8ca0-f886d0491856", "location": "lane", "shot_value": "medium", "camera": "eye level two-shot, static", "characters": ["potters-son", "headmans-son"], "looks": {"potters-son": "toward headmans-son (frame left)"}, "status": "approved", "panel_media": "785699c4-a5c8-4b01-bcc6-2f9290f19074-0", "duration_s": 5},
-    {"id": "S40", "shot_id": "7584b328-eb0b-43fb-ac9d-b131da1cd5a8", "location": "lane", "shot_value": "medium-close-up", "camera": "eye level, static", "characters": ["headmans-son"], "looks": {"headmans-son": "frame right"}, "status": "approved", "panel_media": "d6d1d686-0640-446d-baeb-cc45d937dec7-0", "duration_s": 5},
-    {"id": "S41", "shot_id": "04a2c855-88ee-4043-a658-2981dab93afa", "location": "path", "shot_value": "medium-long", "camera": "low, side-on to the path, strict profile", "characters": ["chanakya"], "looks": {"chanakya": "frame right"}, "staff_hand": "right", "status": "approved", "panel_media": "cc427199-d059-4f04-bb91-612bdd7e595d-0", "duration_s": 8},
-    {"id": "S42", "shot_id": "622bbb8d-c277-4193-832d-99a868b6df64", "location": "tree", "shot_value": "medium-close-up", "camera": "eye level, static", "characters": ["potters-son"], "looks": {"potters-son": "frame left"}, "status": "approved", "panel_media": "e9946921-2558-4a57-8269-55012e45e498-0", "duration_s": 4},
-    {"id": "S43", "shot_id": "d57bd4a9-3962-4fe8-80b0-cb6c7071c401", "location": "tree", "shot_value": "medium-close-up", "camera": "eye level, very slightly low, static", "characters": ["headmans-son"], "looks": {"headmans-son": "frame right"}, "status": "approved", "panel_media": "9e3d2217-4346-4cf3-9e83-a2fbeb4107f3-0", "duration_s": 4},
-    {"id": "S44", "shot_id": "0ffb4239-a9c3-4c19-8d55-6866f85be804", "location": "tree", "shot_value": "medium", "camera": "eye level, slightly from the side, static", "characters": ["boy-chandragupta"], "background_characters": ["headmans-son", "potters-son"], "looks": {"boy-chandragupta": "from cart toward headmans-son"}, "status": "approved", "panel_media": "94befd9c-e65e-4efa-88e7-f5325e189f3c-0", "duration_s": 3},
-    {"id": "S45", "shot_id": "b5cfd672-8254-49dc-8f01-35952c00686f", "location": "tree", "shot_value": "close-up", "camera": "eye level, very slightly low, static", "characters": ["boy-chandragupta"], "looks": {"boy-chandragupta": "frame left"}, "status": "approved", "panel_media": "376c0b17-2fc7-48aa-add0-95cb52514a28-0", "duration_s": 8},
-    {"id": "S46", "shot_id": "051d015c-727c-43ed-974f-1cd607c5e01c", "location": "tree", "shot_value": "close-up", "camera": "eye level, static, three-quarter view", "characters": ["chanakya"], "looks": {"chanakya": "frame right"}, "status": "draft-shown", "draft_media": "bd7c18f3-12eb-475b-a385-44226e75164d-0", "notes": "expression reads serious more than surprised"},
-    {"id": "S47", "shot_id": "47f79d8f-a364-4d61-b014-2661ad78bfde", "location": "tree", "shot_value": "medium", "camera": "eye level, static", "characters": ["boy-chandragupta"], "looks": {"boy-chandragupta": "frame left"}, "status": "pending"},
-    {"id": "S48", "shot_id": "be6193a2-7320-4ebc-803a-8cd40425e594", "location": "path", "shot_value": "long", "camera": "follows from behind, slightly left", "characters": ["chanakya"], "background_characters": ["boy-chandragupta"], "looks": {}, "staff_hand": "right", "status": "pending", "duration_s": 8},
-    {"id": "S49", "shot_id": "949b9323-02a2-4dfd-9422-33742b7fc2aa", "location": "tree", "shot_value": "medium", "camera": "eye level, static", "characters": ["headmans-son"], "background_characters": ["potters-son"], "looks": {}, "status": "pending", "duration_s": 3},
-    {"id": "S50", "shot_id": "9800cad4-cf54-4a4c-b4ec-d4c92cf95c07", "location": "tree", "shot_value": "medium-long", "camera": "eye level, static, Chanakya seen from behind", "characters": ["chanakya"], "background_characters": ["boy-chandragupta"], "looks": {}, "staff_hand": "right", "notes": "left hand open palm-up for alms; owner has not confirmed", "status": "pending"},
-    {"id": "S51", "shot_id": "dc39a160-0b5c-4577-9322-05a915bf4b2d", "location": "tree", "shot_value": "medium", "camera": "eye level, static", "characters": [], "background_characters": ["boy-chandragupta"], "looks": {}, "notes": "unnamed laughing village children in the foreground", "status": "pending"},
-    {"id": "S52", "shot_id": "a56ef640-3d92-4e2d-9cde-fb28a3da002b", "location": "tree", "shot_value": "medium-close-up", "camera": "eye level, static", "characters": ["boy-chandragupta"], "looks": {}, "status": "pending"},
-    {"id": "S53", "shot_id": "966d18f4-4955-46fa-a3bd-bb321fb9b3f4", "location": "tree", "shot_value": "long", "camera": "eye level, static", "characters": ["boy-chandragupta", "chanakya"], "looks": {"boy-chandragupta": "toward the cows, frame right"}, "staff_hand": "right", "status": "pending"},
-    {"id": "S54", "shot_id": "dd9d0957-84fe-4bb4-bcb2-54e330dc1056", "location": "tree", "shot_value": "close-up", "camera": "eye level, static, three-quarter view", "characters": ["chanakya"], "looks": {}, "status": "pending"},
-    {"id": "S55", "shot_id": "8673dd0e-048b-4ea2-915c-804c8fbf7729", "location": "tree", "shot_value": "over-the-shoulder", "camera": "over Chanakya's shoulder at the boy", "characters": ["boy-chandragupta"], "background_characters": ["chanakya"], "looks": {}, "status": "pending"},
-    {"id": "S56", "shot_id": "b4415324-6a56-4671-8796-498b0d65e078", "location": "tree", "shot_value": "medium-long", "camera": "slight low angle, slow dolly-in", "characters": ["boy-chandragupta"], "looks": {}, "status": "pending"},
-    {"id": "S57", "shot_id": "158363af-f947-466e-a02e-5ecd890ada9f", "location": "tree", "shot_value": "close-up", "camera": "eye level, static, three-quarter view; late-afternoon light", "characters": ["chanakya"], "looks": {}, "staff_hand": "right", "status": "pending"},
-    {"id": "S58", "shot_id": "8ac8b26f-962f-41f6-b005-af9f67fe95c3", "location": "tree", "shot_value": "long", "camera": "seen from Chanakya's side; late-afternoon light, long shadows", "characters": ["boy-chandragupta"], "background_characters": ["chanakya"], "looks": {}, "staff_hand": "right", "status": "pending"},
-    {"id": "S59", "shot_id": "4063c610-82c5-459e-92dc-2659b56c7167", "location": "dusk-village", "shot_value": "medium", "camera": "eye level two-shot, side-on, static; dusk", "characters": ["chanakya", "guardian"], "looks": {}, "staff_hand": "right", "status": "pending", "duration_s": 12, "notes": "no dusk location sheet yet; boy not in frame"},
-    {"id": "S60", "shot_id": "29ab586b-b244-48f8-9a87-cbf587d0e5ee", "location": "dusk-village", "shot_value": null, "camera": null, "characters": ["boy-chandragupta"], "looks": {}, "status": "pending", "notes": "details to fill from the shot prompt"},
-    {"id": "S61", "shot_id": "b1744e2e-e781-4d4a-bc8e-3215b7935c7e", "location": "dusk-village", "shot_value": null, "camera": null, "characters": [], "looks": {}, "status": "pending", "notes": "details to fill from the shot prompt"}
+    {
+      "id": "S37",
+      "shot_id": "9c0fb26c-6204-4bef-901f-aac4ebce99a1",
+      "location": "path",
+      "shot_value": "long",
+      "camera": "dolly-in, from the village entrance along the open path",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [
+        "boy-chandragupta",
+        "headmans-son",
+        "potters-son"
+      ],
+      "looks": {
+        "chanakya": "toward the tree"
+      },
+      "staff_hand": "right",
+      "status": "approved",
+      "panel_media": "abac0d74-03c2-4e6e-acb2-5afa9745c219-0",
+      "duration_s": 7
+    },
+    {
+      "id": "S38",
+      "shot_id": "2902d2ea-d93a-45bd-816c-0bcb8c22dc24",
+      "location": "tree",
+      "shot_value": "medium-long",
+      "camera": "eye level, static, path side looking toward the tree",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "status": "approved",
+      "panel_media": "8644ca88-69b4-467b-9959-30cded636435-0",
+      "duration_s": 6
+    },
+    {
+      "id": "S39",
+      "shot_id": "713ec4c7-2cb0-4da0-8ca0-f886d0491856",
+      "location": "lane",
+      "shot_value": "medium",
+      "camera": "eye level two-shot, static",
+      "characters": [
+        "potters-son",
+        "headmans-son"
+      ],
+      "looks": {
+        "potters-son": "toward headmans-son (frame left)"
+      },
+      "status": "approved",
+      "panel_media": "785699c4-a5c8-4b01-bcc6-2f9290f19074-0",
+      "duration_s": 5
+    },
+    {
+      "id": "S40",
+      "shot_id": "7584b328-eb0b-43fb-ac9d-b131da1cd5a8",
+      "location": "lane",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, static",
+      "characters": [
+        "headmans-son"
+      ],
+      "looks": {
+        "headmans-son": "frame right"
+      },
+      "status": "approved",
+      "panel_media": "d6d1d686-0640-446d-baeb-cc45d937dec7-0",
+      "duration_s": 5
+    },
+    {
+      "id": "S41",
+      "shot_id": "04a2c855-88ee-4043-a658-2981dab93afa",
+      "location": "path",
+      "shot_value": "medium-long",
+      "camera": "low, side-on to the path, strict profile",
+      "characters": [
+        "chanakya"
+      ],
+      "looks": {
+        "chanakya": "frame right"
+      },
+      "staff_hand": "right",
+      "status": "approved",
+      "panel_media": "cc427199-d059-4f04-bb91-612bdd7e595d-0",
+      "duration_s": 8
+    },
+    {
+      "id": "S42",
+      "shot_id": "622bbb8d-c277-4193-832d-99a868b6df64",
+      "location": "tree",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, static",
+      "characters": [
+        "potters-son"
+      ],
+      "looks": {
+        "potters-son": "frame left"
+      },
+      "status": "approved",
+      "panel_media": "e9946921-2558-4a57-8269-55012e45e498-0",
+      "duration_s": 4
+    },
+    {
+      "id": "S43",
+      "shot_id": "d57bd4a9-3962-4fe8-80b0-cb6c7071c401",
+      "location": "tree",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, very slightly low, static",
+      "characters": [
+        "headmans-son"
+      ],
+      "looks": {
+        "headmans-son": "frame right"
+      },
+      "status": "approved",
+      "panel_media": "9e3d2217-4346-4cf3-9e83-a2fbeb4107f3-0",
+      "duration_s": 4
+    },
+    {
+      "id": "S44",
+      "shot_id": "0ffb4239-a9c3-4c19-8d55-6866f85be804",
+      "location": "tree",
+      "shot_value": "medium",
+      "camera": "eye level, slightly from the side, static",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [
+        "headmans-son",
+        "potters-son"
+      ],
+      "looks": {
+        "boy-chandragupta": "from cart toward headmans-son"
+      },
+      "status": "approved",
+      "panel_media": "94befd9c-e65e-4efa-88e7-f5325e189f3c-0",
+      "duration_s": 3
+    },
+    {
+      "id": "S45",
+      "shot_id": "b5cfd672-8254-49dc-8f01-35952c00686f",
+      "location": "tree",
+      "shot_value": "close-up",
+      "camera": "eye level, very slightly low, static",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {
+        "boy-chandragupta": "frame left"
+      },
+      "status": "approved",
+      "panel_media": "376c0b17-2fc7-48aa-add0-95cb52514a28-0",
+      "duration_s": 8
+    },
+    {
+      "id": "S46",
+      "shot_id": "051d015c-727c-43ed-974f-1cd607c5e01c",
+      "location": "tree",
+      "shot_value": "close-up",
+      "camera": "eye level, static, three-quarter view",
+      "characters": [
+        "chanakya"
+      ],
+      "looks": {
+        "chanakya": "frame right"
+      },
+      "status": "applied",
+      "draft_media": "bd7c18f3-12eb-475b-a385-44226e75164d-0",
+      "notes": "expression reads serious more than surprised"
+    },
+    {
+      "id": "S47",
+      "shot_id": "47f79d8f-a364-4d61-b014-2661ad78bfde",
+      "location": "tree",
+      "shot_value": "medium",
+      "camera": "eye level, static",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {
+        "boy-chandragupta": "frame left"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "S48",
+      "shot_id": "be6193a2-7320-4ebc-803a-8cd40425e594",
+      "location": "path",
+      "shot_value": "long",
+      "camera": "follows from behind, slightly left",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "staff_hand": "right",
+      "status": "pending",
+      "duration_s": 8
+    },
+    {
+      "id": "S49",
+      "shot_id": "949b9323-02a2-4dfd-9422-33742b7fc2aa",
+      "location": "tree",
+      "shot_value": "medium",
+      "camera": "eye level, static",
+      "characters": [
+        "headmans-son"
+      ],
+      "background_characters": [
+        "potters-son"
+      ],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S50",
+      "shot_id": "9800cad4-cf54-4a4c-b4ec-d4c92cf95c07",
+      "location": "tree",
+      "shot_value": "medium-long",
+      "camera": "eye level, static, Chanakya seen from behind",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "staff_hand": "right",
+      "notes": "left hand open palm-up for alms; owner has not confirmed",
+      "status": "pending"
+    },
+    {
+      "id": "S51",
+      "shot_id": "dc39a160-0b5c-4577-9322-05a915bf4b2d",
+      "location": "tree",
+      "shot_value": "medium",
+      "camera": "eye level, static",
+      "characters": [],
+      "background_characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "notes": "unnamed laughing village children in the foreground",
+      "status": "pending"
+    },
+    {
+      "id": "S52",
+      "shot_id": "a56ef640-3d92-4e2d-9cde-fb28a3da002b",
+      "location": "tree",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, static",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "status": "pending"
+    },
+    {
+      "id": "S53",
+      "shot_id": "966d18f4-4955-46fa-a3bd-bb321fb9b3f4",
+      "location": "tree",
+      "shot_value": "long",
+      "camera": "eye level, static",
+      "characters": [
+        "boy-chandragupta",
+        "chanakya"
+      ],
+      "looks": {
+        "boy-chandragupta": "toward the cows, frame right"
+      },
+      "staff_hand": "right",
+      "status": "pending"
+    },
+    {
+      "id": "S54",
+      "shot_id": "dd9d0957-84fe-4bb4-bcb2-54e330dc1056",
+      "location": "tree",
+      "shot_value": "close-up",
+      "camera": "eye level, static, three-quarter view",
+      "characters": [
+        "chanakya"
+      ],
+      "looks": {},
+      "status": "pending"
+    },
+    {
+      "id": "S55",
+      "shot_id": "8673dd0e-048b-4ea2-915c-804c8fbf7729",
+      "location": "tree",
+      "shot_value": "over-the-shoulder",
+      "camera": "over Chanakya's shoulder at the boy",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [
+        "chanakya"
+      ],
+      "looks": {},
+      "status": "pending"
+    },
+    {
+      "id": "S56",
+      "shot_id": "b4415324-6a56-4671-8796-498b0d65e078",
+      "location": "tree",
+      "shot_value": "medium-long",
+      "camera": "slight low angle, slow dolly-in",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "status": "pending"
+    },
+    {
+      "id": "S57",
+      "shot_id": "158363af-f947-466e-a02e-5ecd890ada9f",
+      "location": "tree",
+      "shot_value": "close-up",
+      "camera": "eye level, static, three-quarter view; late-afternoon light",
+      "characters": [
+        "chanakya"
+      ],
+      "looks": {},
+      "staff_hand": "right",
+      "status": "pending"
+    },
+    {
+      "id": "S58",
+      "shot_id": "8ac8b26f-962f-41f6-b005-af9f67fe95c3",
+      "location": "tree",
+      "shot_value": "long",
+      "camera": "seen from Chanakya's side; late-afternoon light, long shadows",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [
+        "chanakya"
+      ],
+      "looks": {},
+      "staff_hand": "right",
+      "status": "pending"
+    },
+    {
+      "id": "S59",
+      "shot_id": "4063c610-82c5-459e-92dc-2659b56c7167",
+      "location": "dusk-village",
+      "shot_value": "medium",
+      "camera": "eye level two-shot, side-on, static; dusk",
+      "characters": [
+        "chanakya",
+        "guardian"
+      ],
+      "looks": {},
+      "staff_hand": "right",
+      "status": "pending",
+      "duration_s": 12,
+      "notes": "no dusk location sheet yet; boy not in frame"
+    },
+    {
+      "id": "S60",
+      "shot_id": "29ab586b-b244-48f8-9a87-cbf587d0e5ee",
+      "location": "dusk-village",
+      "shot_value": null,
+      "camera": null,
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "status": "pending",
+      "notes": "details to fill from the shot prompt"
+    },
+    {
+      "id": "S61",
+      "shot_id": "b1744e2e-e781-4d4a-bc8e-3215b7935c7e",
+      "location": "dusk-village",
+      "shot_value": null,
+      "camera": null,
+      "characters": [],
+      "looks": {},
+      "status": "pending",
+      "notes": "details to fill from the shot prompt"
+    }
   ]
 }

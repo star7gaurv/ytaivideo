@@ -22,3 +22,7 @@ Newest first. Record every inconsistency found, every fix, every open item.
 ## 2026-12-07 (prompts export)
 - prompts/sheets.md: 11 reference-sheet prompts exported verbatim. Remaining sheets (about 24) and shot panel prompts not yet exported.
 - Observed inconsistency: sheet templates differ in model (nano-banana-2 vs gpt-image-2.5-sunburst) and in photoreal wording; Template A lacks the period/ancient-India line that the lane and path sheets carry.
+
+## 2026-12-07 (S46)
+- S46 approved by owner ("yes") and applied to the shot (draft media bd7c18f3-12eb-475b-a385-44226e75164d-0, Chanakya close-up, serious/attentive, loose tuft, looking frame right). Tool result confirmed the panel was set.
+- Owner: channel not created yet; channel name, niche, audience and standard length to be filled in later (studio Context).
