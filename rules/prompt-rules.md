@@ -1,0 +1,27 @@
+# Prompt rules (learned from S37-S46)
+
+Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all location, camera or crowd problems, never character faces. The rules below target exactly those.
+
+## Structure (fixed order)
+1. Style prefix: "One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE), 35mm lens, subtle film grain, natural skin and cloth texture, warm afternoon light, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame, no text, captions, watermark or border. The narrator never appears."
+2. Identity line: "Every named character appears exactly once and matches his reference sheet in face, hair and clothing; never copy reference-sheet backgrounds or extra views."
+3. LOCATION line with the place reference (a sheet or place element), plus an explicit camera position.
+4. CHARACTER lines, each with its sheet token and 5-8 words of visible description (age, hair, cloth colours).
+5. SHOT line: shot size, angle, movement, ONE action, screen direction (who looks left or right), foreground and background.
+6. Negatives: who is NOT in the frame.
+
+## Rules
+- Never cite a past still that has the same camera. The model copies composition (S41 first draft was a copy of S37). If a past still is cited, label it "LOOK ONLY, do not copy its composition, camera or people" and prefer a place sheet instead.
+- Identity comes from character sheets. Place comes from place sheets. Past stills only for costume and light.
+- Reference budget: cost grows with references. Observed estimates: 2 refs ~7 credits, 3 refs ~9, 4-5 refs ~12, 7 refs ~19. Use at most 4.
+- One named character per close-up.
+- Always state screen direction. Standing convention for the tree scene: headman's son frame left of the boulder, potter's son frame right, Chanakya at the left edge; in dialogue cut-aways the potter's son looks left, the headman's son looks right, the boy king looks left (to the headman's son) when speaking.
+- Give ages and proportions explicitly. The headman's son drifts older and plumper than "about ten"; say "child of about ten, rounder face, not a heavy or adult face".
+- Costume colour rule: only the headman's son wears rust-red/ochre and gold; every other child wears undyed cream, pale grey or earth-brown, no gold.
+- Boulder: one low, flat-topped, weathered grey-brown boulder, only waist high to a child, at the foot of the tree.
+- The path must be shown open and visible whenever Chanakya arrives or walks.
+- Different shots at the same location need different camera positions.
+- Default sheet templates of ScreenWeaver say "3D previs". Replace them with the photorealistic live-action wording before generating a sheet (done for GUARDIAN; other sheets not yet checked).
+
+## Cost per image (observed)
+Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on references; 19 with seven references.

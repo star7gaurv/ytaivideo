@@ -1,0 +1,17 @@
+# Continuity log
+
+Newest first. Record every inconsistency found, every fix, every open item.
+
+## 2026-12-07
+- Location plan approved: quarrel starts in the potter's lane (S39, S40); arrival and approach on the village path (S37, S41, S48); court at the tree (S38, S42-S47, S49-S58). S42 and S43 stay at the tree because the dialogue ("महाराज...") is spoken to the king. S49 stays at the tree because it follows the verdict. Dusk shots S59-S61 have no location sheet yet.
+- S37 originally blocked the path with children and the boulder: regenerated with an open path (approved).
+- S39 first draft reused the tree/boulder background: rejected; redone in the lane.
+- S41 first draft copied S37's camera: rejected; redone side-on and low.
+- All S38-S61 prompts were rewritten by location; S38-S58 had the old S37 still as a look reference (low impact; replace with place sheets when regenerated).
+- Open: S46 expression (serious, not surprised); S50 left-hand alms gesture unconfirmed; S22 and S24 (staff in left hand) and S27 (crown lacks round plate) unfixed from Scene 3; court sheet is outdated (small plain throne, no lions); Ambhi's description still says "no stitched coat, tunic or sherwani"; other sheets may still carry the "3D previs" wording.
+- Headman's son keeps rendering older and plumper than ten (accepted so far; consistent across shots).
+
+## 2026-12-06
+- "unstitched draped cloth" claim withdrawn (unconfirmed); removed from descriptions.
+- Stone throne sheet regenerated as a low flat boulder matching the village.
+- Village description made "a little bit rich".

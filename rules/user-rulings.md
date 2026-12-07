@@ -1,0 +1,31 @@
+# User rulings (Gaurav) - verbatim where quoted
+
+Newest rulings go at the bottom. Each is binding until the owner changes it.
+
+## Process
+- "always show here before maing or adding anything in screenweaver."
+- "mention here first do not change anything in screenweaver till i approv"
+- "geneate it and show me. change in sceenweaver after my approval"
+- "first you generate image here. if i like it i will approve"
+- "if you see any such inconsistency you must tell me"
+- "if any change is needed anywhere in the prompt aor refence to maintain the consistency, you will take care of that too"
+- "answer me to thae point always till i ask you to detail out"
+- Standing approval for free edits: prompts, descriptions, narrator links, framing, camera. Report afterwards. Credits still need approval; a direct "generate" or "fix" counts as approval for one generation, with credits disclosed.
+- 2026-12-07: "yes all approved" for the Scene 4 location plan: two new places (village lane, village path), S37 regenerated with a clear path, S39 regenerated in the potter's lane, and prompts S38-S61 rewritten by location.
+
+## Content
+- Visuals must be cinema-realistic live action, not animated, 3D or previs; historically sensible; strong continuity between shots.
+- Hindi ONLY for narration and dialogue. English for everything else. Hindi narration and dialogue stay unchanged; nothing is deleted.
+- No untrue information. Label uncertain or traditional items. "this fact is not confirmed so that we cannot stick to it" (about "unstitched draped cloth"). It must not be used as a rule, in descriptions or in prompts.
+- The narrator is never on screen; narration is never written on the image.
+- Chanakya: staff in the RIGHT hand everywhere. Tuft tied until the insult, then loose. Soldiers and Chanakya's back posture follow the reference sheets.
+- Settings must look rich or advanced, not poor. Village: "a bit rich not too much just little bit".
+- S37: Chanakya "watching children a little far away in within the group".
+- 2026-12-07 (S39 rejected): the quarrel must happen in a different place in the village with the same look, not the same background as the boulder scene. Also (S37): the path he is walking must be clearly visible, not blocked.
+- 2026-12-07: "these kind of improvements i was expecting from you to improve in every prompt input fields" - check location, camera, direction and references in every prompt, unasked.
+
+## Story elements
+- Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
+
+## Style of replies
+- Formal, direct, corporate tone; dense, structured outputs. English.
