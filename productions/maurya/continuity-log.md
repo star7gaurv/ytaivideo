@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: S82 applied; hut interior shots S81-S85 complete. Next: correct the hut exterior sheet before S79, S80.
+
 - 2026-12-08: S83-S85 applied (hearth side in S85 and the S84 kiss-like pose accepted). S82 redone with one hand only; awaiting approval.
 
 - 2026-12-08 (S82-S85 drafts, awaiting approval): WARNING S82 a stray second hand at the top-left edge; S85 hearth is on frame left (right in S81, S84). Minor: S84 lips touch the fingers, can read as a kiss rather than blowing.

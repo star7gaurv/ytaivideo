@@ -77,8 +77,9 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
-      "duration_s": 3
+      "status": "approved",
+      "duration_s": 3,
+      "panel_media": "25021e55-5176-4ebb-a715-761b7748651b-0"
     },
     {
       "id": "S83",
