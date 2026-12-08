@@ -61,6 +61,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (bruise side): "Fix S77, S78" - one edit each approved to move the bruise to the RIGHT cheek; not yet approved for the shots.
 
+- 2026-12-08 (bruise side): "Apply and retry S78" - S77 edit approved and applied; one removal-only edit of S78 approved, not yet approved for the shot.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: S77 applied (bruise on RIGHT cheek). S78 retouch removed bruise and cut; awaiting approval.
+
 - 2026-12-08: S77 bruise edit moved it to the RIGHT cheek (spreads onto the side of the nose); S78 edit returned the image unchanged. Both open.
 
 - 2026-12-08: BLOCKER, open (owner decision): bruise side differs between scenes. S77, S78 (approved) show it on his LEFT cheek; S80, S86, S90 on his RIGHT. The "S87 draft 1 is wrong" finding compared Scene 7 only; draft 1 matches Scene 6.

@@ -9,5 +9,5 @@ Generated from the spec file. Edit the JSON, not this file.
 | S74 | approach-road | medium | handheld, shoulder height among the shields |  | approved | 607a8aa5-a0df-481e-b3b3-b588607d2e2b-0 |
 | S75 | approach-road | long | low, facing back down the road away from the city |  | approved | fef221f0-757e-40bb-b62d-8000821e0e74-0 |
 | S76 | approach-road | medium-close-up | eye level, static; dust | young-chandragupta | approved | 7b63a06f-f5e8-4576-b975-08ffc8112fc2-0 |
-| S77 | approach-forest | medium | slightly high, through leaves; moonlight | young-chandragupta | approved | a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0 |
+| S77 | approach-forest | medium | slightly high, through leaves; moonlight | young-chandragupta | approved | cbc4db2f-531b-4032-a93a-3b7250bf18ee-0 |
 | S78 | approach-forest | medium-long | slow dolly-in, eye level, side two-shot; moonlight | chanakya, young-chandragupta | approved | e32d4913-451d-4f15-b9d8-0409a70f3fec-0 |
