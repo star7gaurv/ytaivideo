@@ -63,6 +63,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (bruise side): "Apply and retry S78" - S77 edit approved and applied; one removal-only edit of S78 approved, not yet approved for the shot.
 
+- 2026-12-08 (Scene 7 close): "Approve both" - S78 retouch and S87 draft 2 approved and applied; Scene 7 (S79-S90) complete.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

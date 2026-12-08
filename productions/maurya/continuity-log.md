@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (Scene 7 closed): S79-S90 approved and applied; S78 retouch and S87 applied; bruise-side blocker resolved. Open: narration estimated about 12 s longer than the shots; mother's dress not verified for the period.
+
 - 2026-12-08: S77 applied (bruise on RIGHT cheek). S78 retouch removed bruise and cut; awaiting approval.
 
 - 2026-12-08: S77 bruise edit moved it to the RIGHT cheek (spreads onto the side of the nose); S78 edit returned the image unchanged. Both open.

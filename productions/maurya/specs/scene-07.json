@@ -165,9 +165,10 @@
         "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
         "chanakya": "coarse brown shawl over head and shoulders"
       },
-      "status": "pending",
+      "status": "approved",
       "duration_s": 5,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0"
     },
     {
       "id": "S88",

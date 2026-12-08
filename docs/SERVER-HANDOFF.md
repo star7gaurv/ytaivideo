@@ -26,19 +26,16 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (handoff 2026-12-08)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-6 (S1-S78). Last approved: S73, S75-S78 ("Approve all five").
-- Scene 7 (S79-S90): 11 approved and applied, S87 drafted. Spec `productions/maurya/specs/scene-07.json`, framing plan `prompts/scene-07-plan.md`.
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-7 (S1-S90).
 - Credits spent: 896 (about $4.48), see `productions/maurya/credits.md`.
 
 ### Next step
-Owner decision on the S78 retouch (media 5db3a18d-649c-4d8b-8798-17b544f80a5a-0), then on S87 draft 2 (media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0); the other 11 Scene 7 shots are applied. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
+Prepare Scene 8 (border villages and frontier forts montage, 9 shots): spec, framing plan, sheet check; no generation without owner approval.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
 - Draft node: story element `a50ef497-7480-4257-a079-cf92a222a38f`, group `production`.
-- Already in the draft node: Chanakya loose hair `@#aiImageGen-e6e98055-f376-4257-bf05-6660313a0789`, young Chandragupta `@#aiImageGen-882d61be-26f8-4962-bd57-6e120f2f5d03`.
-- To add with `add_reference_images`: hut `65745a02-0ae1-43d8-a691-8d9bda092751-0`, khichdi plate `53c1f735-5b80-4f3b-b65f-bfaa0c9f0e65-0`, mother `b9f9d3f8-c988-4283-a7a3-78fb8ef4c4a3-0`, child `853e0c04-2a02-4be3-8148-4b09f1102929-0`.
-- The hut sheet is exterior only: approve one interior frame (S81) first and use it as the look for S82-S85.
+- Pupil's bruise belongs on his RIGHT cheek; disguise look is S80 (media 5d4d08f2-f610-4f55-aeef-b15ad55cb857-0).
 
 ### Open items (details in `productions/maurya/continuity-log.md`)
 - Narration estimated longer than the shots: Scene 5 about 10 s, Scene 6 about 9 s, Scene 7 about 12 s. No voice test yet.
@@ -47,11 +44,6 @@ Owner decision on the S78 retouch (media 5db3a18d-649c-4d8b-8798-17b544f80a5a-0)
 - No dusk location sheet (S59-S61). Panel prompts of S1-S36 mostly unchecked; many sheet and panel prompts not exported to `prompts/`.
 - Owner decisions pending: review risk tiers; channel name, niche, audience, length.
 - Not started: voice-over, music, video generation, editing, thumbnails.
-
-## Docs site
-- https://ytaivid.star7gaurav.in is an MkDocs Material site built from `productions/` and `studio/` by `tools/site_build.py`. It is public.
-- Cron runs `tools/publish_site.sh` every 5 minutes: pull, rebuild if HEAD changed, copy to `/home/ubuntu/var/www/ytaivid-site` (nginx root). Force a rebuild with `tools/publish_site.sh -f`. Errors: `journalctl -t ytaivideo-site`.
-- New productions and scene files appear automatically; commit them first. Server setup is in the script header. Previous nginx config: `/root/ytaivid.nginx.bak`.
 
 ## Skills note
 Skills saved in the claude.ai account are separate from these project skills. Project skills in `.claude/skills/` are the ones the server uses. Third-party skills were audited and are listed in `studio/skills-registry.md`; none is installed on the server.

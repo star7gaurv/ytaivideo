@@ -10,4 +10,4 @@ Generated from the spec file. Edit the JSON, not this file.
 | S75 | approach-road | long | low, facing back down the road away from the city |  | approved | fef221f0-757e-40bb-b62d-8000821e0e74-0 |
 | S76 | approach-road | medium-close-up | eye level, static; dust | young-chandragupta | approved | 7b63a06f-f5e8-4576-b975-08ffc8112fc2-0 |
 | S77 | approach-forest | medium | slightly high, through leaves; moonlight | young-chandragupta | approved | cbc4db2f-531b-4032-a93a-3b7250bf18ee-0 |
-| S78 | approach-forest | medium-long | slow dolly-in, eye level, side two-shot; moonlight | chanakya, young-chandragupta | approved | e32d4913-451d-4f15-b9d8-0409a70f3fec-0 |
+| S78 | approach-forest | medium-long | slow dolly-in, eye level, side two-shot; moonlight | chanakya, young-chandragupta | approved | 5db3a18d-649c-4d8b-8798-17b544f80a5a-0 |

@@ -12,7 +12,7 @@ Generated from the spec file. Edit the JSON, not this file.
 | S84 | hut-inside | medium | side two-shot by the hearth | village-mother, hungry-child | approved | ec7718f1-2e1f-465b-a590-43c978083de2-0 |
 | S85 | hut-inside | insert | low oblique across the plate | village-mother | approved | 07002b45-cbd4-477b-90e5-1b844cf22fef-0 |
 | S86 | hut-outside | medium-close-up | side, by the doorway; both listening | chanakya | approved | 88c13d0f-d3ea-4e6a-a91f-ac6629c74bec-0 |
-| S87 | hut-outside | medium | profile two-shot, facing each other | chanakya, young-chandragupta | pending |  |
+| S87 | hut-outside | medium | profile two-shot, facing each other | chanakya, young-chandragupta | approved | 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0 |
 | S88 | hut-outside | insert | top-down on the dust | chanakya | approved | e4c8c258-60dd-4f68-b3e8-054381997b1a-0 |
 | S89 | hut-outside | insert | low angle along the dust circle | chanakya | approved | 8a1fdac7-1f77-47f6-b6e0-6ad6d25c3169-0 |
 | S90 | hut-outside | close-up | eye level, warm light from below left | young-chandragupta | approved | 201fc1dd-603b-42a5-94c3-d516695e298e-0 |
