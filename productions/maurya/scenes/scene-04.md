@@ -25,7 +25,7 @@ Generated from the spec file. Edit the JSON, not this file.
 | S55 | tree | over-the-shoulder | over Chanakya's shoulder at the boy | boy-chandragupta | approved | 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0 |
 | S56 | tree | medium-long | slight low angle, slow dolly-in | boy-chandragupta | approved | 1634e89b-7604-40ff-a621-90ae2e079e59-0 |
 | S57 | tree | close-up | eye level, static, side profile facing frame right; late-afternoon light | chanakya | approved | c271740f-d7ea-422c-a52d-d3e2fc93d312-0 |
-| S58 | tree | long | seen from Chanakya's side; late-afternoon light, long shadows | boy-chandragupta | pending |  |
+| S58 | tree | long | seen from Chanakya's side; late-afternoon light, long shadows | boy-chandragupta | approved | 4b59650d-047d-4eb3-abb8-fe5157458acc-0 |
 | S59 | dusk-village | medium | eye level two-shot, side-on, static; dusk | chanakya, guardian | approved | 822bf7c6-182c-4131-a8a1-be645eb27cab-0 |
 | S60 | dusk-village | close-up | eye level, static; dusk | boy-chandragupta | approved | ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0 |
 | S61 | dusk-village | extreme-long | slightly high angle, seen from behind; dusk |  | approved | 4da08f39-3535-478c-ac65-a49d8f53d096-0 |

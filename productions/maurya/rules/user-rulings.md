@@ -26,6 +26,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (S50-S57, S59-S61 bulk drafts): "Yes, apply and redo" - eleven drafts approved, including the S50 empty left palm held out for alms (staff stays in the right hand).
 
+- 2026-12-08 (S58 draft 3): "Approve S58" - approved; Scene 4 storyboard panels complete.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

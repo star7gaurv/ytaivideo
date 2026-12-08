@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: Scene 4 closed. S58 approved; all 25 panel media ids in ScreenWeaver match the spec. Open before video generation: S50 action text says "open hands" but the approved frame shows staff in right hand and only the left palm out; S58 action text says children gather behind the boy but they stand beside him; narration length is not yet timed against shot durations; no dusk location sheet (S59 frame is the dusk look for S59-S61).
+
 - 2026-12-08: S50-S57 and S59-S61 approved and applied to shot panels. Minor cloth warnings on S50, S56, S60 accepted. S58 draft 3 redrawn (Chanakya at left edge, staff right hand), awaiting approval; open points: children stand beside the boy rather than behind him, one child holds a stick.
 
 ## 2026-12-08 (S57, S58 fixes)

@@ -42,6 +42,6 @@
 | S61 draft 1 (approved; media 4da08f39-3535-478c-ac65-a49d8f53d096-0) | 9 | 548 |
 | S57 draft 2, edit (approved; media c271740f-d7ea-422c-a52d-d3e2fc93d312-0) | 5 | 553 |
 | S58 draft 2, edit (failed: staff stayed in left hand; media 89e9aba0-b0f2-46b0-bc89-257207c37f75-0) | 5 | 558 |
-| S58 draft 3, redrawn (awaiting approval; media 4b59650d-047d-4eb3-abb8-fe5157458acc-0) | 9 | 567 |
+| S58 draft 3, redrawn (approved; media 4b59650d-047d-4eb3-abb8-fe5157458acc-0) | 9 | 567 |
 
-Total: 567 credits, about $2.84. Redo rate S37-S46: 16 images for 10 shots.
+Total: 567 credits, about $2.84. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
