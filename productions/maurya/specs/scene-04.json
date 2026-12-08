@@ -238,7 +238,7 @@
       "shot_id": "9800cad4-cf54-4a4c-b4ec-d4c92cf95c07",
       "location": "tree",
       "shot_value": "medium-long",
-      "camera": "eye level, static, Chanakya seen from behind",
+      "camera": "eye level, static, side view",
       "characters": [
         "chanakya"
       ],
@@ -247,8 +247,9 @@
       ],
       "looks": {},
       "staff_hand": "right",
-      "notes": "left hand open palm-up for alms; owner has not confirmed",
-      "status": "pending"
+      "notes": "left hand open palm-up for alms (confirmed 2026-12-08)",
+      "status": "approved",
+      "panel_media": "eb7521bf-e222-4810-9117-2d11c70ad6da-0"
     },
     {
       "id": "S51",
@@ -257,12 +258,11 @@
       "shot_value": "medium",
       "camera": "eye level, static",
       "characters": [],
-      "background_characters": [
-        "boy-chandragupta"
-      ],
+      "background_characters": [],
       "looks": {},
       "notes": "unnamed laughing village children in the foreground",
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "bcfbc68b-0522-4f7d-9250-7f9231310a93-0"
     },
     {
       "id": "S52",
@@ -274,7 +274,8 @@
         "boy-chandragupta"
       ],
       "looks": {},
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "9bfa5380-ae15-4122-a7e7-3419aeab2e7c-0"
     },
     {
       "id": "S53",
@@ -290,7 +291,8 @@
         "boy-chandragupta": "toward the cows, frame right"
       },
       "staff_hand": "right",
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "c6897dda-1e1c-4c20-ae84-78f2646e874b-0"
     },
     {
       "id": "S54",
@@ -302,7 +304,8 @@
         "chanakya"
       ],
       "looks": {},
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "f413f93b-6e6c-44b6-9ba1-a2732674033e-0"
     },
     {
       "id": "S55",
@@ -317,7 +320,8 @@
         "chanakya"
       ],
       "looks": {},
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "0e95cc29-40a8-40a4-adca-54ca2d46fae0-0"
     },
     {
       "id": "S56",
@@ -329,20 +333,22 @@
         "boy-chandragupta"
       ],
       "looks": {},
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "1634e89b-7604-40ff-a621-90ae2e079e59-0"
     },
     {
       "id": "S57",
       "shot_id": "158363af-f947-466e-a02e-5ecd890ada9f",
       "location": "tree",
       "shot_value": "close-up",
-      "camera": "eye level, static, three-quarter view; late-afternoon light",
+      "camera": "eye level, static, side profile facing frame right; late-afternoon light",
       "characters": [
         "chanakya"
       ],
       "looks": {},
       "staff_hand": "right",
-      "status": "pending"
+      "status": "approved",
+      "panel_media": "c271740f-d7ea-422c-a52d-d3e2fc93d312-0"
     },
     {
       "id": "S58",
@@ -372,9 +378,10 @@
       ],
       "looks": {},
       "staff_hand": "right",
-      "status": "pending",
+      "status": "approved",
       "duration_s": 12,
-      "notes": "no dusk location sheet yet; boy not in frame"
+      "notes": "no dusk location sheet yet; boy not in frame",
+      "panel_media": "822bf7c6-182c-4131-a8a1-be645eb27cab-0"
     },
     {
       "id": "S60",
@@ -386,8 +393,8 @@
         "boy-chandragupta"
       ],
       "looks": {},
-      "status": "pending",
-      "notes": "details to fill from the shot prompt"
+      "status": "approved",
+      "panel_media": "ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0"
     },
     {
       "id": "S61",
@@ -397,8 +404,8 @@
       "camera": "slightly high angle, seen from behind; dusk",
       "characters": [],
       "looks": {},
-      "status": "pending",
-      "notes": "details to fill from the shot prompt"
+      "status": "approved",
+      "panel_media": "4da08f39-3535-478c-ac65-a49d8f53d096-0"
     }
   ]
 }

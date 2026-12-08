@@ -1,4 +1,4 @@
-# Scene 4 draft framing, S50-S61 (2026-12-08, awaiting approval)
+# Scene 4 draft framing, S50-S61 (2026-12-08, all approved except S58)
 
 - S50: Side view, eye level. Chanakya left in profile facing right, bows; staff in right hand, empty left palm out for alms. Boy on boulder right, facing left. (media eb7521bf-e222-4810-9117-2d11c70ad6da-0)
 - S51: Four village children giggle, hands over mouths, eyes frame left. Boy king not in frame. (media bcfbc68b-0522-4f7d-9250-7f9231310a93-0)
@@ -8,7 +8,7 @@
 - S55: Over Chanakya's shoulder: boy on boulder looks straight back at him. (media 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0)
 - S56: Medium-long low angle, centred: boy alone on boulder like a throne, tree as canopy. (media 1634e89b-7604-40ff-a621-90ae2e079e59-0)
 - S57: Close-up side profile, late sun: Chanakya deep in thought, staff gripped below chin. Now faces frame right. (media c271740f-d7ea-422c-a52d-d3e2fc93d312-0)
-- S58: Wide from behind Chanakya's side: boy stands with children gathered behind him; long shadows. (media cd6557e9-720f-4b0e-b25f-f7e60dcc8245-0)
+- S58: Wide from behind Chanakya, who stands at the left edge with staff in right hand; boy stands forward among the village children by the boulder; long shadows. Awaiting approval. (media 4b59650d-047d-4eb3-abb8-fe5157458acc-0)
 - S59: Dusk two-shot outside a hut: Chanakya (staff right) puts a coin pouch into the guardian's cupped hands. (media 822bf7c6-182c-4131-a8a1-be645eb27cab-0)
 - S60: Dusk close-up: boy looks back over his shoulder at his friends. (media ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0)
 - S61: Dusk extreme long from behind: Chanakya leads, boy follows down the path out of the village. (media 4da08f39-3535-478c-ac65-a49d8f53d096-0)

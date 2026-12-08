@@ -28,19 +28,20 @@
 | S27 redo draft, crown plate (approved; media 4c081baa-f348-4e41-9df5-b643938b6aec-0) | 7 | 429 |
 | S49 draft 1 (rejected: extra wheel; media 4ead8c45-7558-4a27-a92c-096cf8f2c15b-0, gpt-image-2.5-sunburst, village draft node) | 12 | 441 |
 | S49 draft 2, edit of draft 1 (approved; media 8df3d376-d795-4def-8ae8-b947d36f9855-0) | 5 | 446 |
-| S50 draft 1 (awaiting bulk approval; media eb7521bf-e222-4810-9117-2d11c70ad6da-0) | 12 | 458 |
-| S51 draft 1 (awaiting bulk approval; media bcfbc68b-0522-4f7d-9250-7f9231310a93-0) | 5 | 463 |
-| S52 draft 1 (awaiting bulk approval; media 9bfa5380-ae15-4122-a7e7-3419aeab2e7c-0) | 7 | 470 |
-| S53 draft 1 (awaiting bulk approval; media c6897dda-1e1c-4c20-ae84-78f2646e874b-0) | 12 | 482 |
-| S54 draft 1 (awaiting bulk approval; media f413f93b-6e6c-44b6-9ba1-a2732674033e-0) | 7 | 489 |
-| S55 draft 1 (awaiting bulk approval; media 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0) | 9 | 498 |
-| S56 draft 1 (awaiting bulk approval; media 1634e89b-7604-40ff-a621-90ae2e079e59-0) | 9 | 507 |
+| S50 draft 1 (approved; media eb7521bf-e222-4810-9117-2d11c70ad6da-0) | 12 | 458 |
+| S51 draft 1 (approved; media bcfbc68b-0522-4f7d-9250-7f9231310a93-0) | 5 | 463 |
+| S52 draft 1 (approved; media 9bfa5380-ae15-4122-a7e7-3419aeab2e7c-0) | 7 | 470 |
+| S53 draft 1 (approved; media c6897dda-1e1c-4c20-ae84-78f2646e874b-0) | 12 | 482 |
+| S54 draft 1 (approved; media f413f93b-6e6c-44b6-9ba1-a2732674033e-0) | 7 | 489 |
+| S55 draft 1 (approved; media 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0) | 9 | 498 |
+| S56 draft 1 (approved; media 1634e89b-7604-40ff-a621-90ae2e079e59-0) | 9 | 507 |
 | S57 draft 1 (replaced: faced frame left; media 1441bda2-5f01-4bd3-a6f5-2d222ce9d52e-0) | 7 | 514 |
 | S58 draft 1 (rejected: staff in left hand; media cd6557e9-720f-4b0e-b25f-f7e60dcc8245-0) | 9 | 523 |
-| S59 draft 1 (awaiting bulk approval; media 822bf7c6-182c-4131-a8a1-be645eb27cab-0) | 9 | 532 |
-| S60 draft 1 (awaiting bulk approval; media ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0) | 7 | 539 |
-| S61 draft 1 (awaiting bulk approval; media 4da08f39-3535-478c-ac65-a49d8f53d096-0) | 9 | 548 |
-| S57 draft 2, edit (awaiting bulk approval; media c271740f-d7ea-422c-a52d-d3e2fc93d312-0) | 5 | 553 |
+| S59 draft 1 (approved; media 822bf7c6-182c-4131-a8a1-be645eb27cab-0) | 9 | 532 |
+| S60 draft 1 (approved; media ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0) | 7 | 539 |
+| S61 draft 1 (approved; media 4da08f39-3535-478c-ac65-a49d8f53d096-0) | 9 | 548 |
+| S57 draft 2, edit (approved; media c271740f-d7ea-422c-a52d-d3e2fc93d312-0) | 5 | 553 |
 | S58 draft 2, edit (failed: staff stayed in left hand; media 89e9aba0-b0f2-46b0-bc89-257207c37f75-0) | 5 | 558 |
+| S58 draft 3, redrawn (awaiting approval; media 4b59650d-047d-4eb3-abb8-fe5157458acc-0) | 9 | 567 |
 
-Total: 558 credits, about $2.79. Redo rate S37-S46: 16 images for 10 shots.
+Total: 567 credits, about $2.84. Redo rate S37-S46: 16 images for 10 shots.

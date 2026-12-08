@@ -24,6 +24,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-07 (S39 rejected): the quarrel must happen in a different place in the village with the same look, not the same background as the boulder scene. Also (S37): the path he is walking must be clearly visible, not blocked.
 - 2026-12-07: "these kind of improvements i was expecting from you to improve in every prompt input fields" - check location, camera, direction and references in every prompt, unasked.
 
+- 2026-12-08 (S50-S57, S59-S61 bulk drafts): "Yes, apply and redo" - eleven drafts approved, including the S50 empty left palm held out for alms (staff stays in the right hand).
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

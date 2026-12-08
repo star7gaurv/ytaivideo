@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: S50-S57 and S59-S61 approved and applied to shot panels. Minor cloth warnings on S50, S56, S60 accepted. S58 draft 3 redrawn (Chanakya at left edge, staff right hand), awaiting approval; open points: children stand beside the boy rather than behind him, one child holds a stick.
+
 ## 2026-12-08 (S57, S58 fixes)
 - S57 draft 2 faces frame right, staff in right hand: resolved, awaiting approval.
 - S58 draft 2 failed: the edit did not move the staff. Also noted: Chanakya stands frame right, against the tree-scene convention (frame left). Proposed redo: new generation with him at the left edge.
