@@ -2,6 +2,14 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S50-S61 bulk drafts; owner: "draft them and then i will approve do things in bulk")
+- 12 drafts, 102 credits, village draft node. None applied.
+- BLOCKER S58: Chanakya's staff is in the LEFT hand.
+- WARNING S57: he faces frame left; he faced right toward the boy in earlier shots.
+- WARNING S60: the boy has a shoulder cloth not seen elsewhere.
+- WARNING S50, S56: the boy's lower cloth reads close to shorts.
+- S59-S61: no dusk location sheet; S59 used as the dusk look reference for S60 and S61.
+
 ## 2026-12-08 (S49 approved; owner: "Approve S49")
 - Draft 2 applied to the shot (media 8df3d376-d795-4def-8ae8-b947d36f9855-0); panel prompt cites it as base image.
 
