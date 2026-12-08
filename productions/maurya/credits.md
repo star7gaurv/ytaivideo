@@ -26,6 +26,7 @@
 | S22 redo draft, staff side (approved; media a91f0ef5-5ec2-47fd-b3e8-7de61a621613-0) | 5 | 417 |
 | S24 redo draft, staff hand (approved; media 8ccd7204-e768-4599-9e0e-1f0d57b17a82-0) | 5 | 422 |
 | S27 redo draft, crown plate (approved; media 4c081baa-f348-4e41-9df5-b643938b6aec-0) | 7 | 429 |
-| S49 draft 1 (awaiting decision; extra wheel; media 4ead8c45-7558-4a27-a92c-096cf8f2c15b-0, gpt-image-2.5-sunburst, village draft node) | 12 | 441 |
+| S49 draft 1 (rejected: extra wheel; media 4ead8c45-7558-4a27-a92c-096cf8f2c15b-0, gpt-image-2.5-sunburst, village draft node) | 12 | 441 |
+| S49 draft 2, edit of draft 1 (awaiting approval; media 8df3d376-d795-4def-8ae8-b947d36f9855-0) | 5 | 446 |
 
-Total: 441 credits, about $2.21. Redo rate S37-S46: 16 images for 10 shots.
+Total: 446 credits, about $2.23. Redo rate S37-S46: 16 images for 10 shots.
