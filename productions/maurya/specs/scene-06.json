@@ -1,0 +1,113 @@
+{
+  "scene": 6,
+  "title": "Failed march on Magadha",
+  "project_id": "ZV8ltFyMoY1z1myWrYu4",
+  "locations": [
+    "approach-road",
+    "approach-forest"
+  ],
+  "forbidden_terms": [
+    "unstitched",
+    "draped cloth"
+  ],
+  "shots": [
+    {
+      "id": "S72",
+      "shot_id": "6054a5a5-620d-478c-b848-046837b2963c",
+      "location": "approach-road",
+      "shot_value": "extreme-long",
+      "camera": "high, from behind the column; overcast day",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 7
+    },
+    {
+      "id": "S73",
+      "shot_id": "fcf51151-d8f2-44cc-a9e3-4075056e478e",
+      "location": "approach-road",
+      "shot_value": "extreme-long",
+      "camera": "steep top-down; overcast day",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S74",
+      "shot_id": "99248f7e-f886-4faa-b658-776b3a7c8772",
+      "location": "approach-road",
+      "shot_value": "medium",
+      "camera": "handheld, shoulder height among the shields",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S75",
+      "shot_id": "c2d9180b-a11d-4208-85e3-966716d1455f",
+      "location": "approach-road",
+      "shot_value": "long",
+      "camera": "low, facing back down the road away from the city",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 5
+    },
+    {
+      "id": "S76",
+      "shot_id": "5caa2d19-36e8-4b74-914f-cc324c4a40a9",
+      "location": "approach-road",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, static; dust",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 5
+    },
+    {
+      "id": "S77",
+      "shot_id": "fda1b901-9a04-4f62-a2f4-f88860c3b5d5",
+      "location": "approach-forest",
+      "shot_value": "medium",
+      "camera": "slightly high, through leaves; moonlight",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "bruised, dust-stained"
+      },
+      "status": "pending",
+      "duration_s": 7
+    },
+    {
+      "id": "S78",
+      "shot_id": "527e169d-8f3e-4760-81ab-04b492ecde66",
+      "location": "approach-forest",
+      "shot_value": "medium-long",
+      "camera": "slow dolly-in, eye level, side two-shot; moonlight",
+      "characters": [
+        "chanakya",
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "bruised, dust-stained"
+      },
+      "status": "pending",
+      "duration_s": 8,
+      "staff_hand": "right"
+    }
+  ]
+}
