@@ -31,7 +31,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Credits spent: 823 (about $4.12), see `productions/maurya/credits.md`.
 
 ### Next step
-Correct the hut exterior sheet (about 5 credits), then draft S79, S80, S86-S90 (owner approval needed). S81-S85 are done. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
+Draft S79, S80, S86-S90 with the current hut sheet, which the owner kept (owner approval needed). S81-S85 are done. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.

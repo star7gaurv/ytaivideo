@@ -53,6 +53,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (S82): "Approve S82" - draft 2 approved and applied; S81-S85 complete.
 
+- 2026-12-08 (hut exterior sheet): "Keep current sheet" - the VILLAGE HUT sheet stays as it is; no new generation.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

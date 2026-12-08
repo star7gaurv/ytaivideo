@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: owner kept the VILLAGE HUT exterior sheet; timber framing and rough lane accepted. Closes the "correct before S79, S80" item.
+
 - 2026-12-08: S82 applied; hut interior shots S81-S85 complete. Next: correct the hut exterior sheet before S79, S80.
 
 - 2026-12-08: S83-S85 applied (hearth side in S85 and the S84 kiss-like pose accepted). S82 redone with one hand only; awaiting approval.
