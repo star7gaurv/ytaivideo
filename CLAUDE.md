@@ -14,6 +14,9 @@ This repository is the single source of truth for a YouTube video studio. You ar
 ## Productions
 - `productions/maurya/` - "Maurya: Rise and Fall", AI short film, ScreenWeaver project ZV8ltFyMoY1z1myWrYu4. Scenes 1-3 done; Scene 4 in progress.
 
+## Skills and handoff
+Project skills are in `.claude/skills/` (mirrored in `studio/skills/`). Server setup and current state: `docs/SERVER-HANDOFF.md`. Check a machine with `tools/bootstrap_check.sh`.
+
 ## Keep in sync
 Vault first (story/, shots/, entities/), then ScreenWeaver, then:
 `python3 -I tools/compile_prompts.py --prod <slug> --check` and `python3 -I tools/lint.py productions/<slug>/specs/scene-NN.json`, then commit and push.
