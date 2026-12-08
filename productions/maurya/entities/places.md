@@ -119,5 +119,5 @@ Sarnath at sunrise moving into present-day India: weathered stone, clear sky, th
 ## TAKSHASHILA TRAINING GROUND (`@places.takshashila_training_ground`, sheet: yes)
 An open practice ground inside ancient Takshashila, 4th century BCE: wide level packed earth with footprints, a timber colonnade on a low stone plinth along one side, a rack of wooden practice swords and staffs, straw target posts, clay water jars, a stone boundary wall, dry ochre and olive hills with blue mountains beyond.
 
-## TAKSHASHILA STUDY ROOM (`@places.takshashila_study_room`, sheet: yes, fix awaiting approval)
+## TAKSHASHILA STUDY ROOM (`@places.takshashila_study_room`, sheet: yes)
 A small quiet teaching room in ancient Takshashila, 4th century BCE, at night: plain stone and mud-plaster walls, carved timber posts and beams, a swept floor with a woven grass mat, one small clay oil lamp as the only light, birch-bark bundles on a low wooden shelf, a clay water pot, one small window showing the night sky.

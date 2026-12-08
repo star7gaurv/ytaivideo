@@ -45,5 +45,15 @@
 | S58 draft 3, redrawn (approved; media 4b59650d-047d-4eb3-abb8-fe5157458acc-0) | 9 | 567 |
 | Scene 5 sheets: young Chandragupta (5), training ground (3), study room (3) | 11 | 578 |
 | Study room sheet, edit to remove statue (media b1579d90-7eb3-4b53-95b6-181ad0adb247-0) | 5 | 583 |
+| S62 draft 1 (awaiting bulk approval; media bd5f286d-ea2b-4f98-b0de-fa60270e20cc-0) | 9 | 592 |
+| S63 draft 1 (awaiting bulk approval; media ac6ca5f4-c046-4a9d-90c9-a196a56462d1-0) | 7 | 599 |
+| S64 draft 1 (awaiting bulk approval; media 95d71497-5e75-41d0-9265-4cf525953829-0) | 7 | 606 |
+| S65 draft 1 (awaiting bulk approval; media 3789bfef-47f8-4758-81ad-a74654aeb6ad-0) | 9 | 615 |
+| S66 draft 1 (awaiting bulk approval; media acf0ec36-f330-4471-b368-ec4269a07b4e-0) | 7 | 622 |
+| S67 draft 1 (awaiting bulk approval; media e257b314-991d-4b7a-8d2f-bde5abb74c12-0) | 7 | 629 |
+| S68 draft 1 (awaiting bulk approval; media 18f27b28-acf2-4b70-8074-44341b842682-0) | 5 | 634 |
+| S69 draft 1 (awaiting bulk approval; media 867b9da0-c66a-49b6-9add-5d58f15aa331-0) | 7 | 641 |
+| S70 draft 1 (awaiting bulk approval; media 120e4a13-cbaa-4069-b275-0030b8913d78-0) | 9 | 650 |
+| S71 draft 1 (awaiting bulk approval; media 718625d7-dda8-4041-a17a-19f93212e7bc-0) | 7 | 657 |
 
-Total: 583 credits, about $2.92. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 657 credits, about $3.29. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

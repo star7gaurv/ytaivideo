@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: S62-S71 drafted (74 credits), not applied. Open: S63 practice sword has no round guard unlike S64/S65; S70 pebbles are dark, S68 pale; S70 young Chandragupta wears a shoulder cloth not on his sheet (night lesson).
+
 - 2026-12-08: Statue removed from the study room sheet (edit, awaiting approval). S63-S71 shot texts linked to YOUNG CHANDRAGUPTA, TRAINING GROUND and STUDY ROOM; narration unchanged.
 
 - 2026-12-08: Scene 5 sheets generated, awaiting approval. TAKSHASHILA STUDY ROOM sheet shows a seated Buddha figure in a niche: anachronistic for the 4th century BCE, must be removed before use.

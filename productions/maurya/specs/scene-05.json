@@ -26,7 +26,8 @@
       "looks": {},
       "status": "pending",
       "duration_s": 10,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "draft_media": "bd5f286d-ea2b-4f98-b0de-fa60270e20cc-0"
     },
     {
       "id": "S63",
@@ -40,7 +41,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 4
+      "duration_s": 4,
+      "draft_media": "ac6ca5f4-c046-4a9d-90c9-a196a56462d1-0"
     },
     {
       "id": "S64",
@@ -54,7 +56,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 3
+      "duration_s": 3,
+      "draft_media": "95d71497-5e75-41d0-9265-4cf525953829-0"
     },
     {
       "id": "S65",
@@ -71,7 +74,8 @@
       "looks": {},
       "status": "pending",
       "duration_s": 4,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "draft_media": "3789bfef-47f8-4758-81ad-a74654aeb6ad-0"
     },
     {
       "id": "S66",
@@ -85,7 +89,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 4
+      "duration_s": 4,
+      "draft_media": "acf0ec36-f330-4471-b368-ec4269a07b4e-0"
     },
     {
       "id": "S67",
@@ -99,7 +104,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 4
+      "duration_s": 4,
+      "draft_media": "e257b314-991d-4b7a-8d2f-bde5abb74c12-0"
     },
     {
       "id": "S68",
@@ -115,7 +121,8 @@
       "looks": {},
       "status": "pending",
       "duration_s": 5,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "draft_media": "18f27b28-acf2-4b70-8074-44341b842682-0"
     },
     {
       "id": "S69",
@@ -129,7 +136,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 7
+      "duration_s": 7,
+      "draft_media": "867b9da0-c66a-49b6-9add-5d58f15aa331-0"
     },
     {
       "id": "S70",
@@ -145,7 +153,8 @@
       "looks": {},
       "status": "pending",
       "duration_s": 10,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "draft_media": "120e4a13-cbaa-4069-b275-0030b8913d78-0"
     },
     {
       "id": "S71",
@@ -159,7 +168,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 9
+      "duration_s": 9,
+      "draft_media": "718625d7-dda8-4041-a17a-19f93212e7bc-0"
     }
   ]
 }

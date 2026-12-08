@@ -26,6 +26,9 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 
 - Interior sheets before the 1st century CE: state "no statues, idols or religious images" (the study room sheet added a Buddha figure).
 
+- A child "charging in anger with a sword" was rejected by the image safety filter (S63, no charge). Word it as a supervised practice lesson with blunt wooden practice swords, opponents apart.
+- State a hand prop's shape (sword guard) and small prop colours (pebbles) in every shot that shows them (S63/S64 sword, S68/S70 pebbles drifted).
+
 ## Cost per image (observed)
 Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on references; 19 with seven references.
 - When a cart wheel is held or refitted, state "no other loose wheel or part anywhere on the ground" (S49 draft 1 added a third wheel).
