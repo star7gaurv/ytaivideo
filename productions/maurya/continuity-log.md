@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (S81 draft 1, awaiting approval): WARNING interior reads as a round hut, the exterior sheet is rectangular. WARNING hut exterior sheet shows European-style timber framing and a poor, rough lane (against the "rich or advanced" ruling); resolve before S79, S80.
+
 - 2026-12-08 (Scene 7 sheets): VILLAGE MOTHER and HUNGRY CHILD sheets generated (14 credits). Resolved: no-sheet blocker. Open: the mother's one-shoulder dress is not verified for the period.
 
 - 2026-12-08 (Scene 7 prepared): resolved - emperor sheet replaced by YOUNG CHANDRAGUPTA in S79, S80, S86, S87, S90. Open: VILLAGE MOTHER and HUNGRY CHILD have no sheets; no sheet for the disguise (coarse shawl defined in the plan); narration timing estimate in the plan.

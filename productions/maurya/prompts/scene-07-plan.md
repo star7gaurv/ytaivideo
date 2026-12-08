@@ -18,3 +18,6 @@ Continuity: faces from the CHANAKYA LOOSE HAIR and YOUNG CHANDRAGUPTA sheets; di
 - S90: His eyes lift, understanding.
 
 Narration timing (words at an assumed 2.2 per second): S79-S81 72 words need about 33 s of 26 s; S82-S86 39 words need about 18 s of 16 s; S87-S90 69 words need about 31 s of 28 s. Estimate only.
+
+## S81 draft 1 prompt (media f1d54249-f4f9-4d6f-815c-75aca37dd0f1-0; refs: hut, mother, child, plate sheets)
+Interior of a simple, clean Indian village hut at night, hearth light: ochre mud-plaster walls, earthen floor, clay hearth, reed mat, terracotta pots, brass vessel, bamboo rafters under thatch; no European timber framing, no statues. Camera outside at child height through the doorway, jambs soft at both edges. Mother (low bun, rust-brown drape) kneels frame right ladling khichdi from a clay pot onto one terracotta plate; child (about six, cream waist cloth) cross-legged frame left, facing right. No one else.
