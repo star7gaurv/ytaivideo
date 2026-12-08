@@ -65,6 +65,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (Scene 7 close): "Approve both" - S78 retouch and S87 draft 2 approved and applied; Scene 7 (S79-S90) complete.
 
+- 2026-12-08 (Scene 8): "Draft all nine" - drafts only, about 75 credits; nothing applied without approval.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

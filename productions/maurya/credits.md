@@ -88,5 +88,11 @@
 | S77 bruise edit (approved; media cbc4db2f-531b-4032-a93a-3b7250bf18ee-0, village draft node) | 5 | 886 |
 | S78 bruise edit (failed: image unchanged; media adff6f20-3bfb-4402-830e-5aa774c598bb-0) | 5 | 891 |
 | S78 face retouch, bruise removed (approved; media 5db3a18d-649c-4d8b-8798-17b544f80a5a-0, village draft node) | 5 | 896 |
+| S97 draft (not yet approved; media 1e20038f-bc94-416d-bec1-96033c8fc5b4-0, village draft node) | 9 | 905 |
+| S98 draft (not yet approved; media 0722eae7-11dd-4948-a4ae-0a1b21e1ea13-0, village draft node) | 7 | 912 |
+| S91 draft (not yet approved; media b1378df8-f9f9-4a0f-9aa9-edaf2916690c-0, village draft node) | 7 | 919 |
+| S92 draft (not yet approved; media 7aafadbb-d488-4a4e-abd9-023dec040ada-0, village draft node) | 5 | 924 |
+| S93 draft (not yet approved; media dec5ce24-ec14-41bb-93b3-ed550334b623-0, village draft node) | 2 | 926 |
+| S94 draft (not yet approved; media 7e4ab370-cab0-4c73-8680-e8809af11525-0, village draft node) | 5 | 931 |
 
-Total: 896 credits, about $4.48. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 931 credits, about $4.66. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
