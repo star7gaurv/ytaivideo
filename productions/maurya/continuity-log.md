@@ -2,6 +2,9 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S48)
+- S48 draft 2 approved by owner ("Approve S48") and applied to the shot (media f0522309-11c1-47b8-80d7-5b44776f315d-0); panel prompt cites it as base image.
+
 ## 2026-12-08 (prompt fix pass; owner: "fix all errors in prompts and whereever you find any mistakes")
 - Fixed in ScreenWeaver, no credits: S22, S24 staff to RIGHT hand (action text and panel prompt); S27 panel prompt now states the crown's round plate and staff hand; AMBHI description no longer says "unstitched draped cloth" (the proposed wording); S49-S58 panel prompts cite the S38 look still instead of the superseded S37 image.
 - Vault: spec S41 shot size matched to ScreenWeaver (long); S60, S61 size and camera filled in.

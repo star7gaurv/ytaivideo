@@ -212,8 +212,9 @@
       ],
       "looks": {},
       "staff_hand": "right",
-      "status": "pending",
-      "duration_s": 8
+      "status": "approved",
+      "duration_s": 8,
+      "panel_media": "f0522309-11c1-47b8-80d7-5b44776f315d-0"
     },
     {
       "id": "S49",
