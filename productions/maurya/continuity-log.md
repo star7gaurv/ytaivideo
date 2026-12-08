@@ -2,6 +2,10 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S47)
+- S47 approved by owner ("Approve S47") and applied to the shot (media be78ce5b-3fb5-4895-97d7-42ce29382ed6-0); panel prompt now cites it as base image.
+- WARNING (minor, accepted with approval): one distant child appears to wear a white top; the well has a wooden frame not seen in S38.
+
 ## 2026-12-07
 - Vault export: full script (story/), all 213 shot prompts (shots/), all 69 entity descriptions (entities/) copied from ScreenWeaver. Shot prompts are stored with handles and {{VO:...}} placeholders; `python3 -I tools/compile_prompts.py --check` validates them (213 shots, 0 errors).
 - Proposed AMBHI wording (awaiting owner approval): replace "Dressed only in unstitched draped cloth of that ancient period:" with "Dressed in the plain fine cotton clothing of that period:" and replace "No stitched coat, tunic or sherwani" with "No coat, tunic or sherwani". This removes the unconfirmed claim and keeps the exclusions.
