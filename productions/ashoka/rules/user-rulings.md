@@ -5,3 +5,4 @@
 - 2026-12-08 (script draft 2): "The story script is fine. But i want it in the form a story, An AI story so that viewers enjoy watching it. Your script is delivery of  information it has not story." Draft 2 is the fact base; the script must be a story with scenes, characters and drama.
 - 2026-12-08 (script standard): "when we make story from history we expect full engagement and full of facts with correct information with youtube hooks and many things that can provide real information for aspirants, students and for general knowledge but it story style."
 - 2026-12-08 (story and facts): "indeed it will be dramatisation but it story it must contain all the facts and information by story we are delivering everything which is in history. and we want to deliver which is rare and less people knows about the information."
+- 2026-12-08 (draft 3): "Write draft 3" - story form with labelled dramatisation.

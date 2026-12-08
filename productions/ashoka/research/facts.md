@@ -60,6 +60,13 @@ Grades: A = primary inscription text in translation. B = scholarly/official/refe
 | F42 | Sanchi Great Stupa built in brick in Ashoka's time, later cased in stone | B | S9 |
 | F43 | Rock-cut elephant at Dhauli, with an Ashokan rock edict | B | S9 |
 | F44 | NCERT: Ashoka was the first ruler to inscribe messages on stone to subjects and officials | B | S8 |
+| F45 | Rock Edict 14: edicts in brief, medium and extended form; gaps may be due to locality or the scribe's fault; some subjects repeated for their sweetness | A | S2 |
+| F46 | Bairat minor edict: seven Buddhist texts recommended to monks, nuns and lay followers, including the advice to Rahula on false speech (Rahula as the Buddha's son: grade C) | A / C | S2 |
+| F47 | Kosambi edict: a monk or nun who splits the Sangha is to wear white and live outside a monastery | A | S2 |
+| F48 | Rock Edict 9: ceremonies may be performed but bear little fruit; the dhamma ceremony bears great fruit | A | S2 |
+| F49 | Minor Rock Edict 1: the humble too, if zealous, can attain heaven | A | S2 |
+| F50 | Stated reasons for engraving: to endure, for sons and descendants to follow, and not to seek new conquests (RE5, RE6, RE13, PE7) | A | S2 |
+| F51 | Motto "Satyameva Jayate" on the state emblem is from the Mundaka Upanishad | C | S5 |
 
 ## Exam traps (textbooks differ)
 - Decipherment year: NCERT says 1838; many guides say 1837.

@@ -13,7 +13,7 @@ This repository is the single source of truth for a YouTube video studio. You ar
 
 ## Productions
 - `productions/maurya/` - "Maurya: Rise and Fall", AI short film, ScreenWeaver project ZV8ltFyMoY1z1myWrYu4. Scenes 1-6 storyboard panels done; Scene 7 prepared, drafts next. Handoff: `docs/SERVER-HANDOFF.md`.
-- `productions/ashoka/` - Ashoka educational video (students, exam candidates). Script draft 2 (fact-checked) awaiting approval; no ScreenWeaver project yet.
+- `productions/ashoka/` - Ashoka educational video (students, exam candidates). Script draft 3 (story form, `story/script-draft-3.md`) awaiting approval; draft 2 is the fact base; no ScreenWeaver project yet.
 
 ## Skills and handoff
 Project skills are in `.claude/skills/` (mirrored in `studio/skills/`). Server setup and current state: `docs/SERVER-HANDOFF.md`. Check a machine with `tools/bootstrap_check.sh`.
