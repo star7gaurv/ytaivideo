@@ -1,6 +1,6 @@
 # Scene 3 shot prompts
 
-Format as in [[scene-01]]. Narration and dialogue source: [[../story/scene-03]]. Prompts for S22, S24 and S27 corrected 2026-12-08; their images are still the old ones until regenerated.
+Format as in [[scene-01]]. Narration and dialogue source: [[../story/scene-03]]. Prompts for S22, S24 and S27 corrected 2026-12-08; new images approved and applied 2026-12-08.
 
 ## S18 | extreme-long | crane | 6s 
 Aerial view of the capital of Magadha at @places.magadha_kingdom: a great walled timber city between broad rivers, a grand royal palace rising at its centre, red banners, crowded boats and green fields all around. The camera descends slowly towards the palace. Voice-over (V.O., grave, clear): "{{VO:सबसे शक्तिशाली राज्य था मगध}}"

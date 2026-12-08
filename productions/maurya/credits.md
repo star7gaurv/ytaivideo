@@ -23,8 +23,8 @@
 | S47 (approved; media be78ce5b-3fb5-4895-97d7-42ce29382ed6-0, gpt-image-2.5-sunburst, village draft node) | 7 | 395 |
 | S48 draft 1 (rejected: wrong boulder shape; media 1804c4cc-b1d5-47a4-b442-0aa989bdb458-0, gpt-image-2.5-sunburst, village draft node) | 7 | 402 |
 | S48 draft 2 with boulder sheet (approved; media f0522309-11c1-47b8-80d7-5b44776f315d-0) | 10 | 412 |
-| S22 redo draft, staff side (awaiting approval; media a91f0ef5-5ec2-47fd-b3e8-7de61a621613-0) | 5 | 417 |
-| S24 redo draft, staff hand (awaiting approval; media 8ccd7204-e768-4599-9e0e-1f0d57b17a82-0) | 5 | 422 |
-| S27 redo draft, crown plate (awaiting approval; media 4c081baa-f348-4e41-9df5-b643938b6aec-0) | 7 | 429 |
+| S22 redo draft, staff side (approved; media a91f0ef5-5ec2-47fd-b3e8-7de61a621613-0) | 5 | 417 |
+| S24 redo draft, staff hand (approved; media 8ccd7204-e768-4599-9e0e-1f0d57b17a82-0) | 5 | 422 |
+| S27 redo draft, crown plate (approved; media 4c081baa-f348-4e41-9df5-b643938b6aec-0) | 7 | 429 |
 
 Total: 429 credits, about $2.15. Redo rate S37-S46: 16 images for 10 shots.

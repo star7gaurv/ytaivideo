@@ -2,6 +2,9 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (Scene 3 redos approved; owner: "Approve all three")
+- S22, S24, S27 corrected images applied to the shots; each panel prompt cites its approved frame as base image. Scene 3 image fixes closed.
+
 ## 2026-12-08 (open-item pass; owner: "before making draft anything fix all reported things")
 - S22, S24, S27 corrected drafts generated (17 credits) and shown; awaiting approval; shot panels unchanged.
 - S38 and S42-S46 panel prompts: superseded S37 look still replaced by each shot's own approved frame as base image (no credits).

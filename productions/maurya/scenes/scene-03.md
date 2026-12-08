@@ -1,8 +1,6 @@
 # Scene 3 (S18-S36): finished
 
-Closed except three image fixes: corrected drafts generated 2026-12-08, awaiting approval (media ids in credits.md):
-- S22 and S24: the current panels show Chanakya's staff in the LEFT hand; must be RIGHT.
-- S27: the crown lacks the round plate.
+All shots approved. S22, S24 (staff now in the RIGHT hand) and S27 (crown plate) redone and approved 2026-12-08.
 - S31 and S34 differences were kept by the owner's choice.
 - Nanda court sheet: current (checked 2026-12-08, grand throne and lions, matches S19).
 
