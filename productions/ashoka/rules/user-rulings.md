@@ -3,3 +3,4 @@
 - 2026-12-08: "Make sure whatever the information we are using in the script must be true. We do not want any false information to be part of the script as it can be damaging for students future."
 - 2026-12-08: "I want you to include facts and information which is very rare and important. For this explore different different sources"
 - 2026-12-08 (script draft 2): "The story script is fine. But i want it in the form a story, An AI story so that viewers enjoy watching it. Your script is delivery of  information it has not story." Draft 2 is the fact base; the script must be a story with scenes, characters and drama.
+- 2026-12-08 (script standard): "when we make story from history we expect full engagement and full of facts with correct information with youtube hooks and many things that can provide real information for aspirants, students and for general knowledge but it story style."
