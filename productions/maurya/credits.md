@@ -21,5 +21,6 @@
 | S45 (approved) | 7 | 381 |
 | S46 (approved) | 7 | 388 |
 | S47 (approved; media be78ce5b-3fb5-4895-97d7-42ce29382ed6-0, gpt-image-2.5-sunburst, village draft node) | 7 | 395 |
+| S48 draft 1 (shown, awaiting decision; media 1804c4cc-b1d5-47a4-b442-0aa989bdb458-0, gpt-image-2.5-sunburst, village draft node) | 7 | 402 |
 
-Total: 395 credits, about $1.98. Redo rate S37-S46: 16 images for 10 shots.
+Total: 402 credits, about $2.01. Redo rate S37-S46: 16 images for 10 shots.

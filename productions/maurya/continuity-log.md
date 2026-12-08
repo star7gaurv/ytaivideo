@@ -2,6 +2,9 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S48 draft 1)
+- WARNING: the stone seat rendered as a small rectangular block, not the large rounded boulder of S44/S47. Likely cause: no boulder reference cited, text description only. Awaiting owner decision.
+
 ## 2026-12-08 (S47)
 - S47 approved by owner ("Approve S47") and applied to the shot (media be78ce5b-3fb5-4895-97d7-42ce29382ed6-0); panel prompt now cites it as base image.
 - WARNING (minor, accepted with approval): one distant child appears to wear a white top; the well has a wooden frame not seen in S38.

@@ -6,5 +6,5 @@
 | youtube-thumbnail | github.com/charlie947/social-media-skills @ 10ca79c0 | MIT | 2026-12-07, clean markdown | Not installed: assumes a creator face photo and Gemini |
 | youtube-strategy | dgalarza/claude-code-workflows | n/a | Not found in repo at HEAD ce079943 | Not installed |
 | chain-referenced-shortform-video | clawhub.ai (hak1) | MIT-0 | Not audited; registry shows a review-recommended flag | Not installed |
-| ai-film-continuity, new-production-setup, vault-update (includes scene wrap-up) | studio/skills/ (custom) | owner | n/a | Proposed |
+| ai-film-continuity, new-production-setup, vault-update (includes scene wrap-up) | studio/skills/ (custom) | owner | n/a | Installed in .claude/skills/ |
 Rule: vault rulings override any skill.
