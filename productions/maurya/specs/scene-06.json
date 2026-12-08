@@ -38,9 +38,10 @@
         "nanda-soldier"
       ],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 4,
-      "draft_media": "3fa781d2-a554-4901-a4cc-62388f39c8df-0"
+      "draft_media": "3fa781d2-a554-4901-a4cc-62388f39c8df-0",
+      "panel_media": "3fa781d2-a554-4901-a4cc-62388f39c8df-0"
     },
     {
       "id": "S74",
@@ -67,9 +68,10 @@
         "nanda-soldier"
       ],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 5,
-      "draft_media": "fef221f0-757e-40bb-b62d-8000821e0e74-0"
+      "draft_media": "fef221f0-757e-40bb-b62d-8000821e0e74-0",
+      "panel_media": "fef221f0-757e-40bb-b62d-8000821e0e74-0"
     },
     {
       "id": "S76",
@@ -82,9 +84,10 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 5,
-      "draft_media": "7b63a06f-f5e8-4576-b975-08ffc8112fc2-0"
+      "draft_media": "7b63a06f-f5e8-4576-b975-08ffc8112fc2-0",
+      "panel_media": "7b63a06f-f5e8-4576-b975-08ffc8112fc2-0"
     },
     {
       "id": "S77",
@@ -99,9 +102,10 @@
       "looks": {
         "young-chandragupta": "bruised, dust-stained"
       },
-      "status": "pending",
+      "status": "approved",
       "duration_s": 7,
-      "draft_media": "a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0"
+      "draft_media": "a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0",
+      "panel_media": "a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0"
     },
     {
       "id": "S78",
@@ -117,10 +121,11 @@
       "looks": {
         "young-chandragupta": "bruised, dust-stained"
       },
-      "status": "pending",
+      "status": "approved",
       "duration_s": 8,
       "staff_hand": "right",
-      "draft_media": "e32d4913-451d-4f15-b9d8-0409a70f3fec-0"
+      "draft_media": "e32d4913-451d-4f15-b9d8-0409a70f3fec-0",
+      "panel_media": "e32d4913-451d-4f15-b9d8-0409a70f3fec-0"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# Scene 6 framing plan (2026-12-08, not generated)
+# Scene 6 framing plan (2026-12-08; all shots approved)
 
 Locations: `approach-road` and `approach-forest` both use the APPROACH TO PATALIPUTRA AND NEARBY FOREST sheet (media 2fb5c11e-4a75-4a3a-8b3c-375b57ad4b39-0): dirt road, wooden ramparts far left, dense forest right. No separate night forest sheet.
 

@@ -65,10 +65,10 @@
 | S76 draft 1 (replaced by fix; media eb34077a-ac19-499e-9c99-04d810e7d1ee-0) | 7 | 709 |
 | S77 draft 1 (replaced by fix; media a27be4fe-69d7-4ffd-95e8-4e8f63cea0b5-0) | 7 | 716 |
 | S78 draft 1 (replaced by fix; media 466a0bb8-a445-4f93-b915-c6f8c2658bcb-0) | 9 | 725 |
-| S73 fix, armed group (awaiting approval; media 3fa781d2-a554-4901-a4cc-62388f39c8df-0) | 5 | 730 |
-| S75 fix, redrawn, long spears (awaiting approval; media fef221f0-757e-40bb-b62d-8000821e0e74-0) | 7 | 737 |
-| S76 fix, city removed (awaiting approval; media 7b63a06f-f5e8-4576-b975-08ffc8112fc2-0) | 5 | 742 |
-| S77 fix, period sword (awaiting approval; media a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0) | 5 | 747 |
-| S78 fix, period sword (awaiting approval; media e32d4913-451d-4f15-b9d8-0409a70f3fec-0) | 7 | 754 |
+| S73 fix, armed group (approved; media 3fa781d2-a554-4901-a4cc-62388f39c8df-0) | 5 | 730 |
+| S75 fix, redrawn, long spears (approved; media fef221f0-757e-40bb-b62d-8000821e0e74-0) | 7 | 737 |
+| S76 fix, city removed (approved; media 7b63a06f-f5e8-4576-b975-08ffc8112fc2-0) | 5 | 742 |
+| S77 fix, period sword (approved; media a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0) | 5 | 747 |
+| S78 fix, period sword (approved; media e32d4913-451d-4f15-b9d8-0409a70f3fec-0) | 7 | 754 |
 
-Total: 754 credits, about $3.77. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 754 credits, about $3.77. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
