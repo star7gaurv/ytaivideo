@@ -77,12 +77,13 @@
 | S84 draft 1 (approved; media ec7718f1-2e1f-465b-a590-43c978083de2-0, gpt-image-2.5-sunburst, village draft node) | 9 | 805 |
 | S85 draft 1 (approved; media 07002b45-cbd4-477b-90e5-1b844cf22fef-0, gpt-image-2.5-sunburst, village draft node) | 9 | 814 |
 | S82 draft 2 (approved; media 25021e55-5176-4ebb-a715-761b7748651b-0, gpt-image-2.5-sunburst, village draft node) | 9 | 823 |
-| S80 draft 1 (awaiting approval; media 5d4d08f2-f610-4f55-aeef-b15ad55cb857-0, gpt-image-2.5-sunburst, village draft node) | 9 | 832 |
-| S79 draft 1 (awaiting approval; media b35cc6d8-dafd-4682-aaf0-00bd53283af1-0, gpt-image-2.5-sunburst, village draft node) | 7 | 839 |
-| S86 draft 1 (awaiting approval; media 88c13d0f-d3ea-4e6a-a91f-ac6629c74bec-0, gpt-image-2.5-sunburst, village draft node) | 7 | 846 |
-| S87 draft 1 (awaiting approval; media aefbcc30-c15e-4bf7-98e4-5cb48ddf7dfe-0, gpt-image-2.5-sunburst, village draft node) | 9 | 855 |
-| S88 draft 1 (awaiting approval; media e4c8c258-60dd-4f68-b3e8-054381997b1a-0, gpt-image-2.5-sunburst, village draft node) | 5 | 860 |
-| S89 draft 1 (awaiting approval; media 8a1fdac7-1f77-47f6-b6e0-6ad6d25c3169-0, gpt-image-2.5-sunburst, village draft node) | 5 | 865 |
-| S90 draft 1 (awaiting approval; media 201fc1dd-603b-42a5-94c3-d516695e298e-0, gpt-image-2.5-sunburst, village draft node) | 7 | 872 |
+| S80 draft 1 (approved; media 5d4d08f2-f610-4f55-aeef-b15ad55cb857-0, gpt-image-2.5-sunburst, village draft node) | 9 | 832 |
+| S79 draft 1 (approved; media b35cc6d8-dafd-4682-aaf0-00bd53283af1-0, gpt-image-2.5-sunburst, village draft node) | 7 | 839 |
+| S86 draft 1 (approved; media 88c13d0f-d3ea-4e6a-a91f-ac6629c74bec-0, gpt-image-2.5-sunburst, village draft node) | 7 | 846 |
+| S87 draft 1 (rejected: bruise on wrong cheek; media aefbcc30-c15e-4bf7-98e4-5cb48ddf7dfe-0, gpt-image-2.5-sunburst, village draft node) | 9 | 855 |
+| S88 draft 1 (approved; media e4c8c258-60dd-4f68-b3e8-054381997b1a-0, gpt-image-2.5-sunburst, village draft node) | 5 | 860 |
+| S89 draft 1 (approved; media 8a1fdac7-1f77-47f6-b6e0-6ad6d25c3169-0, gpt-image-2.5-sunburst, village draft node) | 5 | 865 |
+| S90 draft 1 (approved; media 201fc1dd-603b-42a5-94c3-d516695e298e-0, gpt-image-2.5-sunburst, village draft node) | 7 | 872 |
+| S87 draft 2 (awaiting approval; media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0, gpt-image-2.5-sunburst, village draft node) | 9 | 881 |
 
-Total: 872 credits, about $4.36. Scene 7 spend so far (two sheets, thirteen drafts): 118 credits, about $0.59. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 881 credits, about $4.41. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

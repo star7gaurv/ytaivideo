@@ -27,9 +27,10 @@
         "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
         "chanakya": "coarse brown shawl over head and shoulders"
       },
-      "status": "pending",
+      "status": "approved",
       "duration_s": 9,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "b35cc6d8-dafd-4682-aaf0-00bd53283af1-0"
     },
     {
       "id": "S80",
@@ -46,9 +47,10 @@
         "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
         "chanakya": "coarse brown shawl over head and shoulders"
       },
-      "status": "pending",
+      "status": "approved",
       "duration_s": 6,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "5d4d08f2-f610-4f55-aeef-b15ad55cb857-0"
     },
     {
       "id": "S81",
@@ -143,9 +145,10 @@
         "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
         "chanakya": "coarse brown shawl over head and shoulders"
       },
-      "status": "pending",
+      "status": "approved",
       "duration_s": 3,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "88c13d0f-d3ea-4e6a-a91f-ac6629c74bec-0"
     },
     {
       "id": "S87",
@@ -177,9 +180,10 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 8,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "e4c8c258-60dd-4f68-b3e8-054381997b1a-0"
     },
     {
       "id": "S89",
@@ -192,9 +196,10 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 8,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "8a1fdac7-1f77-47f6-b6e0-6ad6d25c3169-0"
     },
     {
       "id": "S90",
@@ -210,8 +215,9 @@
         "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
         "chanakya": "coarse brown shawl over head and shoulders"
       },
-      "status": "pending",
-      "duration_s": 7
+      "status": "approved",
+      "duration_s": 7,
+      "panel_media": "201fc1dd-603b-42a5-94c3-d516695e298e-0"
     }
   ]
 }
