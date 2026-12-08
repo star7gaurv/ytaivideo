@@ -1,0 +1,141 @@
+{
+  "scene": 8,
+  "title": "Gathering the frontier",
+  "project_id": "ZV8ltFyMoY1z1myWrYu4",
+  "locations": [
+    "border-village",
+    "forge",
+    "fort-night",
+    "fort-inside",
+    "frontier-vista"
+  ],
+  "forbidden_terms": [
+    "unstitched",
+    "draped cloth"
+  ],
+  "shots": [
+    {
+      "id": "S91",
+      "shot_id": "af25d79b-3b97-4996-ac4f-6171e873786e",
+      "location": "border-village",
+      "shot_value": "medium",
+      "camera": "eye level, static; day",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "leather chest guard and wrist guards as his sheet; bruise healed"
+      },
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S92",
+      "shot_id": "6a3b699e-dbe9-4876-96db-637f8e079e74",
+      "location": "border-village",
+      "shot_value": "long",
+      "camera": "low, along the line of recruits; day",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S93",
+      "shot_id": "8a814597-ccf2-4553-bae2-69380b7990d2",
+      "location": "forge",
+      "shot_value": "close-up",
+      "camera": "side, at anvil height; forge glow",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S94",
+      "shot_id": "f15f68d2-16f1-4df1-97fe-b9be06225673",
+      "location": "border-village",
+      "shot_value": "insert",
+      "camera": "close on the two hands, waist height; day",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S95",
+      "shot_id": "6a906ee3-7f80-45b4-974f-1eb26ff316f4",
+      "location": "fort-night",
+      "shot_value": "long",
+      "camera": "from outside the wall; one lamp, no moon",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S96",
+      "shot_id": "e3818246-1d8c-4bcd-badf-9715f30c842e",
+      "location": "fort-night",
+      "shot_value": "medium-long",
+      "camera": "from inside the approach, gate opening toward camera; no moon",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S97",
+      "shot_id": "859953ea-a13b-45e6-b969-a175cf7e71b4",
+      "location": "fort-inside",
+      "shot_value": "medium",
+      "camera": "handheld, side-on; torch light",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "leather chest guard and wrist guards as his sheet; bruise healed"
+      },
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S98",
+      "shot_id": "8b639c4d-3e2e-4210-9456-fd4b7b0b8808",
+      "location": "fort-inside",
+      "shot_value": "medium-close-up",
+      "camera": "over the captain, eye level; torch light",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "leather chest guard and wrist guards as his sheet; bruise healed"
+      },
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S99",
+      "shot_id": "848853ae-2aeb-4099-a7e3-4cc1a7917728",
+      "location": "frontier-vista",
+      "shot_value": "extreme-long",
+      "camera": "high, slow pan right toward the distant capital; dawn",
+      "characters": [],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 7
+    }
+  ]
+}

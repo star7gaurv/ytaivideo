@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (Scene 8 prepared): S91, S97, S98 relinked from the emperor CHANDRAGUPTA to YOUNG CHANDRAGUPTA (vault and ScreenWeaver; narration unchanged). Open: no fort captain sheet (S97 sets the look); the place sheet shows broken, ruinous fort walls against the "rich or advanced" ruling; banner design undefined (plain cloth proposed); "paper" not to be used for the message (palm leaf).
+
 - 2026-12-08 (Scene 7 closed): S79-S90 approved and applied; S78 retouch and S87 applied; bruise-side blocker resolved. Open: narration estimated about 12 s longer than the shots; mother's dress not verified for the period.
 
 - 2026-12-08: S77 applied (bruise on RIGHT cheek). S78 retouch removed bruise and cut; awaiting approval.

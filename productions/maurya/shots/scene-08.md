@@ -3,7 +3,7 @@
 Format as in [[scene-01]]. Source: [[../story/scene-08]].
 
 ## S91 | medium | none | 4s
-Village chiefs clasp the hand of @characters.chandragupta at @places.border_villages_and_frontier_forts. @characters.narrator (V.O., urgent, gathering): "{{VO:अब मित्र बनाए गए}}"
+Village chiefs clasp the hand of @characters.young_chandragupta at @places.border_villages_and_frontier_forts. @characters.narrator (V.O., urgent, gathering): "{{VO:अब मित्र बनाए गए}}"
 
 ## S92 | long | none | 3s
 Young men join the ranks at @places.border_villages_and_frontier_forts. @characters.narrator keeps speaking
@@ -21,10 +21,10 @@ On a moonless night at @places.border_villages_and_frontier_forts, a spy raises 
 A fort gate swings open in the dark at @places.border_villages_and_frontier_forts. @characters.narrator keeps speaking
 
 ## S97 | medium | handheld | 4s
-@characters.chandragupta disarms the fort captain at @places.border_villages_and_frontier_forts.
+@characters.young_chandragupta disarms the fort captain at @places.border_villages_and_frontier_forts.
 
 ## S98 | medium-close-up | none | 3s
-@characters.chandragupta offers his open hand to the disarmed captain at @places.border_villages_and_frontier_forts.
+@characters.young_chandragupta offers his open hand to the disarmed captain at @places.border_villages_and_frontier_forts.
 
 ## S99 | extreme-long | pan-right | 7s
 Fort after fort at @places.border_villages_and_frontier_forts raises a new banner, each one closer to the distant capital.

@@ -30,7 +30,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Credits spent: 896 (about $4.48), see `productions/maurya/credits.md`.
 
 ### Next step
-Prepare Scene 8 (border villages and frontier forts montage, 9 shots): spec, framing plan, sheet check; no generation without owner approval.
+Scene 8 (S91-S99) prepared: `specs/scene-08.json`, `prompts/scene-08-plan.md`. Draft all nine, S97 before S98 (about 75 credits, owner approval needed).
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
