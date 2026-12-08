@@ -55,6 +55,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (hut exterior sheet): "Keep current sheet" - the VILLAGE HUT sheet stays as it is; no new generation.
 
+- 2026-12-08 (Scene 7): "Draft all seven" - draft run S79, S80, S86-S90 approved; nothing applied to shots.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (S79, S80, S86-S90 drafts, awaiting approval): BLOCKER S87 bruise is on the pupil's LEFT cheek; it is on the RIGHT cheek in S80, S86, S90. WARNING S87 shows several lit windows; S79 has only one lit doorway. S80 is the disguise look.
+
 - 2026-12-08: owner kept the VILLAGE HUT exterior sheet; timber framing and rough lane accepted. Closes the "correct before S79, S80" item.
 
 - 2026-12-08: S82 applied; hut interior shots S81-S85 complete. Next: correct the hut exterior sheet before S79, S80.

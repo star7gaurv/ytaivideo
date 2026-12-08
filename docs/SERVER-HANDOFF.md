@@ -27,11 +27,11 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 ## Current state (handoff 2026-12-08)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-6 (S1-S78). Last approved: S73, S75-S78 ("Approve all five").
-- Scene 7 (S79-S90): S81-S85 approved and applied, 7 not drafted. Spec `productions/maurya/specs/scene-07.json`, framing plan `prompts/scene-07-plan.md`.
-- Credits spent: 823 (about $4.12), see `productions/maurya/credits.md`.
+- Scene 7 (S79-S90): S81-S85 approved and applied, 7 drafted. Spec `productions/maurya/specs/scene-07.json`, framing plan `prompts/scene-07-plan.md`.
+- Credits spent: 872 (about $4.36), see `productions/maurya/credits.md`.
 
 ### Next step
-Draft S79, S80, S86-S90 with the current hut sheet, which the owner kept (owner approval needed). S81-S85 are done. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
+Owner decision on S79, S80, S86-S90 drafts (see credits.md); S87 needs a redo (bruise side). S81-S85 are done. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.

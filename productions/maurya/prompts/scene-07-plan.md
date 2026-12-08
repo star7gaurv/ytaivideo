@@ -27,3 +27,6 @@ Interior of a simple, clean Indian village hut at night, hearth light: ochre mud
 - S83 (child): 85mm close-up facing right, right hand pulled to chest, crying, no wound.
 - S84 (mother, child): medium side two-shot inside, child left, mother right, she blows on his right fingertips, fond mock-scolding.
 - S85 (mother, plate): low oblique insert, finger dents and steam at centre, her right hand from frame right pointing at the near edge.
+
+## S79, S80, S86-S90 draft 1 (disguise look: S80, media 5d4d08f2-f610-4f55-aeef-b15ad55cb857-0)
+Disguise: coarse dark-brown wool shawl over head and shoulders, plain undyed lower cloth, sandals; no armour. Prompts follow the framing lines above; S89 cites S88 (media e4c8c258-60dd-4f68-b3e8-054381997b1a-0) for the circle and stone.

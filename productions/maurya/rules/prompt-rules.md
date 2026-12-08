@@ -38,3 +38,4 @@ Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on refer
 - When a cart wheel is held or refitted, state "no other loose wheel or part anywhere on the ground" (S49 draft 1 added a third wheel).
 - An edit prompt did not move a staff to the other hand (S58). Regenerate with new blocking instead of editing hand swaps on distant figures.
 - In a hand insert, state "exactly one hand in the whole picture, the other hand outside the frame" (S82 draft 1 added a second hand).
+- Name the side of any wound ("bruise on his RIGHT cheek"); in a profile that shows the other side, state that the visible cheek is clean (S87 moved the bruise).
