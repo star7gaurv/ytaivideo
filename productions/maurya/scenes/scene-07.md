@@ -6,7 +6,7 @@ Generated from the spec file. Edit the JSON, not this file.
 |---|---|---|---|---|---|---|
 | S79 | hut-lane | long | follow from behind; moonlit lane | chanakya, young-chandragupta | pending |  |
 | S80 | hut-outside | medium | from the front, doorway glow on their faces | chanakya, young-chandragupta | pending |  |
-| S81 | hut-inside | medium-long | slow dolly-in through the doorway frame | village-mother, hungry-child | pending |  |
+| S81 | hut-inside | medium-long | slow dolly-in through the doorway frame | village-mother, hungry-child | approved | f1d54249-f4f9-4d6f-815c-75aca37dd0f1-0 |
 | S82 | hut-inside | insert | top-down on the plate | hungry-child | pending |  |
 | S83 | hut-inside | close-up | eye level of the child | hungry-child | pending |  |
 | S84 | hut-inside | medium | side two-shot by the hearth | village-mother, hungry-child | pending |  |

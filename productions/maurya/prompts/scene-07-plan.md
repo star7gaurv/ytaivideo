@@ -1,4 +1,4 @@
-# Scene 7 framing plan (2026-12-08, not generated)
+# Scene 7 framing plan (2026-12-08, S81 approved)
 
 Locations: `hut-lane`, `hut-outside` and `hut-inside` use the VILLAGE HUT sheet (media 65745a02-0ae1-43d8-a691-8d9bda092751-0). The plate uses the KHICHDI PLATE sheet (media 53c1f735-5b80-4f3b-b65f-bfaa0c9f0e65-0).
 

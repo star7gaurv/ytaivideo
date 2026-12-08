@@ -45,6 +45,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (Scene 7): "Approve, draft S81" - VILLAGE MOTHER and HUNGRY CHILD sheets approved; one S81 draft approved; nothing applied to the shot.
 
+- 2026-12-08 (S81): "Approve S81" - draft 1 approved and applied; it is the hut interior look.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 
