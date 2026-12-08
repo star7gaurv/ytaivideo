@@ -24,7 +24,7 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 - Different shots at the same location need different camera positions.
 - Default sheet templates of ScreenWeaver say "3D previs". Replace them with the photorealistic live-action wording before generating a sheet (done for GUARDIAN; other sheets not yet checked).
 
-- Interior sheets before the 1st century CE: state "no statues, idols or religious images" (the study room sheet added a Buddha figure).
+- Interior sheets before the 1st century CE: state "no statues, idols or religious images" (the study room sheet added a Buddha figure). State the same in exterior shots with monumental buildings (S71 shows doubtful figures by the entrance).
 
 - A child "charging in anger with a sword" was rejected by the image safety filter (S63, no charge). Word it as a supervised practice lesson with blunt wooden practice swords, opponents apart.
 - State a hand prop's shape (sword guard) and small prop colours (pebbles) in every shot that shows them (S63/S64 sword, S68/S70 pebbles drifted).

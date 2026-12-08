@@ -12,7 +12,7 @@ This repository is the single source of truth for a YouTube video studio. You ar
 4. State in one line: active production, current scene, last approved item, pending approvals.
 
 ## Productions
-- `productions/maurya/` - "Maurya: Rise and Fall", AI short film, ScreenWeaver project ZV8ltFyMoY1z1myWrYu4. Scenes 1-4 storyboard panels done; Scene 5 next.
+- `productions/maurya/` - "Maurya: Rise and Fall", AI short film, ScreenWeaver project ZV8ltFyMoY1z1myWrYu4. Scenes 1-5 storyboard panels done; Scene 6 next.
 
 ## Skills and handoff
 Project skills are in `.claude/skills/` (mirrored in `studio/skills/`). Server setup and current state: `docs/SERVER-HANDOFF.md`. Check a machine with `tools/bootstrap_check.sh`.

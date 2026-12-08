@@ -1,4 +1,4 @@
-# Scene 5 framing plan (2026-12-08, not generated)
+# Scene 5 framing plan (2026-12-08; all shots approved)
 
 Locations: `tak-court` uses the existing TAKSHASHILA sheet. `tak-training` (open earthen practice yard by timber colonnades) and `tak-study` (small timber room, floor mat, one oil lamp) have their own sheets (created 2026-12-08).
 

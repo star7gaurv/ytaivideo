@@ -26,7 +26,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (update on handoff)
-- Production `maurya`: Scenes 1-4 storyboard panels done (S1-S61); Scene 5 (from S62) next.
+- Production `maurya`: Scenes 1-5 storyboard panels done (S1-S71); Scene 6 (from S72) next.
 - Open: S22 and S24 staff in left hand; S27 crown plate; AMBHI description still says "unstitched draped cloth" (proposed wording in continuity-log.md, awaiting approval); sweep of "3D previs" sheet templates; 24 reference-sheet prompts and all shot panel prompts not yet exported to prompts/.
 - Channel: not created yet (fields in the studio Context are blank).
 

@@ -41,9 +41,10 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 4,
-      "draft_media": "351ad7d8-2c0d-46a0-ad88-432c40853bdd-0"
+      "draft_media": "351ad7d8-2c0d-46a0-ad88-432c40853bdd-0",
+      "panel_media": "351ad7d8-2c0d-46a0-ad88-432c40853bdd-0"
     },
     {
       "id": "S64",
@@ -158,10 +159,11 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 10,
       "staff_hand": "right",
-      "draft_media": "a2884883-5f77-4d47-a246-abc31dd3495a-0"
+      "draft_media": "a2884883-5f77-4d47-a246-abc31dd3495a-0",
+      "panel_media": "a2884883-5f77-4d47-a246-abc31dd3495a-0"
     },
     {
       "id": "S71",

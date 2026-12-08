@@ -55,7 +55,7 @@
 | S69 draft 1 (approved; media 867b9da0-c66a-49b6-9add-5d58f15aa331-0) | 7 | 641 |
 | S70 draft 1 (replaced by fix; media 120e4a13-cbaa-4069-b275-0030b8913d78-0) | 9 | 650 |
 | S71 draft 1 (approved; media 718625d7-dda8-4041-a17a-19f93212e7bc-0) | 7 | 657 |
-| S63 fix, sword guard (awaiting approval; media 351ad7d8-2c0d-46a0-ad88-432c40853bdd-0) | 7 | 664 |
-| S70 fix, pale pebbles (awaiting approval; media a2884883-5f77-4d47-a246-abc31dd3495a-0) | 7 | 671 |
+| S63 fix, sword guard (approved; media 351ad7d8-2c0d-46a0-ad88-432c40853bdd-0) | 7 | 664 |
+| S70 fix, pale pebbles (approved; media a2884883-5f77-4d47-a246-abc31dd3495a-0) | 7 | 671 |
 
-Total: 671 credits, about $3.36. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 671 credits, about $3.36. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
