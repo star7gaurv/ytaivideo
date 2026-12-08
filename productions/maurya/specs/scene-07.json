@@ -1,0 +1,212 @@
+{
+  "scene": 7,
+  "title": "The khichdi lesson",
+  "project_id": "ZV8ltFyMoY1z1myWrYu4",
+  "locations": [
+    "hut-lane",
+    "hut-inside",
+    "hut-outside"
+  ],
+  "forbidden_terms": [
+    "unstitched",
+    "draped cloth"
+  ],
+  "shots": [
+    {
+      "id": "S79",
+      "shot_id": "60dea324-5ef4-40c5-aa12-60a5adb4ae33",
+      "location": "hut-lane",
+      "shot_value": "long",
+      "camera": "follow from behind; moonlit lane",
+      "characters": [
+        "chanakya",
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
+        "chanakya": "coarse brown shawl over head and shoulders"
+      },
+      "status": "pending",
+      "duration_s": 9,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S80",
+      "shot_id": "f8c4ee13-3abe-409f-b835-07dd71851332",
+      "location": "hut-outside",
+      "shot_value": "medium",
+      "camera": "from the front, doorway glow on their faces",
+      "characters": [
+        "chanakya",
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
+        "chanakya": "coarse brown shawl over head and shoulders"
+      },
+      "status": "pending",
+      "duration_s": 6,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S81",
+      "shot_id": "3d09fee1-c495-49d3-9102-e3ad854eca71",
+      "location": "hut-inside",
+      "shot_value": "medium-long",
+      "camera": "slow dolly-in through the doorway frame",
+      "characters": [
+        "village-mother",
+        "hungry-child"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 11
+    },
+    {
+      "id": "S82",
+      "shot_id": "d39ee42f-dfb0-4c52-b287-3940ef3d0727",
+      "location": "hut-inside",
+      "shot_value": "insert",
+      "camera": "top-down on the plate",
+      "characters": [
+        "hungry-child"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S83",
+      "shot_id": "a7eac4cd-bc7f-4f9d-b85c-fa5c19ef29a8",
+      "location": "hut-inside",
+      "shot_value": "close-up",
+      "camera": "eye level of the child",
+      "characters": [
+        "hungry-child"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 2.5
+    },
+    {
+      "id": "S84",
+      "shot_id": "f65bb114-1c62-45d9-b021-408b25e3d02d",
+      "location": "hut-inside",
+      "shot_value": "medium",
+      "camera": "side two-shot by the hearth",
+      "characters": [
+        "village-mother",
+        "hungry-child"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S85",
+      "shot_id": "7579ff6b-d465-42be-b1f9-1e6e2a820989",
+      "location": "hut-inside",
+      "shot_value": "insert",
+      "camera": "low oblique across the plate",
+      "characters": [
+        "village-mother"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3.5
+    },
+    {
+      "id": "S86",
+      "shot_id": "1699d654-1d02-42e3-a895-067b1078bfb5",
+      "location": "hut-outside",
+      "shot_value": "medium-close-up",
+      "camera": "side, by the doorway; both listening",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [
+        "young-chandragupta"
+      ],
+      "looks": {
+        "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
+        "chanakya": "coarse brown shawl over head and shoulders"
+      },
+      "status": "pending",
+      "duration_s": 3,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S87",
+      "shot_id": "0da50cb7-3e2b-4d98-93e9-86931e2aa42c",
+      "location": "hut-outside",
+      "shot_value": "medium",
+      "camera": "profile two-shot, facing each other",
+      "characters": [
+        "chanakya",
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
+        "chanakya": "coarse brown shawl over head and shoulders"
+      },
+      "status": "pending",
+      "duration_s": 5,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S88",
+      "shot_id": "e54bf06e-230c-4c44-9995-289035149038",
+      "location": "hut-outside",
+      "shot_value": "insert",
+      "camera": "top-down on the dust",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 8,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S89",
+      "shot_id": "8c0bcfd6-de40-4e8f-9954-5a4ebbc6b492",
+      "location": "hut-outside",
+      "shot_value": "insert",
+      "camera": "low angle along the dust circle",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 8,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S90",
+      "shot_id": "a93cf251-5a15-41e0-a101-9313d981c6ea",
+      "location": "hut-outside",
+      "shot_value": "close-up",
+      "camera": "eye level, warm light from below left",
+      "characters": [
+        "young-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {
+        "young-chandragupta": "bruised, coarse brown shawl, no leather armour",
+        "chanakya": "coarse brown shawl over head and shoulders"
+      },
+      "status": "pending",
+      "duration_s": 7
+    }
+  ]
+}

@@ -3,10 +3,10 @@
 Format as in [[scene-01]]. Source: [[../story/scene-07]].
 
 ## S79 | long | camera-follow | 9s
-@characters.chanakya_loose_hair and a bruised @characters.chandragupta, disguised in coarse cloth, walk through dark lanes near @places.village_hut. @characters.narrator (V.O., quiet, reflective): "{{VO:चूक कहाँ हुई?}}"
+@characters.chanakya_loose_hair and a bruised @characters.young_chandragupta, disguised in coarse cloth, walk through dark lanes near @places.village_hut. @characters.narrator (V.O., quiet, reflective): "{{VO:चूक कहाँ हुई?}}"
 
 ## S80 | medium | none | 6s
-Tired and hungry, @characters.chanakya_loose_hair and @characters.chandragupta stop outside @places.village_hut. @characters.narrator keeps speaking
+Tired and hungry, @characters.chanakya_loose_hair and @characters.young_chandragupta stop outside @places.village_hut. @characters.narrator keeps speaking
 
 ## S81 | medium-long | dolly-in | 11s
 Through the doorway of @places.village_hut, by the hearth fire, @characters.village_mother serves hot @objects.khichdi_plate to @characters.hungry_child. @characters.narrator keeps speaking
@@ -24,10 +24,10 @@ Through the doorway of @places.village_hut, by the hearth fire, @characters.vill
 @characters.village_mother points to the cooler edge of @objects.khichdi_plate in @places.village_hut. @characters.narrator keeps speaking
 
 ## S86 | medium-close-up | none | 3s
-Outside @places.village_hut, @characters.chanakya_loose_hair and @characters.chandragupta freeze and listen. @characters.narrator keeps speaking
+Outside @places.village_hut, @characters.chanakya_loose_hair and @characters.young_chandragupta freeze and listen. @characters.narrator keeps speaking
 
 ## S87 | medium | none | 5s
-@characters.chanakya_loose_hair and @characters.chandragupta look at each other outside @places.village_hut. @characters.narrator (V.O., knowing, light): "{{VO:इस कहानी की सीख}}"
+@characters.chanakya_loose_hair and @characters.young_chandragupta look at each other outside @places.village_hut. @characters.narrator (V.O., knowing, light): "{{VO:इस कहानी की सीख}}"
 
 ## S88 | insert | none | 8s
 @characters.chanakya_loose_hair draws a large circle in the dust outside @places.village_hut with a stone at its centre for Pataliputra. @characters.narrator keeps speaking
@@ -36,5 +36,5 @@ Outside @places.village_hut, @characters.chanakya_loose_hair and @characters.cha
 @characters.chanakya_loose_hair marks the outer edge of the dust circle point by point outside @places.village_hut. @characters.narrator keeps speaking
 
 ## S90 | close-up | none | 7s
-The eyes of @characters.chandragupta light up with understanding outside @places.village_hut. @characters.narrator keeps speaking
+The eyes of @characters.young_chandragupta light up with understanding outside @places.village_hut. @characters.narrator keeps speaking
 

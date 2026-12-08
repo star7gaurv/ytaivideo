@@ -1,0 +1,20 @@
+# Scene 7 framing plan (2026-12-08, not generated)
+
+Locations: `hut-lane`, `hut-outside` and `hut-inside` use the VILLAGE HUT sheet (media 65745a02-0ae1-43d8-a691-8d9bda092751-0). The plate uses the KHICHDI PLATE sheet (media 53c1f735-5b80-4f3b-b65f-bfaa0c9f0e65-0).
+
+Continuity: faces from the CHANAKYA LOOSE HAIR and YOUNG CHANDRAGUPTA sheets; disguise is a coarse brown shawl on both, no leather armour, bruise on his cheek. Chanakya's staff in the right hand, and he draws with its tip. Mother and child need sheets before drafting. The mother's words are never shown as speech: narrator only.
+
+- S79: Seen from behind, the two walk a narrow moonlit lane toward one lit doorway.
+- S80: Both stop, tired, warm doorway light on their faces.
+- S81: Framed by the doorway: hearth fire, the mother serving from a pot onto the plate, the child seated.
+- S82: The child's fingers in the middle of the steaming plate.
+- S83: The child pulls his hand to his chest and cries.
+- S84: The mother holds his fingers and blows on them, smiling.
+- S85: Her finger points at the rim of the plate; the steaming centre untouched.
+- S86: Chanakya in focus, head turned to the doorway, Chandragupta soft behind; both still.
+- S87: The two face each other, a look of recognition.
+- S88: The staff tip draws a large circle in the dust; one stone at its centre.
+- S89: The staff tip presses marks one by one round the outer edge.
+- S90: His eyes lift, understanding.
+
+Narration timing (words at an assumed 2.2 per second): S79-S81 72 words need about 33 s of 26 s; S82-S86 39 words need about 18 s of 16 s; S87-S90 69 words need about 31 s of 28 s. Estimate only.
