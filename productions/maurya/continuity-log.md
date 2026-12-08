@@ -2,6 +2,11 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S49 draft 1)
+- BLOCKER: a third wheel lies on the ground (cart has two). Likely cause: the cart sheet shows a loose wheel and the prompt did not forbid other loose parts.
+- WARNING: both boys' lower cloths read as sewn trousers rather than wrapped cloth.
+- Awaiting owner decision. Shot unchanged.
+
 ## 2026-12-08 (Scene 3 redos approved; owner: "Approve all three")
 - S22, S24, S27 corrected images applied to the shots; each panel prompt cites its approved frame as base image. Scene 3 image fixes closed.
 

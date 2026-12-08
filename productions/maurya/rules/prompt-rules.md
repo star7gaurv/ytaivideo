@@ -26,3 +26,4 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 
 ## Cost per image (observed)
 Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on references; 19 with seven references.
+- When a cart wheel is held or refitted, state "no other loose wheel or part anywhere on the ground" (S49 draft 1 added a third wheel).
