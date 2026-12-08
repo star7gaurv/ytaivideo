@@ -1,0 +1,168 @@
+{
+  "scene": 5,
+  "title": "Takshashila montage",
+  "project_id": "ZV8ltFyMoY1z1myWrYu4",
+  "locations": [
+    "tak-court",
+    "tak-training",
+    "tak-study"
+  ],
+  "forbidden_terms": [
+    "unstitched",
+    "draped cloth"
+  ],
+  "shots": [
+    {
+      "id": "S62",
+      "shot_id": "bbbbbdfb-3f5c-4532-97dc-a19cac728106",
+      "location": "tak-court",
+      "shot_value": "extreme-long",
+      "camera": "high crane descending, behind the travellers",
+      "characters": [
+        "chanakya",
+        "boy-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 10,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S63",
+      "shot_id": "1640d879-303c-49ed-a3b1-421e0c73e8a0",
+      "location": "tak-training",
+      "shot_value": "medium-long",
+      "camera": "eye level, side view; blue pre-dawn light",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S64",
+      "shot_id": "aefd1cd6-60e1-4d68-bc9f-f83c93cb16c7",
+      "location": "tak-training",
+      "shot_value": "medium",
+      "camera": "low angle near the ground; blue pre-dawn light",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 3
+    },
+    {
+      "id": "S65",
+      "shot_id": "778b90c6-2b61-4da6-8323-8aac4f1e339b",
+      "location": "tak-training",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, static; first light",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [
+        "chanakya"
+      ],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S66",
+      "shot_id": "af5cfa2d-2d30-482e-96ef-24f9d35b1729",
+      "location": "tak-training",
+      "shot_value": "long",
+      "camera": "pan-follow, side view; morning dust",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S67",
+      "shot_id": "952037fa-5c96-4e24-8d39-4c9ca3fd47b0",
+      "location": "tak-training",
+      "shot_value": "medium-long",
+      "camera": "eye level, static; warm morning",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 4
+    },
+    {
+      "id": "S68",
+      "shot_id": "67a0c43e-3cc3-4ca0-a8a9-31b58a9fcc77",
+      "location": "tak-study",
+      "shot_value": "insert",
+      "camera": "top-down on the floor; one oil lamp at night",
+      "characters": [
+        "chanakya",
+        "boy-chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 5,
+      "staff_hand": "right"
+    },
+    {
+      "id": "S69",
+      "shot_id": "f7485f39-2271-4975-9d98-7497a5b4963d",
+      "location": "tak-training",
+      "shot_value": "medium-long",
+      "camera": "slight low angle; blue pre-dawn light",
+      "characters": [
+        "chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 7,
+      "notes": "blocked: CHANDRAGUPTA sheet is the bearded emperor; needs a young look"
+    },
+    {
+      "id": "S70",
+      "shot_id": "ce22a92d-26ac-41f7-a766-689495e8863d",
+      "location": "tak-study",
+      "shot_value": "medium",
+      "camera": "eye level, side two-shot; one oil lamp",
+      "characters": [
+        "chanakya",
+        "chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 10,
+      "staff_hand": "right",
+      "notes": "blocked: CHANDRAGUPTA sheet is the bearded emperor; needs a young look"
+    },
+    {
+      "id": "S71",
+      "shot_id": "9ccb2e5c-f8e8-42b3-a8eb-438129a13fee",
+      "location": "tak-court",
+      "shot_value": "medium-close-up",
+      "camera": "slow dolly-in, eye level; sunrise",
+      "characters": [
+        "chandragupta"
+      ],
+      "background_characters": [],
+      "looks": {},
+      "status": "pending",
+      "duration_s": 9,
+      "notes": "blocked: CHANDRAGUPTA sheet is the bearded emperor; needs a young look"
+    }
+  ]
+}
