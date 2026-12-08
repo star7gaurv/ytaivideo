@@ -1,8 +1,8 @@
 # Scene 5 framing plan (2026-12-08, not generated)
 
-Locations: `tak-court` uses the existing TAKSHASHILA sheet. `tak-training` (open earthen practice yard by timber colonnades) and `tak-study` (small timber room, floor mat, one oil lamp) have no sheet; creating them needs owner approval.
+Locations: `tak-court` uses the existing TAKSHASHILA sheet. `tak-training` (open earthen practice yard by timber colonnades) and `tak-study` (small timber room, floor mat, one oil lamp) have their own sheets (created 2026-12-08).
 
-Continuity: boy sheet in S63-S68, S69-S71 need a young look (about eighteen, no beard, no circlet); the existing CHANDRAGUPTA sheet shows a bearded emperor and cannot be used (new element needs owner approval); Chanakya loose hair; wooden sword is one plain practice sword, same in S63-S65; large dark stone is the same in S68 and S71.
+Continuity: boy sheet in S63-S68, YOUNG CHANDRAGUPTA sheet in S69-S71 (about eighteen, no beard, no circlet); Chanakya loose hair; wooden sword is one plain practice sword, same in S63-S65; large dark stone is the same in S68 and S71.
 
 - S62: Chanakya (left, staff in right hand) and the boy enter from lower left, backs to camera, walking into the great court; students from many lands cross it.
 - S63: Boy at left charges right, wooden sword raised in right hand, angry face; unnamed senior student at right, calm, sword ready. No Chanakya.

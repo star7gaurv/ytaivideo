@@ -11,6 +11,6 @@ Generated from the spec file. Edit the JSON, not this file.
 | S66 | tak-training | long | pan-follow, side view; morning dust | boy-chandragupta | pending |  |
 | S67 | tak-training | medium-long | eye level, static; warm morning | boy-chandragupta | pending |  |
 | S68 | tak-study | insert | top-down on the floor; one oil lamp at night | chanakya, boy-chandragupta | pending |  |
-| S69 | tak-training | medium-long | slight low angle; blue pre-dawn light | chandragupta | pending |  |
-| S70 | tak-study | medium | eye level, side two-shot; one oil lamp | chanakya, chandragupta | pending |  |
-| S71 | tak-court | medium-close-up | slow dolly-in, eye level; sunrise | chandragupta | pending |  |
+| S69 | tak-training | medium-long | slight low angle; blue pre-dawn light | young-chandragupta | pending |  |
+| S70 | tak-study | medium | eye level, side two-shot; one oil lamp | chanakya, young-chandragupta | pending |  |
+| S71 | tak-court | medium-close-up | slow dolly-in, eye level; sunrise | young-chandragupta | pending |  |

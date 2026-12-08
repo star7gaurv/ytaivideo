@@ -30,6 +30,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (Scene 5): "Create three sheets" - approved new elements YOUNG CHANDRAGUPTA, TAKSHASHILA TRAINING GROUND, TAKSHASHILA STUDY ROOM and their sheets.
 
+- 2026-12-08 (Scene 5 sheets): "Approve and fix" - YOUNG CHANDRAGUPTA and TRAINING GROUND sheets approved; one edit of the study room sheet approved.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 

@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: Statue removed from the study room sheet (edit, awaiting approval). S63-S71 shot texts linked to YOUNG CHANDRAGUPTA, TRAINING GROUND and STUDY ROOM; narration unchanged.
+
 - 2026-12-08: Scene 5 sheets generated, awaiting approval. TAKSHASHILA STUDY ROOM sheet shows a seated Buddha figure in a niche: anachronistic for the 4th century BCE, must be removed before use.
 
 - 2026-12-08: Scene 5 prepared (nothing generated). Open: CHANDRAGUPTA sheet (media 814acfbe-e0c3-49ba-8f15-4d45b6eac450-0) is a bearded emperor with circlet, unusable for S69-S71; no training ground or study room sheet; narration likely longer than the shot durations (estimate in prompts/scene-05-plan.md); Takshashila "dressed stone" architecture is not verified for the 4th century BCE.

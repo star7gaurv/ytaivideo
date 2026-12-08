@@ -124,13 +124,12 @@
       "shot_value": "medium-long",
       "camera": "slight low angle; blue pre-dawn light",
       "characters": [
-        "chandragupta"
+        "young-chandragupta"
       ],
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 7,
-      "notes": "blocked: CHANDRAGUPTA sheet is the bearded emperor; needs a young look"
+      "duration_s": 7
     },
     {
       "id": "S70",
@@ -140,14 +139,13 @@
       "camera": "eye level, side two-shot; one oil lamp",
       "characters": [
         "chanakya",
-        "chandragupta"
+        "young-chandragupta"
       ],
       "background_characters": [],
       "looks": {},
       "status": "pending",
       "duration_s": 10,
-      "staff_hand": "right",
-      "notes": "blocked: CHANDRAGUPTA sheet is the bearded emperor; needs a young look"
+      "staff_hand": "right"
     },
     {
       "id": "S71",
@@ -156,13 +154,12 @@
       "shot_value": "medium-close-up",
       "camera": "slow dolly-in, eye level; sunrise",
       "characters": [
-        "chandragupta"
+        "young-chandragupta"
       ],
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 9,
-      "notes": "blocked: CHANDRAGUPTA sheet is the bearded emperor; needs a young look"
+      "duration_s": 9
     }
   ]
 }
