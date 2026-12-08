@@ -2,6 +2,13 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (open-item pass; owner: "before making draft anything fix all reported things")
+- S22, S24, S27 corrected drafts generated (17 credits) and shown; awaiting approval; shot panels unchanged.
+- S38 and S42-S46 panel prompts: superseded S37 look still replaced by each shot's own approved frame as base image (no credits).
+- CORRECTION: the Nanda court sheet is not outdated. Current sheet (media 11596672-223b-4309-88e4-d4db7e9a191f) matches S19 (grand throne, lions). Earlier "outdated" entries are closed.
+- Open, owner decision: S50 left-hand alms gesture; dusk location sheet for S59-S61.
+- Not checked: panel prompts of S1-S36 except the S22/S24/S27 fix (S1-S36 action text was read); sheet prompts other than Ambhi's. Check each before any regeneration.
+
 ## 2026-12-08 (S48)
 - S48 draft 2 approved by owner ("Approve S48") and applied to the shot (media f0522309-11c1-47b8-80d7-5b44776f315d-0); panel prompt cites it as base image.
 
