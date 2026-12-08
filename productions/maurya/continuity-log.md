@@ -112,3 +112,5 @@ Newest first. Record every inconsistency found, every fix, every open item.
 ## 2026-12-07 (S46)
 - S46 approved by owner ("yes") and applied to the shot (draft media bd7c18f3-12eb-475b-a385-44226e75164d-0, Chanakya close-up, serious/attentive, loose tuft, looking frame right). Tool result confirmed the panel was set.
 - Owner: channel not created yet; channel name, niche, audience and standard length to be filled in later (studio Context).
+
+- 2026-12-08 WARNING (found in Ashoka research): scene 16 narration dates the Brahmi breakthrough to 1837; NCERT Class 12 gives 1838 for Asokan Brahmi. Narration unchanged; owner to decide.
