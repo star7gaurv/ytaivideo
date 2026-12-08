@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: NANDA SOLDIER element and sheet created and linked in S73, S75 (resolves the missing soldier sheet; use it again in Scene 9). Sheet matches the S28/S29 uniform and adds a tall oval shield.
+
 - 2026-12-08 (Scene 6 prepared): resolved - S72, S76-S78 relinked to YOUNG CHANDRAGUPTA (vault and ScreenWeaver, narration unchanged). Open: no Nanda soldier sheet although soldiers recur (S73, S75, Scene 9); narration estimated about 9 s longer than the shots; arms and dress of both sides not verified for the period.
 
 - 2026-12-08 (Scene 5 closed): S62-S71 approved; all ten panels verified with list_shots and view_media. Open: S71 background shows small white figures by the hall entrance that may read as statues (UNCONFIRMED, anachronism risk); narration estimated about 10 s longer than the shots; Takshashila stone architecture not verified for the 4th century BCE; S72-S78 cite the bearded emperor CHANDRAGUPTA although the story is still his youth (resolve before Scene 6).

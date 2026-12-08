@@ -57,5 +57,6 @@
 | S71 draft 1 (approved; media 718625d7-dda8-4041-a17a-19f93212e7bc-0) | 7 | 657 |
 | S63 fix, sword guard (approved; media 351ad7d8-2c0d-46a0-ad88-432c40853bdd-0) | 7 | 664 |
 | S70 fix, pale pebbles (approved; media a2884883-5f77-4d47-a246-abc31dd3495a-0) | 7 | 671 |
+| NANDA SOLDIER sheet (media 1dc04960-7332-4e12-8147-168867333030-0) | 5 | 676 |
 
-Total: 671 credits, about $3.36. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 676 credits, about $3.38. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

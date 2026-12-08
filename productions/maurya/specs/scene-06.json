@@ -32,7 +32,9 @@
       "shot_value": "extreme-long",
       "camera": "steep top-down; overcast day",
       "characters": [],
-      "background_characters": [],
+      "background_characters": [
+        "nanda-soldier"
+      ],
       "looks": {},
       "status": "pending",
       "duration_s": 4
@@ -56,7 +58,9 @@
       "shot_value": "long",
       "camera": "low, facing back down the road away from the city",
       "characters": [],
-      "background_characters": [],
+      "background_characters": [
+        "nanda-soldier"
+      ],
       "looks": {},
       "status": "pending",
       "duration_s": 5

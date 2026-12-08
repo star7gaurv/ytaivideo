@@ -79,3 +79,6 @@ A village boy of about six, tousled hair, simple short cotton cloth, expressive 
 
 ## YOUNG CHANDRAGUPTA (`@characters.young_chandragupta`, sheet: yes)
 Chandragupta as a trainee warrior of about eighteen at Takshashila, 4th century BCE: lean athletic build, steady intelligent eyes, shoulder-length dark hair tied back, completely clean-shaven. Plain undyed cotton lower cloth wrapped and pleated to the knees, a plain cloth waist sash, a simple brown leather chest guard and leather wrist guards, bare arms, plain leather sandals. No beard, no moustache, no crown or circlet, no gold, no saffron royal cloth.
+
+## NANDA SOLDIER (`@characters.nanda_soldier`, sheet: yes)
+A foot soldier of the Nanda army of Magadha, 4th century BCE: a fit adult man with a dark moustache and short beard, a tightly wound maroon turban, a sleeveless maroon tunic to the knees over maroon lower cloth, two crossed brown leather straps with a round bronze disc on the chest, a broad leather belt, leather wrist guards, plain leather sandals. Carries a long iron-tipped spear and a tall narrow rawhide shield. No metal helmet, no full armour, no gold.

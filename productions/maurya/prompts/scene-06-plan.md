@@ -2,7 +2,7 @@
 
 Locations: `approach-road` and `approach-forest` both use the APPROACH TO PATALIPUTRA AND NEARBY FOREST sheet (media 2fb5c11e-4a75-4a3a-8b3c-375b57ad4b39-0): dirt road, wooden ramparts far left, dense forest right. No separate night forest sheet.
 
-Continuity: YOUNG CHANDRAGUPTA sheet in S72, S76-S78. Chanakya loose hair, staff in right hand. Nanda soldiers wear dark red, as in the Scene 3 court (no soldier sheet yet). His small army: plain undyed cotton and brown leather, no uniform, so the two sides read apart. Arms: long bamboo bows, narrow rawhide shields, spears (after Arrian, Indica 16; from memory, not re-checked). No gore, no wounds being inflicted.
+Continuity: YOUNG CHANDRAGUPTA sheet in S72, S76-S78. Chanakya loose hair, staff in right hand. Nanda soldiers follow the NANDA SOLDIER sheet (maroon, as in the Scene 3 court; media 1dc04960-7332-4e12-8147-168867333030-0). His small army: plain undyed cotton and brown leather, no uniform, so the two sides read apart. Arms: long bamboo bows, narrow rawhide shields, spears (after Arrian, Indica 16; from memory, not re-checked). No gore, no wounds being inflicted.
 
 - S72: High view from behind. A short column marches up the road toward the distant ramparts; Chandragupta at its head on a horse, cloth pad, no stirrups.
 - S73: Steep top-down. The small plain-clad group bunched on the road; dark red lines close from forest and scrub on all sides.

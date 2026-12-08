@@ -148,3 +148,6 @@ No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, water
 - YOUNG CHANDRAGUPTA: four views plus face inset, photorealistic; CHANDRAGUPTA sheet attached for facial likeness only. Media `edc2ae24-dda0-4ccd-966e-5efdab2dbc6f-0`.
 - TAKSHASHILA TRAINING GROUND: empty wide view, pre-dawn. Media `20ab8ea0-e514-4a51-8481-d8403f126898-0`.
 - TAKSHASHILA STUDY ROOM: empty wide view, one oil lamp. Media `d5c68c16-48de-42e5-86e2-ac375a0dcc37-0` (had a Buddha figure in a niche); fixed by edit, media `b1579d90-7eb3-4b53-95b6-181ad0adb247-0`.
+
+## Scene 6 sheet (2026-12-08, gpt-image-2.5-sunburst, 16:9, 1K)
+- NANDA SOLDIER: four views plus face inset, spear right, shield left; S29 approved frame attached for the uniform only. Media `1dc04960-7332-4e12-8147-168867333030-0`.
