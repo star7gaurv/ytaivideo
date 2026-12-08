@@ -2,7 +2,7 @@
 
 Locations: `hut-lane`, `hut-outside` and `hut-inside` use the VILLAGE HUT sheet (media 65745a02-0ae1-43d8-a691-8d9bda092751-0). The plate uses the KHICHDI PLATE sheet (media 53c1f735-5b80-4f3b-b65f-bfaa0c9f0e65-0).
 
-Continuity: faces from the CHANAKYA LOOSE HAIR and YOUNG CHANDRAGUPTA sheets; disguise is a coarse brown shawl on both, no leather armour, bruise on his cheek. Chanakya's staff in the right hand, and he draws with its tip. Mother and child need sheets before drafting. The mother's words are never shown as speech: narrator only.
+Continuity: faces from the CHANAKYA LOOSE HAIR and YOUNG CHANDRAGUPTA sheets; disguise is a coarse brown shawl on both, no leather armour, bruise on his cheek. Chanakya's staff in the right hand, and he draws with its tip. Mother (media b9f9d3f8-c988-4283-a7a3-78fb8ef4c4a3-0) and child (media 853e0c04-2a02-4be3-8148-4b09f1102929-0) sheets exist. The mother's words are never shown as speech: narrator only.
 
 - S79: Seen from behind, the two walk a narrow moonlit lane toward one lit doorway.
 - S80: Both stop, tired, warm doorway light on their faces.

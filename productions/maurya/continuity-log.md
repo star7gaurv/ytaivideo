@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (Scene 7 sheets): VILLAGE MOTHER and HUNGRY CHILD sheets generated (14 credits). Resolved: no-sheet blocker. Open: the mother's one-shoulder dress is not verified for the period.
+
 - 2026-12-08 (Scene 7 prepared): resolved - emperor sheet replaced by YOUNG CHANDRAGUPTA in S79, S80, S86, S87, S90. Open: VILLAGE MOTHER and HUNGRY CHILD have no sheets; no sheet for the disguise (coarse shawl defined in the plan); narration timing estimate in the plan.
 
 - 2026-12-08 (Scene 6 closed): S72-S78 approved; all seven panels verified with view_media. Open, minor: S73 leather guards barely read; S74 headbands and shirts differ from S72; S75 soldier faces repeat. Open: narration estimated about 9 s longer than the shots; walls, shields and dress not verified for the period. Before Scene 7: S79-S90 cite the emperor CHANDRAGUPTA; VILLAGE MOTHER and HUNGRY CHILD have no sheets.

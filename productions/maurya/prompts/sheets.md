@@ -151,3 +151,7 @@ No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, water
 
 ## Scene 6 sheet (2026-12-08, gpt-image-2.5-sunburst, 16:9, 1K)
 - NANDA SOLDIER: four views plus face inset, spear right, shield left; S29 approved frame attached for the uniform only. Media `1dc04960-7332-4e12-8147-168867333030-0`.
+
+## Scene 7 sheets (2026-12-08, nano-banana-2, 16:9, 1K)
+- VILLAGE MOTHER: default photoreal character template, unchanged. Media `b9f9d3f8-c988-4283-a7a3-78fb8ef4c4a3-0`.
+- HUNGRY CHILD: default photoreal child template, unchanged. Media `853e0c04-2a02-4be3-8148-4b09f1102929-0`.

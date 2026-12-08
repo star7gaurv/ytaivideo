@@ -41,6 +41,7 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-08 (Scene 6 drafts): "Apply and fix" - S72 and S74 approved and applied; one fix each for S73, S75-S78 approved, not yet approved for the shots.
 - 2026-12-08 (Scene 6 close): "Approve all five" - S73, S75-S78 fixes approved and applied; Scene 6 (S72-S78) complete.
 - 2026-12-08 (Scene 7): "Prepare Scene 7" (offered with young Chandragupta in place of the emperor sheet) - S79, S80, S86, S87, S90 now cite YOUNG CHANDRAGUPTA. No generation.
+- 2026-12-08 (Scene 7 sheets): "Create both sheets"; asked about 14 credits against the quoted 10, owner chose "Keep nano-banana-2".
 
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.

@@ -71,10 +71,10 @@ Brihadratha: last Mauryan emperor, soft tired face, faded royal cloth, crown tha
 ## PUSHYAMITRA (`@characters.pushyamitra`, sheet: no)
 Pushyamitra Shunga: stern army commander, lean hard face, thick moustache, practical dark armour, sword at the hip.
 
-## VILLAGE MOTHER (`@characters.village_mother`, sheet: no)
+## VILLAGE MOTHER (`@characters.village_mother`, sheet: yes)
 A village woman of ancient India, about thirty, warm tired face, simple earth-toned cotton drape, hair tied back, a few plain bangles.
 
-## HUNGRY CHILD (`@characters.hungry_child`, sheet: no)
+## HUNGRY CHILD (`@characters.hungry_child`, sheet: yes)
 A village boy of about six, tousled hair, simple short cotton cloth, expressive eyes.
 
 ## YOUNG CHANDRAGUPTA (`@characters.young_chandragupta`, sheet: yes)

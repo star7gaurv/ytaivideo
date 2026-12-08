@@ -70,5 +70,6 @@
 | S76 fix, city removed (approved; media 7b63a06f-f5e8-4576-b975-08ffc8112fc2-0) | 5 | 742 |
 | S77 fix, period sword (approved; media a4703a5f-877f-4c9a-a0c7-8fba887cc24b-0) | 5 | 747 |
 | S78 fix, period sword (approved; media e32d4913-451d-4f15-b9d8-0409a70f3fec-0) | 7 | 754 |
+| Scene 7 sheets: village mother (7), hungry child (7) (media b9f9d3f8-c988-4283-a7a3-78fb8ef4c4a3-0, 853e0c04-2a02-4be3-8148-4b09f1102929-0) | 14 | 768 |
 
-Total: 754 credits, about $3.77. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 768 credits, about $3.84. Scene 7 spend so far (two sheets): 14 credits, about $0.07. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
