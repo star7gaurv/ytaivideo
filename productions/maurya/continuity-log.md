@@ -2,6 +2,9 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S49 approved; owner: "Approve S49")
+- Draft 2 applied to the shot (media 8df3d376-d795-4def-8ae8-b947d36f9855-0); panel prompt cites it as base image.
+
 ## 2026-12-08 (S49 draft 1)
 - BLOCKER: a third wheel lies on the ground (cart has two). Likely cause: the cart sheet shows a loose wheel and the prompt did not forbid other loose parts.
 - WARNING: both boys' lower cloths read as sewn trousers rather than wrapped cloth.

@@ -16,7 +16,7 @@ Generated from the spec file. Edit the JSON, not this file.
 | S46 | tree | close-up | eye level, static, three-quarter view | chanakya | approved | bd7c18f3-12eb-475b-a385-44226e75164d-0 |
 | S47 | tree | medium | eye level, static | boy-chandragupta | approved | be78ce5b-3fb5-4895-97d7-42ce29382ed6-0 |
 | S48 | path | long | follows from behind, slightly left | chanakya | approved | f0522309-11c1-47b8-80d7-5b44776f315d-0 |
-| S49 | tree | medium | eye level, static | headmans-son | pending |  |
+| S49 | tree | medium | eye level, static | headmans-son | approved | 8df3d376-d795-4def-8ae8-b947d36f9855-0 |
 | S50 | tree | medium-long | eye level, static, Chanakya seen from behind | chanakya | pending |  |
 | S51 | tree | medium | eye level, static |  | pending |  |
 | S52 | tree | medium-close-up | eye level, static | boy-chandragupta | pending |  |

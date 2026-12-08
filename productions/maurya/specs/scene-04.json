@@ -229,8 +229,9 @@
         "potters-son"
       ],
       "looks": {},
-      "status": "pending",
-      "duration_s": 3
+      "status": "approved",
+      "duration_s": 3,
+      "panel_media": "8df3d376-d795-4def-8ae8-b947d36f9855-0"
     },
     {
       "id": "S50",
