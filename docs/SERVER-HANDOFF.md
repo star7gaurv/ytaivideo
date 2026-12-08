@@ -27,11 +27,11 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 ## Current state (handoff 2026-12-08)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-6 (S1-S78). Last approved: S73, S75-S78 ("Approve all five").
-- Scene 7 (S79-S90): S81 approved and applied, other 11 not drafted. Spec `productions/maurya/specs/scene-07.json`, framing plan `prompts/scene-07-plan.md`.
-- Credits spent: 814 (about $4.07), see `productions/maurya/credits.md`.
+- Scene 7 (S79-S90): S81, S83-S85 approved and applied, S82 drafted, 7 not drafted. Spec `productions/maurya/specs/scene-07.json`, framing plan `prompts/scene-07-plan.md`.
+- Credits spent: 823 (about $4.12), see `productions/maurya/credits.md`.
 
 ### Next step
-Owner decision on S82-S85 drafts (see credits.md), drafted using the approved S81 frame (media f1d54249-f4f9-4d6f-815c-75aca37dd0f1-0) as the interior look, then S79, S80, S86-S90 (owner approval needed). Fix the hut exterior sheet before S79, S80. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
+Owner decision on S82 draft 2 (media 25021e55-5176-4ebb-a715-761b7748651b-0); S83-S85 applied, drafted using the approved S81 frame (media f1d54249-f4f9-4d6f-815c-75aca37dd0f1-0) as the interior look, then S79, S80, S86-S90 (owner approval needed). Fix the hut exterior sheet before S79, S80. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
