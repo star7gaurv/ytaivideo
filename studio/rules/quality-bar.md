@@ -7,4 +7,4 @@
 6. Prompt quality: precise, consistent references, no forbidden terms, no copied angles.
 7. Audio: narration, music and sound plan; caption readiness.
 8. Packaging: title options, thumbnail concept, description, chapters, tags, aspect ratio and length for the audience.
-Severity: BLOCKER (breaks a ruling or continuity), WARNING (quality risk), IDEA (optional; never applied unapproved). Log blockers and warnings in the production's continuity-log.md.
+9. History and knowledge videos: story style with YouTube hooks (opening hook, open loops between scenes, payoffs) and dense, verified facts useful to exam aspirants, students and general viewers. Narration that only recounts events fails. Verify every claim before it enters a script; label tradition and disputes.\nSeverity: BLOCKER (breaks a ruling or continuity), WARNING (quality risk), IDEA (optional; never applied unapproved). Log blockers and warnings in the production's continuity-log.md.
