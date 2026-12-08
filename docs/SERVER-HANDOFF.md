@@ -28,10 +28,10 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 ## Current state (handoff 2026-12-08)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-6 (S1-S78). Last approved: S73, S75-S78 ("Approve all five").
 - Scene 7 (S79-S90): 11 approved and applied, S87 drafted. Spec `productions/maurya/specs/scene-07.json`, framing plan `prompts/scene-07-plan.md`.
-- Credits spent: 881 (about $4.41), see `productions/maurya/credits.md`.
+- Credits spent: 891 (about $4.46), see `productions/maurya/credits.md`.
 
 ### Next step
-Owner decision on the bruise side (left in S77, S78; right in S80, S86, S90; see continuity-log.md), then on S87 draft 2 (media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0); the other 11 Scene 7 shots are applied. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
+Owner decision on the S77 bruise edit and the S78 retry (bruise belongs on the RIGHT cheek; see continuity-log.md), then on S87 draft 2 (media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0); the other 11 Scene 7 shots are applied. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.

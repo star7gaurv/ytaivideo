@@ -85,5 +85,7 @@
 | S89 draft 1 (approved; media 8a1fdac7-1f77-47f6-b6e0-6ad6d25c3169-0, gpt-image-2.5-sunburst, village draft node) | 5 | 865 |
 | S90 draft 1 (approved; media 201fc1dd-603b-42a5-94c3-d516695e298e-0, gpt-image-2.5-sunburst, village draft node) | 7 | 872 |
 | S87 draft 2 (awaiting approval; media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0, gpt-image-2.5-sunburst, village draft node) | 9 | 881 |
+| S77 bruise edit (awaiting approval; media cbc4db2f-531b-4032-a93a-3b7250bf18ee-0, village draft node) | 5 | 886 |
+| S78 bruise edit (failed: image unchanged; media adff6f20-3bfb-4402-830e-5aa774c598bb-0) | 5 | 891 |
 
-Total: 881 credits, about $4.41. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 891 credits, about $4.46. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
