@@ -21,3 +21,9 @@ Narration timing (words at an assumed 2.2 per second): S79-S81 72 words need abo
 
 ## S81 draft 1 prompt (media f1d54249-f4f9-4d6f-815c-75aca37dd0f1-0; refs: hut, mother, child, plate sheets)
 Interior of a simple, clean Indian village hut at night, hearth light: ochre mud-plaster walls, earthen floor, clay hearth, reed mat, terracotta pots, brass vessel, bamboo rafters under thatch; no European timber framing, no statues. Camera outside at child height through the doorway, jambs soft at both edges. Mother (low bun, rust-brown drape) kneels frame right ladling khichdi from a clay pot onto one terracotta plate; child (about six, cream waist cloth) cross-legged frame left, facing right. No one else.
+
+## S82-S85 draft 1 prompts (S81 frame cited LOOK ONLY in each)
+- S82 (child, plate): overhead insert, child's right hand from frame left, fingertips in the steaming centre; no face.
+- S83 (child): 85mm close-up facing right, right hand pulled to chest, crying, no wound.
+- S84 (mother, child): medium side two-shot inside, child left, mother right, she blows on his right fingertips, fond mock-scolding.
+- S85 (mother, plate): low oblique insert, finger dents and steam at centre, her right hand from frame right pointing at the near edge.

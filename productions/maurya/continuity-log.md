@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (S82-S85 drafts, awaiting approval): WARNING S82 a stray second hand at the top-left edge; S85 hearth is on frame left (right in S81, S84). Minor: S84 lips touch the fingers, can read as a kiss rather than blowing.
+
 - 2026-12-08 (S81 approved and applied; interior look for S82-S85): accepted with approval: interior reads as a round hut, the exterior sheet is rectangular. WARNING hut exterior sheet shows European-style timber framing and a poor, rough lane (against the "rich or advanced" ruling); resolve before S79, S80.
 
 - 2026-12-08 (Scene 7 sheets): VILLAGE MOTHER and HUNGRY CHILD sheets generated (14 credits). Resolved: no-sheet blocker. Open: the mother's one-shoulder dress is not verified for the period.

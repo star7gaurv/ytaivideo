@@ -72,5 +72,9 @@
 | S78 fix, period sword (approved; media e32d4913-451d-4f15-b9d8-0409a70f3fec-0) | 7 | 754 |
 | Scene 7 sheets: village mother (7), hungry child (7) (media b9f9d3f8-c988-4283-a7a3-78fb8ef4c4a3-0, 853e0c04-2a02-4be3-8148-4b09f1102929-0) | 14 | 768 |
 | S81 draft 1 (approved; media f1d54249-f4f9-4d6f-815c-75aca37dd0f1-0, gpt-image-2.5-sunburst, village draft node) | 12 | 780 |
+| S82 draft 1 (awaiting approval; media 5d9cb223-4445-4861-b545-db654a802cf4-0, gpt-image-2.5-sunburst, village draft node) | 9 | 789 |
+| S83 draft 1 (awaiting approval; media adaf2cfa-32c8-4a3e-902c-37422c91952f-0, gpt-image-2.5-sunburst, village draft node) | 7 | 796 |
+| S84 draft 1 (awaiting approval; media ec7718f1-2e1f-465b-a590-43c978083de2-0, gpt-image-2.5-sunburst, village draft node) | 9 | 805 |
+| S85 draft 1 (awaiting approval; media 07002b45-cbd4-477b-90e5-1b844cf22fef-0, gpt-image-2.5-sunburst, village draft node) | 9 | 814 |
 
-Total: 780 credits, about $3.90. Scene 7 spend so far (two sheets, one draft): 26 credits, about $0.13. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 814 credits, about $4.07. Scene 7 spend so far (two sheets, five drafts): 60 credits, about $0.30. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
