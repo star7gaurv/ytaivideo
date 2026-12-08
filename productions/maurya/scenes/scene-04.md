@@ -8,7 +8,7 @@ Generated from the spec file. Edit the JSON, not this file.
 | S38 | tree | medium-long | eye level, static, path side looking toward the tree | boy-chandragupta | approved | 8644ca88-69b4-467b-9959-30cded636435-0 |
 | S39 | lane | medium | eye level two-shot, static | potters-son, headmans-son | approved | 785699c4-a5c8-4b01-bcc6-2f9290f19074-0 |
 | S40 | lane | medium-close-up | eye level, static | headmans-son | approved | d6d1d686-0640-446d-baeb-cc45d937dec7-0 |
-| S41 | path | medium-long | low, side-on to the path, strict profile | chanakya | approved | cc427199-d059-4f04-bb91-612bdd7e595d-0 |
+| S41 | path | long | low, side-on to the path, strict profile | chanakya | approved | cc427199-d059-4f04-bb91-612bdd7e595d-0 |
 | S42 | tree | medium-close-up | eye level, static | potters-son | approved | e9946921-2558-4a57-8269-55012e45e498-0 |
 | S43 | tree | medium-close-up | eye level, very slightly low, static | headmans-son | approved | 9e3d2217-4346-4cf3-9e83-a2fbeb4107f3-0 |
 | S44 | tree | medium | eye level, slightly from the side, static | boy-chandragupta | approved | 94befd9c-e65e-4efa-88e7-f5325e189f3c-0 |
@@ -27,5 +27,5 @@ Generated from the spec file. Edit the JSON, not this file.
 | S57 | tree | close-up | eye level, static, three-quarter view; late-afternoon light | chanakya | pending |  |
 | S58 | tree | long | seen from Chanakya's side; late-afternoon light, long shadows | boy-chandragupta | pending |  |
 | S59 | dusk-village | medium | eye level two-shot, side-on, static; dusk | chanakya, guardian | pending |  |
-| S60 | dusk-village |  |  | boy-chandragupta | pending |  |
-| S61 | dusk-village |  |  |  | pending |  |
+| S60 | dusk-village | close-up | eye level, static; dusk | boy-chandragupta | pending |  |
+| S61 | dusk-village | extreme-long | slightly high angle, seen from behind; dusk |  | pending |  |

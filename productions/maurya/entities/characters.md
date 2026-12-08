@@ -39,9 +39,7 @@ Alexander: young Macedonian conqueror of about thirty, clean-shaven, wavy light 
 King Porus: very tall powerful Indian king, thick moustache, topknot, ancient Indian armour and ornaments, dignified unbroken bearing.
 
 ## AMBHI (`@characters.ambhi`, sheet: yes)
-King Ambhi of Taxila, 4th century BCE: a slim Indian ruler with a trimmed beard and a careful diplomatic smile. Dressed only in unstitched draped cloth of that ancient period: a fine cream cotton and muted ochre antariya (lower drape) with a cloth waist sash, a draped shawl over one shoulder, mostly bare chest and arms. A simple low wrapped cloth head-dress with a knot at the front. Heavy plain gold earrings, a broad gold necklace, armlets and bangles. Flat plain leather sandals. No stitched coat, tunic or sherwani, no tall plumed turban, no pearl strings on the head, no embroidered pointed shoes, nothing from medieval or Mughal fashion.
-
-> FLAG (2026-12-07): this description still contains "unstitched draped cloth" and "Dressed only in", a claim the owner ruled NOT confirmed (rules/user-rulings.md). Proposed wording is in continuity-log.md; not applied to ScreenWeaver.
+King Ambhi of Taxila, 4th century BCE: a slim Indian ruler with a trimmed beard and a careful diplomatic smile. Dressed in the plain fine cotton clothing of that period: a fine cream cotton and muted ochre antariya (lower drape) with a cloth waist sash, a draped shawl over one shoulder, mostly bare chest and arms. A simple low wrapped cloth head-dress with a knot at the front. Heavy plain gold earrings, a broad gold necklace, armlets and bangles. Flat plain leather sandals. No coat, tunic or sherwani, no tall plumed turban, no pearl strings on the head, no embroidered pointed shoes, nothing from medieval or Mughal fashion.
 
 ## SELEUCUS (`@characters.seleucus`, sheet: no)
 Seleucus: mature Macedonian general and king, strong build, short greying beard, bronze armour, deep red cloak, plain royal headband.

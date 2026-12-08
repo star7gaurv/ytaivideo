@@ -86,7 +86,7 @@
       "id": "S41",
       "shot_id": "04a2c855-88ee-4043-a658-2981dab93afa",
       "location": "path",
-      "shot_value": "medium-long",
+      "shot_value": "long",
       "camera": "low, side-on to the path, strict profile",
       "characters": [
         "chanakya"
@@ -378,8 +378,8 @@
       "id": "S60",
       "shot_id": "29ab586b-b244-48f8-9a87-cbf587d0e5ee",
       "location": "dusk-village",
-      "shot_value": null,
-      "camera": null,
+      "shot_value": "close-up",
+      "camera": "eye level, static; dusk",
       "characters": [
         "boy-chandragupta"
       ],
@@ -391,8 +391,8 @@
       "id": "S61",
       "shot_id": "b1744e2e-e781-4d4a-bc8e-3215b7935c7e",
       "location": "dusk-village",
-      "shot_value": null,
-      "camera": null,
+      "shot_value": "extreme-long",
+      "camera": "slightly high angle, seen from behind; dusk",
       "characters": [],
       "looks": {},
       "status": "pending",

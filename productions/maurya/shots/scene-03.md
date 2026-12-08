@@ -1,6 +1,6 @@
 # Scene 3 shot prompts
 
-Format as in [[scene-01]]. Narration and dialogue source: [[../story/scene-03]]. Known open fixes (not yet applied): S22 and S24 show the staff in the LEFT hand (must be RIGHT); S27 crown lacks the round plate.
+Format as in [[scene-01]]. Narration and dialogue source: [[../story/scene-03]]. Prompts for S22, S24 and S27 corrected 2026-12-08; their images are still the old ones until regenerated.
 
 ## S18 | extreme-long | crane | 6s 
 Aerial view of the capital of Magadha at @places.magadha_kingdom: a great walled timber city between broad rivers, a grand royal palace rising at its centre, red banners, crowded boats and green fields all around. The camera descends slowly towards the palace. Voice-over (V.O., grave, clear): "{{VO:सबसे शक्तिशाली राज्य था मगध}}"
@@ -15,13 +15,13 @@ Closer view of @characters.dhananda on his golden throne in @places.nanda_court_
 @characters.chanakya, plain-robed, tuft tied, staff in hand, enters and walks up the central aisle of @places.nanda_court_pataliputra toward @characters.dhananda on the throne at the far end. The discussion stops: the seated counsellors on both sides turn their eyes to him, the king watches him approach and the soldiers stand guard. The voice-over continues.
 
 ## S22 | ots | static | 3s 
-Reverse view from behind @characters.dhananda on his throne, looking down the central aisle of @places.nanda_court_pataliputra to the open entry gate. @characters.chanakya, tuft tied, stands in the centre of the aisle and bows deeply to the king with folded hands, his staff against his arm, as the seated counsellors on both sides fall silent and watch him.
+Reverse view from behind @characters.dhananda on his throne, looking down the central aisle of @places.nanda_court_pataliputra to the open entry gate. @characters.chanakya, tuft tied, stands in the centre of the aisle and bows deeply to the king with folded hands, his staff resting against his right arm, as the seated counsellors on both sides fall silent and watch him.
 
 ## S23 | close-up | static | 2.4s 
 Close-up of @characters.dhananda on his throne in @places.nanda_court_pataliputra, listening in silence with a faintly arrogant expression: chin raised, eyes looking down, one brow slightly lifted, lips pressed together.
 
 ## S24 | ots | dolly-in | 7s 
-View from behind the king's shoulder: @characters.chanakya stands upright in the centre of the aisle of @places.nanda_court_pataliputra, brow furrowed with worry, right hand stretched towards the king with an open palm and his staff in the left, as the seated counsellors watch him. @characters.chanakya (wise, tense, urgently requesting): "{{VO:महाराज, पश्चिम से आया}}"
+View from behind the king's shoulder: @characters.chanakya stands upright in the centre of the aisle of @places.nanda_court_pataliputra, brow furrowed with worry, his staff in his right hand and his left hand stretched towards the king with an open palm, as the seated counsellors watch him. @characters.chanakya (wise, tense, urgently requesting): "{{VO:महाराज, पश्चिम से आया}}"
 
 ## S25 | long | static | 5s 
 Side view across the central aisle of @places.nanda_court_pataliputra, over a row of seven seated counsellors seen from behind: @characters.chanakya, tuft tied and staff in hand, stands before the throne with his open palm stretched out, urgently convincing the king of the coming danger, while @characters.dhananda leans forward on his throne, angry and arrogant. Seven counsellors on the far side watch. @characters.chanakya keeps speaking

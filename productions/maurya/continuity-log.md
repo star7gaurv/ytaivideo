@@ -2,6 +2,12 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (prompt fix pass; owner: "fix all errors in prompts and whereever you find any mistakes")
+- Fixed in ScreenWeaver, no credits: S22, S24 staff to RIGHT hand (action text and panel prompt); S27 panel prompt now states the crown's round plate and staff hand; AMBHI description no longer says "unstitched draped cloth" (the proposed wording); S49-S58 panel prompts cite the S38 look still instead of the superseded S37 image.
+- Vault: spec S41 shot size matched to ScreenWeaver (long); S60, S61 size and camera filled in.
+- Still open: images of S22, S24, S27 need regeneration (credits); court sheet outdated; S50 left-hand alms gesture unconfirmed; S59-S61 have no dusk sheet.
+- Not yet swept: panel prompts of S1-S21, S23, S25-S26, S28-S45 and shots after S61; reference-sheet prompts other than Ambhi's.
+
 ## 2026-12-08 (S48 draft 1)
 - WARNING: the stone seat rendered as a small rectangular block, not the large rounded boulder of S44/S47. Likely cause: no boulder reference cited, text description only. Awaiting owner decision.
 

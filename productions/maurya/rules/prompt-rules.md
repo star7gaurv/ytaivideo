@@ -11,6 +11,7 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 6. Negatives: who is NOT in the frame.
 
 ## Rules
+- Cite the boulder sheet whenever the boulder is seen whole at a distance; text alone produced a rectangular block (S48 draft 1).
 - Never cite a past still that has the same camera. The model copies composition (S41 first draft was a copy of S37). If a past still is cited, label it "LOOK ONLY, do not copy its composition, camera or people" and prefer a place sheet instead.
 - Identity comes from character sheets. Place comes from place sheets. Past stills only for costume and light.
 - Reference budget: cost grows with references. Observed estimates: 2 refs ~7 credits, 3 refs ~9, 4-5 refs ~12, 7 refs ~19. Use at most 4.
