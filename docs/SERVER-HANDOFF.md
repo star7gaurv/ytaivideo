@@ -48,5 +48,10 @@ Owner decision on S82 draft 2 (media 25021e55-5176-4ebb-a715-761b7748651b-0); S8
 - Owner decisions pending: review risk tiers; channel name, niche, audience, length.
 - Not started: voice-over, music, video generation, editing, thumbnails.
 
+## Docs site
+- https://ytaivid.star7gaurav.in is an MkDocs Material site built from `productions/` and `studio/` by `tools/site_build.py`. It is public.
+- Cron runs `tools/publish_site.sh` every 5 minutes: pull, rebuild if HEAD changed, copy to `/home/ubuntu/var/www/ytaivid-site` (nginx root). Force a rebuild with `tools/publish_site.sh -f`. Errors: `journalctl -t ytaivideo-site`.
+- New productions and scene files appear automatically; commit them first. Server setup is in the script header. Previous nginx config: `/root/ytaivid.nginx.bak`.
+
 ## Skills note
 Skills saved in the claude.ai account are separate from these project skills. Project skills in `.claude/skills/` are the ones the server uses. Third-party skills were audited and are listed in `studio/skills-registry.md`; none is installed on the server.
