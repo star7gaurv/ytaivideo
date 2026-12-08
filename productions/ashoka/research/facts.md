@@ -67,6 +67,15 @@ Grades: A = primary inscription text in translation. B = scholarly/official/refe
 | F49 | Minor Rock Edict 1: the humble too, if zealous, can attain heaven | A | S2 |
 | F50 | Stated reasons for engraving: to endure, for sons and descendants to follow, and not to seek new conquests (RE5, RE6, RE13, PE7) | A | S2 |
 | F51 | Motto "Satyameva Jayate" on the state emblem is from the Mundaka Upanishad | C | S5 |
+| F45 | 1837: George Turnour, using a Sri Lankan Pali chronicle, identified Piyadasi with Ashoka; Prinsep had first suspected a Sri Lankan king | B | https://en.wikisource.org/wiki/Turnour,_George_%28DNB00%29 , S3 |
+| F46 | Ashokavadana: Bindusara disliked Ashoka; Takshashila citizens came out to meet him | T | https://en.wikipedia.org/wiki/Ashokavadana |
+| F47 | Sri Lankan tradition: Devi of Vidisha, mother of Mahinda and Sanghamitta | T | S3 |
+| F48 | Rock Edict 4: the sound of the drum has become the sound of Dhamma | A | S2 |
+| F49 | Pillar Edict 7: persuasion achieves more than regulation | A | S2 |
+| F50 | Rock Edict 5: "To do good is difficult" | A | S2 |
+| F51 | Second Kalinga edict: assure borderers the king is like a father | A | S2 |
+| F52 | Rock Edict 13: sons and great-grandsons should not seek new conquests, or if they conquer, be forbearing | A | S2 |
+| F53 | Edict opening formula "Devanampiye Piyadasi laja hevam aha" (Kalsi form) | A | S1 |
 
 ## Exam traps (textbooks differ)
 - Decipherment year: NCERT says 1838; many guides say 1837.
