@@ -143,3 +143,8 @@ No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, water
 | VILLAGE PATH | e4bd70e9-1b36-441d-ab6d-1d8869572d24 | path | gpt-image-2.5-sunburst | 34769e04-2bf4-40c2-951e-1f0fe2136660-0 |
 | STONE THRONE | 1efe41f3-3632-4047-93c0-e8104de06383 | object+ref | nano-banana-2 | 09b78861-4a1f-4a26-87fd-69ecbbf4d4d3-0 (2 versions) |
 | BROKEN CLAY CART | fe32727c-85f2-4b07-9edd-38a9bb81b6aa | object | nano-banana-2 | c298873f-462d-4eb4-a6a3-5316f27287e3-0 |
+
+## Scene 5 sheets (2026-12-08, gpt-image-2.5-sunburst, 16:9, 1K)
+- YOUNG CHANDRAGUPTA: four views plus face inset, photorealistic; CHANDRAGUPTA sheet attached for facial likeness only. Media `edc2ae24-dda0-4ccd-966e-5efdab2dbc6f-0`.
+- TAKSHASHILA TRAINING GROUND: empty wide view, pre-dawn. Media `20ab8ea0-e514-4a51-8481-d8403f126898-0`.
+- TAKSHASHILA STUDY ROOM: empty wide view, one oil lamp. Media `d5c68c16-48de-42e5-86e2-ac375a0dcc37-0` (has a Buddha figure in a niche: to be removed).

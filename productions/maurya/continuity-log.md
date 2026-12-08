@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: Scene 5 sheets generated, awaiting approval. TAKSHASHILA STUDY ROOM sheet shows a seated Buddha figure in a niche: anachronistic for the 4th century BCE, must be removed before use.
+
 - 2026-12-08: Scene 5 prepared (nothing generated). Open: CHANDRAGUPTA sheet (media 814acfbe-e0c3-49ba-8f15-4d45b6eac450-0) is a bearded emperor with circlet, unusable for S69-S71; no training ground or study room sheet; narration likely longer than the shot durations (estimate in prompts/scene-05-plan.md); Takshashila "dressed stone" architecture is not verified for the 4th century BCE.
 
 - 2026-12-08: Scene 4 closed. S58 approved; all 25 panel media ids in ScreenWeaver match the spec. Open before video generation: S50 action text says "open hands" but the approved frame shows staff in right hand and only the left palm out; S58 action text says children gather behind the boy but they stand beside him; narration length is not yet timed against shot durations; no dusk location sheet (S59 frame is the dusk look for S59-S61).

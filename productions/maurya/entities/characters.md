@@ -76,3 +76,6 @@ A village woman of ancient India, about thirty, warm tired face, simple earth-to
 
 ## HUNGRY CHILD (`@characters.hungry_child`, sheet: no)
 A village boy of about six, tousled hair, simple short cotton cloth, expressive eyes.
+
+## YOUNG CHANDRAGUPTA (`@characters.young_chandragupta`, sheet: yes, awaiting approval)
+Chandragupta as a trainee warrior of about eighteen at Takshashila, 4th century BCE: lean athletic build, steady intelligent eyes, shoulder-length dark hair tied back, completely clean-shaven. Plain undyed cotton lower cloth wrapped and pleated to the knees, a plain cloth waist sash, a simple brown leather chest guard and leather wrist guards, bare arms, plain leather sandals. No beard, no moustache, no crown or circlet, no gold, no saffron royal cloth.

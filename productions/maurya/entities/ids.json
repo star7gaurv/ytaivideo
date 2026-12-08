@@ -25,7 +25,8 @@
     "chandragupta_ascetic": "c021ed8a-8c8b-4ae4-85a6-6a90fd28d577",
     "village_mother": "c0d3d99e-cd28-4560-a1ca-5b26a3d06ea2",
     "hungry_child": "55e41a5f-be3e-4c6d-9e53-f316a0e2cd3b",
-    "guardian": "5b3dfdfc-ba25-487c-870d-d8209654a075"
+    "guardian": "5b3dfdfc-ba25-487c-870d-d8209654a075",
+    "young_chandragupta": "25901db4-fd3e-488d-80eb-8356f4318123"
   },
   "places": {
     "border_villages_and_frontier_forts": "0329a686-1824-4535-b41f-3da099230d42",
@@ -65,7 +66,9 @@
     "gandhara_kingdom": "d80bd163-b22c-4a3b-ae65-968c219a51d0",
     "avanti_kingdom": "07755816-e846-4233-8668-36af711423bb",
     "village_lane_potter_s_yard": "708b8eb1-4ea9-4c78-8d20-2a66182dde23",
-    "village_path": "e4bd70e9-1b36-441d-ab6d-1d8869572d24"
+    "village_path": "e4bd70e9-1b36-441d-ab6d-1d8869572d24",
+    "takshashila_training_ground": "64f90d2f-d54c-489f-88f3-82a0f82f6b75",
+    "takshashila_study_room": "19870606-4124-4f44-9a0e-eb18755d4402"
   },
   "objects": {
     "broken_clay_cart": "fe32727c-85f2-4b07-9edd-38a9bb81b6aa",

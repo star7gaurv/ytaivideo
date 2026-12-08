@@ -43,5 +43,6 @@
 | S57 draft 2, edit (approved; media c271740f-d7ea-422c-a52d-d3e2fc93d312-0) | 5 | 553 |
 | S58 draft 2, edit (failed: staff stayed in left hand; media 89e9aba0-b0f2-46b0-bc89-257207c37f75-0) | 5 | 558 |
 | S58 draft 3, redrawn (approved; media 4b59650d-047d-4eb3-abb8-fe5157458acc-0) | 9 | 567 |
+| Scene 5 sheets: young Chandragupta (5), training ground (3), study room (3) | 11 | 578 |
 
-Total: 567 credits, about $2.84. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 578 credits, about $2.89. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

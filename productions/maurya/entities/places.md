@@ -115,3 +115,9 @@ A wide dusty military parade ground outside the timber walls of Pataliputra, fad
 
 ## THE LION CAPITAL, SARNATH, TO PRESENT-DAY INDIA (`@places.the_lion_capital_sarnath_to_present_day_india`, sheet: no, Scene 18)
 Sarnath at sunrise moving into present-day India: weathered stone, clear sky, the national tricolour flying.
+
+## TAKSHASHILA TRAINING GROUND (`@places.takshashila_training_ground`, sheet: yes, awaiting approval)
+An open practice ground inside ancient Takshashila, 4th century BCE: wide level packed earth with footprints, a timber colonnade on a low stone plinth along one side, a rack of wooden practice swords and staffs, straw target posts, clay water jars, a stone boundary wall, dry ochre and olive hills with blue mountains beyond.
+
+## TAKSHASHILA STUDY ROOM (`@places.takshashila_study_room`, sheet: yes, rejected pending fix)
+A small quiet teaching room in ancient Takshashila, 4th century BCE, at night: plain stone and mud-plaster walls, carved timber posts and beams, a swept floor with a woven grass mat, one small clay oil lamp as the only light, birch-bark bundles on a low wooden shelf, a clay water pot, one small window showing the night sky.

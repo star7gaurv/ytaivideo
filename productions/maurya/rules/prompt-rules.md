@@ -24,6 +24,8 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 - Different shots at the same location need different camera positions.
 - Default sheet templates of ScreenWeaver say "3D previs". Replace them with the photorealistic live-action wording before generating a sheet (done for GUARDIAN; other sheets not yet checked).
 
+- Interior sheets before the 1st century CE: state "no statues, idols or religious images" (the study room sheet added a Buddha figure).
+
 ## Cost per image (observed)
 Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on references; 19 with seven references.
 - When a cart wheel is held or refitted, state "no other loose wheel or part anywhere on the ground" (S49 draft 1 added a third wheel).

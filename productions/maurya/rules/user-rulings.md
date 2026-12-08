@@ -28,6 +28,8 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-08 (S58 draft 3): "Approve S58" - approved; Scene 4 storyboard panels complete.
 
+- 2026-12-08 (Scene 5): "Create three sheets" - approved new elements YOUNG CHANDRAGUPTA, TAKSHASHILA TRAINING GROUND, TAKSHASHILA STUDY ROOM and their sheets.
+
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
 
