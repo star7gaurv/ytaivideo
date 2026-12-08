@@ -31,7 +31,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Credits spent: 881 (about $4.41), see `productions/maurya/credits.md`.
 
 ### Next step
-Owner decision on S87 draft 2 (media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0); the other 11 Scene 7 shots are applied. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
+Owner decision on the bruise side (left in S77, S78; right in S80, S86, S90; see continuity-log.md), then on S87 draft 2 (media 1b556cc5-21b6-4cb7-9b53-0f4c8bb4c53a-0); the other 11 Scene 7 shots are applied. VILLAGE MOTHER and HUNGRY CHILD sheets approved.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.

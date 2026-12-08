@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: BLOCKER, open (owner decision): bruise side differs between scenes. S77, S78 (approved) show it on his LEFT cheek; S80, S86, S90 on his RIGHT. The "S87 draft 1 is wrong" finding compared Scene 7 only; draft 1 matches Scene 6.
+
 - 2026-12-08: S79, S80, S86, S88-S90 applied. S87 redone (clean left cheek, unlit huts; resolves the bruise blocker); awaiting approval.
 
 - 2026-12-08 (S79, S80, S86-S90 drafts, awaiting approval): BLOCKER S87 bruise is on the pupil's LEFT cheek; it is on the RIGHT cheek in S80, S86, S90. WARNING S87 shows several lit windows; S79 has only one lit doorway. S80 is the disguise look.
