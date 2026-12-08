@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: S72, S74 applied. Fixes drafted for S73 (trapped men armed), S75 (long spear shafts), S76 (city removed from the retreat), S77, S78 (sword without crossguard); awaiting approval.
+
 - 2026-12-08 (S72-S78 drafted, not applied): S76 men run toward the city during the retreat; S77, S78 sword has a medieval-style crossguard (anachronism); S73 trapped men have no weapons or leather vests, unlike S72; S75 spears read as short blades; minor: headbands and cotton shirts in S74, S75 differ from S72 dress; S75 soldier faces repeat.
 
 - 2026-12-08: NANDA SOLDIER element and sheet created and linked in S73, S75 (resolves the missing soldier sheet; use it again in Scene 9). Sheet matches the S28/S29 uniform and adds a tall oval shield.
