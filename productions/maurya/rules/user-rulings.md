@@ -33,6 +33,7 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-08 (Scene 5 sheets): "Approve and fix" - YOUNG CHANDRAGUPTA and TRAINING GROUND sheets approved; one edit of the study room sheet approved.
 
 - 2026-12-08 (Scene 5): "Draft all ten" - draft run S62-S71 approved; corrected study room sheet accepted with it.
+- 2026-12-08 (Scene 5 drafts): "Apply and fix" - S62, S64-S69 and S71 approved and applied; one fix each for S63 and S70 approved, not yet approved for the shots.
 
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.

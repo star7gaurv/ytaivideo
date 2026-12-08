@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08: S62, S64-S69, S71 applied to shots (panels confirmed with list_shots). S63 fixed (round guard on the boy's sword; media 351ad7d8) and S70 fixed (pale pebbles as in S68; media a2884883), both awaiting approval. Open, minor: the senior student's stick in S63 has no guard; S70 young Chandragupta wears a shoulder cloth not on his sheet.
+
 - 2026-12-08: S62-S71 drafted (74 credits), not applied. Open: S63 practice sword has no round guard unlike S64/S65; S70 pebbles are dark, S68 pale; S70 young Chandragupta wears a shoulder cloth not on his sheet (night lesson).
 
 - 2026-12-08: Statue removed from the study room sheet (edit, awaiting approval). S63-S71 shot texts linked to YOUNG CHANDRAGUPTA, TRAINING GROUND and STUDY ROOM; narration unchanged.
