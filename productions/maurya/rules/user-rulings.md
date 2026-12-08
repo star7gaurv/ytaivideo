@@ -37,6 +37,7 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-08 (Scene 5 close): "Approve both" - S63 and S70 fixes approved and applied; Scene 5 (S62-S71) complete.
 - 2026-12-08 (Scene 6): "Prepare Scene 6" (offered with young Chandragupta in place of the emperor sheet) - S72, S76-S78 now cite YOUNG CHANDRAGUPTA. No generation.
 - 2026-12-08 (Scene 6): "Create the sheet" - NANDA SOLDIER element and one sheet generation approved.
+- 2026-12-08 (Scene 6): "Draft all seven" - soldier sheet accepted and draft run S72-S78 approved; nothing applied to shots.
 
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.

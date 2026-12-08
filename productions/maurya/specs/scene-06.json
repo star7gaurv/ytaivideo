@@ -23,7 +23,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 7
+      "duration_s": 7,
+      "draft_media": "2d21a498-4a4b-4e5b-96c0-9d5dec4e38b9-0"
     },
     {
       "id": "S73",
@@ -37,7 +38,8 @@
       ],
       "looks": {},
       "status": "pending",
-      "duration_s": 4
+      "duration_s": 4,
+      "draft_media": "e223104d-801f-4f28-b79d-1ba81aefe025-0"
     },
     {
       "id": "S74",
@@ -49,7 +51,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 4
+      "duration_s": 4,
+      "draft_media": "607a8aa5-a0df-481e-b3b3-b588607d2e2b-0"
     },
     {
       "id": "S75",
@@ -63,7 +66,8 @@
       ],
       "looks": {},
       "status": "pending",
-      "duration_s": 5
+      "duration_s": 5,
+      "draft_media": "9e575457-2523-41ae-bc6c-5e304bca046e-0"
     },
     {
       "id": "S76",
@@ -77,7 +81,8 @@
       "background_characters": [],
       "looks": {},
       "status": "pending",
-      "duration_s": 5
+      "duration_s": 5,
+      "draft_media": "eb34077a-ac19-499e-9c99-04d810e7d1ee-0"
     },
     {
       "id": "S77",
@@ -93,7 +98,8 @@
         "young-chandragupta": "bruised, dust-stained"
       },
       "status": "pending",
-      "duration_s": 7
+      "duration_s": 7,
+      "draft_media": "a27be4fe-69d7-4ffd-95e8-4e8f63cea0b5-0"
     },
     {
       "id": "S78",
@@ -111,7 +117,8 @@
       },
       "status": "pending",
       "duration_s": 8,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "draft_media": "466a0bb8-a445-4f93-b915-c6f8c2658bcb-0"
     }
   ]
 }

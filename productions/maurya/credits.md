@@ -58,5 +58,12 @@
 | S63 fix, sword guard (approved; media 351ad7d8-2c0d-46a0-ad88-432c40853bdd-0) | 7 | 664 |
 | S70 fix, pale pebbles (approved; media a2884883-5f77-4d47-a246-abc31dd3495a-0) | 7 | 671 |
 | NANDA SOLDIER sheet (media 1dc04960-7332-4e12-8147-168867333030-0) | 5 | 676 |
+| S72 draft 1 (awaiting bulk approval; media 2d21a498-4a4b-4e5b-96c0-9d5dec4e38b9-0) | 7 | 683 |
+| S73 draft 1 (awaiting bulk approval; media e223104d-801f-4f28-b79d-1ba81aefe025-0) | 7 | 690 |
+| S74 draft 1 (awaiting bulk approval; media 607a8aa5-a0df-481e-b3b3-b588607d2e2b-0) | 5 | 695 |
+| S75 draft 1 (awaiting bulk approval; media 9e575457-2523-41ae-bc6c-5e304bca046e-0) | 7 | 702 |
+| S76 draft 1 (awaiting bulk approval; media eb34077a-ac19-499e-9c99-04d810e7d1ee-0) | 7 | 709 |
+| S77 draft 1 (awaiting bulk approval; media a27be4fe-69d7-4ffd-95e8-4e8f63cea0b5-0) | 7 | 716 |
+| S78 draft 1 (awaiting bulk approval; media 466a0bb8-a445-4f93-b915-c6f8c2658bcb-0) | 9 | 725 |
 
-Total: 676 credits, about $3.38. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 725 credits, about $3.63. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

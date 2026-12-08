@@ -29,6 +29,10 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 - A child "charging in anger with a sword" was rejected by the image safety filter (S63, no charge). Word it as a supervised practice lesson with blunt wooden practice swords, opponents apart.
 - State a hand prop's shape (sword guard) and small prop colours (pebbles) in every shot that shows them (S63/S64 sword, S68/S70 pebbles drifted).
 
+- State a sword as "plain ancient Indian iron sword, broad blade, no crossguard"; unstated swords come out medieval European (S77, S78).
+- In a retreat or march, state which way the men move relative to the landmark behind (S76 men ran toward the city).
+- For an unnamed group that recurs, restate its dress and weapons in every shot (S73-S75 drifted from S72).
+
 ## Cost per image (observed)
 Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on references; 19 with seven references.
 - When a cart wheel is held or refitted, state "no other loose wheel or part anywhere on the ground" (S49 draft 1 added a third wheel).
