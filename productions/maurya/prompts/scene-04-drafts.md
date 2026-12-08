@@ -7,7 +7,7 @@
 - S54: Tight close-up, slightly low. Chanakya looks right and down, a slow knowing smile. (media f413f93b-6e6c-44b6-9ba1-a2732674033e-0)
 - S55: Over Chanakya's shoulder: boy on boulder looks straight back at him. (media 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0)
 - S56: Medium-long low angle, centred: boy alone on boulder like a throne, tree as canopy. (media 1634e89b-7604-40ff-a621-90ae2e079e59-0)
-- S57: Close-up side profile, late sun: Chanakya deep in thought, staff gripped below chin. (media 1441bda2-5f01-4bd3-a6f5-2d222ce9d52e-0)
+- S57: Close-up side profile, late sun: Chanakya deep in thought, staff gripped below chin. Now faces frame right. (media c271740f-d7ea-422c-a52d-d3e2fc93d312-0)
 - S58: Wide from behind Chanakya's side: boy stands with children gathered behind him; long shadows. (media cd6557e9-720f-4b0e-b25f-f7e60dcc8245-0)
 - S59: Dusk two-shot outside a hut: Chanakya (staff right) puts a coin pouch into the guardian's cupped hands. (media 822bf7c6-182c-4131-a8a1-be645eb27cab-0)
 - S60: Dusk close-up: boy looks back over his shoulder at his friends. (media ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0)

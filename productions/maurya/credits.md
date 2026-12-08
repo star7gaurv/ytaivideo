@@ -35,10 +35,12 @@
 | S54 draft 1 (awaiting bulk approval; media f413f93b-6e6c-44b6-9ba1-a2732674033e-0) | 7 | 489 |
 | S55 draft 1 (awaiting bulk approval; media 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0) | 9 | 498 |
 | S56 draft 1 (awaiting bulk approval; media 1634e89b-7604-40ff-a621-90ae2e079e59-0) | 9 | 507 |
-| S57 draft 1 (awaiting bulk approval; media 1441bda2-5f01-4bd3-a6f5-2d222ce9d52e-0) | 7 | 514 |
-| S58 draft 1 (awaiting bulk approval; media cd6557e9-720f-4b0e-b25f-f7e60dcc8245-0) | 9 | 523 |
+| S57 draft 1 (replaced: faced frame left; media 1441bda2-5f01-4bd3-a6f5-2d222ce9d52e-0) | 7 | 514 |
+| S58 draft 1 (rejected: staff in left hand; media cd6557e9-720f-4b0e-b25f-f7e60dcc8245-0) | 9 | 523 |
 | S59 draft 1 (awaiting bulk approval; media 822bf7c6-182c-4131-a8a1-be645eb27cab-0) | 9 | 532 |
 | S60 draft 1 (awaiting bulk approval; media ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0) | 7 | 539 |
 | S61 draft 1 (awaiting bulk approval; media 4da08f39-3535-478c-ac65-a49d8f53d096-0) | 9 | 548 |
+| S57 draft 2, edit (awaiting bulk approval; media c271740f-d7ea-422c-a52d-d3e2fc93d312-0) | 5 | 553 |
+| S58 draft 2, edit (failed: staff stayed in left hand; media 89e9aba0-b0f2-46b0-bc89-257207c37f75-0) | 5 | 558 |
 
-Total: 548 credits, about $2.74. Redo rate S37-S46: 16 images for 10 shots.
+Total: 558 credits, about $2.79. Redo rate S37-S46: 16 images for 10 shots.

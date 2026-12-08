@@ -2,6 +2,10 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+## 2026-12-08 (S57, S58 fixes)
+- S57 draft 2 faces frame right, staff in right hand: resolved, awaiting approval.
+- S58 draft 2 failed: the edit did not move the staff. Also noted: Chanakya stands frame right, against the tree-scene convention (frame left). Proposed redo: new generation with him at the left edge.
+
 ## 2026-12-08 (S50-S61 bulk drafts; owner: "draft them and then i will approve do things in bulk")
 - 12 drafts, 102 credits, village draft node. None applied.
 - BLOCKER S58: Chanakya's staff is in the LEFT hand.
