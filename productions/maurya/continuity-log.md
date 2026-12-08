@@ -2,6 +2,8 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-08 (script review, owner feedback): BLOCKER before further drafting - the script is mostly plain narration, below the owner's standard (hooks, dense verified facts). Ashoka is Scenes 14-17, about 376 of 2749 Hindi words. No record that script facts were verified. Script not changed.
+
 - 2026-12-08: BLOCKER, open (owner decision): bruise side differs between scenes. S77, S78 (approved) show it on his LEFT cheek; S80, S86, S90 on his RIGHT. The "S87 draft 1 is wrong" finding compared Scene 7 only; draft 1 matches Scene 6.
 
 - 2026-12-08: S79, S80, S86, S88-S90 applied. S87 redone (clean left cheek, unlit huts; resolves the bruise blocker); awaiting approval.

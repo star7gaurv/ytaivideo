@@ -58,6 +58,7 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-08 (Scene 7): "Draft all seven" - draft run S79, S80, S86-S90 approved; nothing applied to shots.
 
 - 2026-12-08 (Scene 7): "Apply and redo S87" - S79, S80, S86, S88-S90 approved and applied; one S87 redo approved, not yet approved for the shot.
+- 2026-12-08 (script standard): "when we make story from history we expect full engagement and full of facts with correct information with youtube hooks and many things that can provide real information for aspirants, students and for general knowledge but it story style."
 
 ## Story elements
 - Delete, rename or merge story elements only on explicit request after a preview. Never restore deleted content unasked.
