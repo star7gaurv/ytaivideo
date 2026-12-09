@@ -11,3 +11,5 @@
 ## 2026-12-09
 Owner: "I dont like the way this story is written. I is not clear and understandable. You have been creating shts for the maurya rise anf fall movie. to make an Ai film successful and interesting the story should be written in catchy way and morover the scenes should be described in detailed manner so that generatingg them becomes easy task."
 Applied: draft 4 (story/script-story-v4.md) in Maurya scene format, catchy hook per scene, detailed ACTION blocks. Draft 3 superseded.
+
+- 2026-12-09: "Approve draft 4 and continue" - draft 4 approved and locked; split into story/scene-00..18.md. Grade C check: only F51 (Satyameva Jayate, Mundaka Upanishad) is C; not used in draft 4, so no cut needed.
