@@ -56,3 +56,7 @@ Shots S100-S126 (27). Narration is Hindi V.O.; shots carry no speech.
 - S102 (media 35ecf242-c7f9-4c79-b7e8-c8debcdc91fc-0, 7 credits, DHANANDA + plains sheets): laughing on a timber parapet in gold armour; matches the sheet.
 - S103 (media 14e49f19-4ce0-4a19-b542-3e360712823e-0, 7 credits, YOUNG CHANDRAGUPTA + plains sheets): Chandragupta facing the city before about sixty soldiers in plain cream and earth-brown dress (Mauryan army look set here; restate in S108, S116-S117). Face not yet compared with the sheet in close view.
 - S104 (media 9e337993-cc00-40a6-8264-f38be8aaac0a-0, 7 credits, CHANAKYA LOOSE HAIR + plains sheets): over-the-shoulder from behind, staff in the right hand, both armies tiny on the plain. Problem: the loose hair hangs as a long mass down his back, not one lock over the shoulder as on the sheet.
+
+## Applied 2026-12-09 (owner: "Apply S100-S103, redo S104")
+S100-S103 set as panels with the draft as base reference and a "BASE IMAGE" shot prompt (shot ids: S100 7fb2ccfe-2463-4148-9e90-3b092da85b53, S101 eef64ae9-56cf-4b8b-b252-eb18cc0c8919, S102 6b902b14-375e-4d7a-a527-2a67ebac4dba, S103 f6f19931-27fb-4502-9435-007e8c4a3980, S104 341616c3-9a44-40ae-8b3f-7f10db8175f1). Apply cost no credits.
+- S104 draft 2 (media 9cf8bd7d-9339-47e2-817a-e7c951e5de16-0, 7 credits): prompt adds "head shaved bare, ONE thin lock". Result: bare shaved head, staff in the right hand, armies small and distant; the lock is still long (to mid-back) but now a single thin lock. Awaiting owner decision (accept or redo). Not applied.

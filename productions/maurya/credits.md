@@ -107,5 +107,6 @@
 | S102 draft 1 (not yet approved; media 35ecf242-c7f9-4c79-b7e8-c8debcdc91fc-0, 2 references: DHANANDA sheet, plains sheet) | 7 | 975 |
 | S103 draft 1 (not yet approved; media 14e49f19-4ce0-4a19-b542-3e360712823e-0, 2 references: YOUNG CHANDRAGUPTA sheet, plains sheet) | 7 | 982 |
 | S104 draft 1 (not yet approved; media 9e337993-cc00-40a6-8264-f38be8aaac0a-0, 2 references: CHANAKYA LOOSE HAIR sheet, plains sheet) | 7 | 989 |
+| S104 draft 2 (not yet approved; media 9cf8bd7d-9339-47e2-817a-e7c951e5de16-0, 2 references: CHANAKYA LOOSE HAIR sheet, plains sheet) | 7 | 996 |
 
-Total: 989 credits, about $4.95. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 996 credits, about $4.98. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
