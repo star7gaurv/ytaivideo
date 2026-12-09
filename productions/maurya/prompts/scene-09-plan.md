@@ -49,3 +49,10 @@ Shots S100-S126 (27). Narration is Hindi V.O.; shots carry no speech.
 
 ## Cost estimate (not authorised)
 27 shots at 3-9 credits (Scene 8 observed 3-8 per draft, 5 with references); about 130-200 credits ($0.65-$1.00) before redos, plus about 3 for a commander sheet.
+
+## Drafts S100-S104 (2026-12-09; none applied; village draft node, gpt-image-2.5-sunburst, 16:9, 1K)
+- S100 (media a49db569-99bc-46ff-bd32-09d613a9a4b9-0, 5 credits, plains sheet LOOK ONLY): ground-level extreme long, ramparts and watchtowers on the horizon, empty plain, dawn. Clean. Note: sun is at frame left, not behind camera.
+- S101 (media d3fd0a6b-3d90-48af-abd8-52f74b75d00b-0, 7 credits, plains + NANDA SOLDIER sheets): Nanda army of six elephants, chariots and maroon infantry before the ramparts. Minor: some chariot wheels look spoked, some elephants carry seated men without howdahs.
+- S102 (media 35ecf242-c7f9-4c79-b7e8-c8debcdc91fc-0, 7 credits, DHANANDA + plains sheets): laughing on a timber parapet in gold armour; matches the sheet.
+- S103 (media 14e49f19-4ce0-4a19-b542-3e360712823e-0, 7 credits, YOUNG CHANDRAGUPTA + plains sheets): Chandragupta facing the city before about sixty soldiers in plain cream and earth-brown dress (Mauryan army look set here; restate in S108, S116-S117). Face not yet compared with the sheet in close view.
+- S104 (media 9e337993-cc00-40a6-8264-f38be8aaac0a-0, 7 credits, CHANAKYA LOOSE HAIR + plains sheets): over-the-shoulder from behind, staff in the right hand, both armies tiny on the plain. Problem: the loose hair hangs as a long mass down his back, not one lock over the shoulder as on the sheet.

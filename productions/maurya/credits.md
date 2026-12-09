@@ -102,4 +102,10 @@
 | S97 draft 3 (not yet approved; media 3d7cf7e4-6b86-4a08-b950-91f6de56a254-0, village draft node, 1 reference: YOUNG CHANDRAGUPTA sheet) | 5 | 953 |
 | NANDA COMMANDER sheet (media 5f9089fb-1c8f-43e8-85d3-f7da43e31477-0, gpt-image-2.5-sunburst, no references) | 3 | 956 |
 
-Total: 956 credits, about $4.78. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+| S100 draft 1 (not yet approved; media a49db569-99bc-46ff-bd32-09d613a9a4b9-0, village draft node, 1 reference: PLAINS AND PALACE sheet) | 5 | 961 |
+| S101 draft 1 (not yet approved; media d3fd0a6b-3d90-48af-abd8-52f74b75d00b-0, 2 references: plains sheet, NANDA SOLDIER sheet) | 7 | 968 |
+| S102 draft 1 (not yet approved; media 35ecf242-c7f9-4c79-b7e8-c8debcdc91fc-0, 2 references: DHANANDA sheet, plains sheet) | 7 | 975 |
+| S103 draft 1 (not yet approved; media 14e49f19-4ce0-4a19-b542-3e360712823e-0, 2 references: YOUNG CHANDRAGUPTA sheet, plains sheet) | 7 | 982 |
+| S104 draft 1 (not yet approved; media 9e337993-cc00-40a6-8264-f38be8aaac0a-0, 2 references: CHANAKYA LOOSE HAIR sheet, plains sheet) | 7 | 989 |
+
+Total: 989 credits, about $4.95. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

@@ -135,3 +135,5 @@ Newest first. Record every inconsistency found, every fix, every open item.
 - 2026-12-08 WARNING (found in Ashoka research): scene 16 narration dates the Brahmi breakthrough to 1837; NCERT Class 12 gives 1838 for Asokan Brahmi. Narration unchanged; owner to decide.
 
 - 2026-12-09 (Scene 9): NANDA COMMANDER element and sheet created (S112-S114); 3 credits. Awaiting owner view of the sheet.
+
+- 2026-12-09 (Scene 9 drafts S100-S104): Mauryan army dress fixed as plain undyed cream and earth-brown tunics and turbans, round wooden shields, ochre pennants; Nanda army all maroon with dark red pennants (S101). Drafts logged in credits.md and prompts/scene-09-plan.md; none applied. Open: S104 hair length, S101 chariot wheels.
