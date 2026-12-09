@@ -94,3 +94,13 @@ S112-S114 applied as panels (shot ids: S112 78def63c-2333-4654-80a0-3ce8f17b83b9
 - S117 (media 15c80ecc-77bd-41f9-b401-df3956f0cc9d-0, 5 credits, YOUNG CHANDRAGUPTA sheet): his right hand raised open toward his men, stern and merciful. Minor: kneeling Nanda soldiers at right wear domed metal helmets (not on the sheet).
 - S118 (media 95801654-d3e2-4bbe-b249-4f87f581f2db-0, 5 credits, plains sheet): high night view of the timber city ringed by an unbroken line of torches. Good.
 - S119 (media 0d124cc7-6cb7-4dbe-a43f-e1c1b5f9c51d-0, 5 credits, plains sheet): the closed timber gate and towers lit by torches, Mauryan soldiers in silhouette. Good.
+
+## Applied 2026-12-09 (owner: "Apply all, draft next")
+S115-S119 applied as panels with BASE IMAGE prompts (shot ids: S115 54fbe8f8-8f4a-42a2-b4c0-c62167efe359, S116 30bf3d05-bc22-490d-9877-b8915350fe8f, S117 8717dad4-90ed-42b6-8924-c1954a3156f5, S118 d3a982a4-c33d-4370-b670-5288510c1d61, S119 2c0d9567-9b8d-4e80-8fc3-0e307ba3efa2). Apply cost no credits.
+
+## Drafts S120-S124 (2026-12-09; none applied; village draft node)
+- S120 (media b8704458-db00-4064-a5c6-eadc81bc733e-0, 7 credits, Dhananda + court sheets): Dhananda in gold armour walks alone between heaps of gold in the lamplit hall, empty throne behind. Good.
+- S121 (media e8f1d51d-131c-4611-a7db-54392fd57a07-0, 5 credits, court sheet): two ministers in cream and ochre robes slip out through a side door, one with a bundle. Good.
+- S122 (media 45518440-cad8-4014-8002-50f6a6371a40-0, 7 credits, court + Nanda soldier sheets): tired maroon-clad guard lowers his spear, downcast. Good.
+- S123 (media 9d70f4a4-84c3-4bd1-bd97-e99d2912ee3c-0, 7 credits, Dhananda + court sheets): Dhananda, in gold armour, three-quarter back view before the closed carved doors, long shadow. Good.
+- S124 (media 96bb4b8d-da44-4465-bcfa-f60807df5f39-0, 10 credits, Dhananda + Chanakya loose-hair + court sheets): Dhananda without crown or armour, plain cream cloth, hands folded; Chanakya at right with staff in right hand. Notes: Dhananda has a red forehead mark; Chanakya's lock hangs to the waist (as in S104, accepted); Dhananda's build looks heavier than on his sheet.

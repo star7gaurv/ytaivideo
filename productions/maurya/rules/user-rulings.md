@@ -84,3 +84,5 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-09: "Apply all, draft next" - S109-S111 approved and applied; S112-S114 drafted (19 credits), not applied. Open: S112 sword crossbars.
 
 - 2026-12-09: "Accept as is" - S112-S114 approved and applied; S112 sword hilt crossbars accepted.
+
+- 2026-12-09: "Apply all, draft next" - S115-S119 approved and applied; S120-S124 drafted (36 credits), not applied.
