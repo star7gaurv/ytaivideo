@@ -15,3 +15,8 @@ Continuity: YOUNG CHANDRAGUPTA sheet, bruise healed, no disguise. Chanakya from 
 - S99: Fort after fort along a ridge line raises a plain banner, the distant capital on the horizon.
 
 Narration timing: 42 words at an assumed 2.2 per second need about 19 s; S91-S96 give 21 s. Estimate only.
+
+## Drafts of 2026-12-09 (village draft node, no references, 3 credits each)
+- S95 (media c8680efe-addd-4d53-83ef-496dce29d906-0): outer fort wall at night from below, closed timber gate frame left, one silhouetted figure on the rampart frame right holding one clay oil lamp, the only light, no moon or stars.
+- S96 (media 7b2a53ef-eaf3-4f4b-8bd2-d8028196c53e-0): eye level inside the approach, two timber gate leaves swinging inward toward camera, five or six dim spearmen in plain dark cloth on both sides, one small lamp far frame right.
+- S99 (media e9e72074-4461-4a8b-9adf-325c5b7f05ed-0): extreme long from a high ridge at dawn, four small timber-and-earth forts with plain ochre banners along the hills, a winding river, a hazy walled city on the horizon frame right.
