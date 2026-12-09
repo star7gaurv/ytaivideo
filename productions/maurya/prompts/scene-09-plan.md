@@ -87,3 +87,10 @@ S109-S111 applied as panels (shot ids: S109 852c2177-2e89-4f85-86dc-3167c2b113d2
 
 ## Applied 2026-12-09 (owner: "Accept as is")
 S112-S114 applied as panels (shot ids: S112 78def63c-2333-4654-80a0-3ce8f17b83b9, S113 1fbaaf09-816d-47ab-9bb0-a30a54e34eb5, S114 f932e794-57a4-4791-abbe-edfa9edc89a8). S112 accepted with the small crossbars on both sword hilts (as S97 was). Apply cost no credits.
+
+## Drafts S115-S119 (2026-12-09; none applied; village draft node)
+- S115 (media fd9ebeb5-f95d-47d0-bec1-91fa2096c9f1-0, 7 credits, plains + NANDA SOLDIER sheets): sunset behind silhouetted ramparts, maroon Nanda soldiers scatter and stream toward the gate, dropped shields and spears, riderless elephants. Minor: some scattered men face camera.
+- S116 (media 3beef44f-5022-4da2-898a-8f491f3c4dbb-0, 5 credits, NANDA SOLDIER sheet): six maroon soldiers lay spears, shields and belts on the ground; two Mauryan soldiers watch at right. Good.
+- S117 (media 15c80ecc-77bd-41f9-b401-df3956f0cc9d-0, 5 credits, YOUNG CHANDRAGUPTA sheet): his right hand raised open toward his men, stern and merciful. Minor: kneeling Nanda soldiers at right wear domed metal helmets (not on the sheet).
+- S118 (media 95801654-d3e2-4bbe-b249-4f87f581f2db-0, 5 credits, plains sheet): high night view of the timber city ringed by an unbroken line of torches. Good.
+- S119 (media 0d124cc7-6cb7-4dbe-a43f-e1c1b5f9c51d-0, 5 credits, plains sheet): the closed timber gate and towers lit by torches, Mauryan soldiers in silhouette. Good.
