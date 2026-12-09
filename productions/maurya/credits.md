@@ -137,4 +137,7 @@
 | S125 draft 1 (not yet approved; media b9524f90-7c3d-4723-9c65-0f84bfb7afc6-0, 1 reference: plains sheet) | 5 | 1122 |
 | S126 draft 1 (not yet approved; media f6697032-870d-4bed-a06e-6cbc6d323075-0, no references) | 3 | 1125 |
 
-Total: 1125 credits, about $5.63. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+| Pataliputra MASTER gate front view (media 9fb0f63b-6a4b-47f0-8ae9-03fb39f01aa3-0, 1 ref: plains sheet) | 5 | 1130 |
+| Pataliputra MASTER wall and towers (media 706f997c-4fd5-4c88-b51c-f649ea440adf-0, 1 ref: gate master) | 5 | 1135 |
+
+Total: 1135 credits, about $5.68. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
