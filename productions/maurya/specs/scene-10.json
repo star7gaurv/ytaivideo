@@ -1,0 +1,129 @@
+{
+ "scene": 10,
+ "title": "Celebration in Pataliputra",
+ "project_id": "ZV8ltFyMoY1z1myWrYu4",
+ "locations": [
+  "nanda-court",
+  "pataliputra"
+ ],
+ "forbidden_terms": [],
+ "shots": [
+  {
+   "id": "S127",
+   "shot_id": "d9008d42-a6b7-459c-8a0a-7fc85f65799d",
+   "location": "nanda-court",
+   "shot_value": "long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 7,
+   "panel_media": "95ee9c62-f0b2-4f4d-954b-df581ce69c93-0"
+  },
+  {
+   "id": "S128",
+   "shot_id": "9b1729be-5a59-4d2f-996f-0699a905fa2f",
+   "location": "nanda-court",
+   "shot_value": "close-up",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "adc9f2a8-240c-41aa-acfa-c803d2472cc2-0"
+  },
+  {
+   "id": "S129",
+   "shot_id": "75b10153-816f-444b-96ef-a5e298bfe305",
+   "location": "pataliputra",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "1585fa26-5270-430c-81dc-577f340cd375-0"
+  },
+  {
+   "id": "S130",
+   "shot_id": "579ecc73-e134-4c58-b3ee-7d757f081424",
+   "location": "pataliputra",
+   "shot_value": "extreme-long",
+   "camera": "crane",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "a42fc4ad-c853-46a5-8ec1-173b8b7e8e0a-0"
+  },
+  {
+   "id": "S131",
+   "shot_id": "0e39499e-58aa-4b36-b83b-fdbf23e1a9bc",
+   "location": "pataliputra",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "bd848664-d4ed-47c5-a363-929e6e2d7b82-0"
+  },
+  {
+   "id": "S132",
+   "shot_id": "cc368189-8f64-4e53-884d-8dfbc0860fd6",
+   "location": "pataliputra",
+   "shot_value": "medium-close-up",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "27f3d620-9ae6-4f8b-b385-a5122208ffd1-0"
+  },
+  {
+   "id": "S133",
+   "shot_id": "62d2c4af-7898-491f-b50b-4180622c256b",
+   "location": "pataliputra",
+   "shot_value": "close-up",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "81a6c7bc-6028-460b-a4a4-3dc643a361af-0"
+  },
+  {
+   "id": "S134",
+   "shot_id": "e6f264f8-1a6c-4fd8-9e37-f7734b1a0cce",
+   "location": "pataliputra",
+   "shot_value": "medium-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "8b1bdb1b-9bcc-480e-8960-b7afcbfb020b-0"
+  },
+  {
+   "id": "S135",
+   "shot_id": "0dc8b960-b4d9-4bbe-a95d-dfa0b0f433b8",
+   "location": "pataliputra",
+   "shot_value": "close-up",
+   "camera": "dolly-in",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 11,
+   "panel_media": "d60ad583-9400-4c18-928d-ceab0981fc28-0"
+  }
+ ]
+}

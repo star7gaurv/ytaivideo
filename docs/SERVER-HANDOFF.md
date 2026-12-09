@@ -26,8 +26,8 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (handoff 2026-12-09)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-8 (S1-S99); Scene 9 in progress: S100-S126 applied 2026-12-09, Scene 9 closed; no specs/scene-09.json yet. Scene 8 applied 2026-12-09 (owner: "Apply all nine"; panel, reference image and prompt set on each shot; apply cost no credits).
-- Credits spent: 953 (about $4.77), see `productions/maurya/credits.md`.
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done and approved for Scenes 1-11 (S1-S147); specs and scene docs built for Scenes 4-11. Scenes 12-18 (S148-S213) remain. Credits 1327 (about $6.64). Method from 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet); one scene per run in batches of about six. See `rules/audit-2026-12-09.md`.
+- Credits spent: 1327 (about $6.64), see `productions/maurya/credits.md`.
 - Ashoka (`productions/ashoka/`): story script draft 3 awaiting owner approval; no ScreenWeaver project yet.
 
 ### Today (2026-12-09)
@@ -36,7 +36,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Vault committed and pushed; compile check 213 shots, 0 errors; lint scene-08 0 errors.
 
 ### Next step
-1. Scene 9: storyboard complete; next: owner review of full board (plan in `productions/maurya/prompts/scene-09-plan.md`); build `specs/scene-09.json`. Credits 1125.
+1. Scene 12 next (9 shots, about 70 credits), then 13-18 one scene at a time. Re-check S100, S115, S118, S119, S125 for Pataliputra drift. Pending owner approval: merge sheetless Pataliputra entities (see audit).
 2. Scene 8 open points: no fort captain sheet; S97 keeps a small disc sword guard (accepted); banners plain ochre cloth; message is a palm-leaf slip.
 3. Procedure notes: the draft node cites the character sheet by its image node (`<entityId>-story-gen`); the `-story-element` token does not resolve on a draft node. Each run overwrites the node output, so record the media id straight after every run.
 
