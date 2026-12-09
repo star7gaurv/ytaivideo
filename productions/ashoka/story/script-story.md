@@ -1,4 +1,5 @@
 # Ashoka: बिना नाम का राजा - story script, DRAFT 3 (not approved)
+SUPERSEDED by script-story-v4.md (2026-12-09). Kept for history; fact IDs F45-F51 here refer to the old numbering.
 Rules: no invented characters or dialogue. ASHOKA speaks only the words of his own edicts (Hindi rendering of the translations). Legends are announced as legends. Visuals are reconstructions. Fact IDs: ../research/facts.md.
 
 ## Scene 0: Disclaimer card

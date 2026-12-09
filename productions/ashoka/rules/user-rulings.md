@@ -7,3 +7,7 @@
 - 2026-12-08 (script standard): "when we make story from history we expect full engagement and full of facts with correct information with youtube hooks and many things that can provide real information for aspirants, students and for general knowledge but it story style."
 - 2026-12-08 (story and facts): "indeed it will be dramatisation but it story it must contain all the facts and information by story we are delivering everything which is in history. and we want to deliver which is rare and less people knows about the information."
 - 2026-12-08 (draft 3): "Write draft 3" - story form with labelled dramatisation.
+
+## 2026-12-09
+Owner: "I dont like the way this story is written. I is not clear and understandable. You have been creating shts for the maurya rise anf fall movie. to make an Ai film successful and interesting the story should be written in catchy way and morover the scenes should be described in detailed manner so that generatingg them becomes easy task."
+Applied: draft 4 (story/script-story-v4.md) in Maurya scene format, catchy hook per scene, detailed ACTION blocks. Draft 3 superseded.
