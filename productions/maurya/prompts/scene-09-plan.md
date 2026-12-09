@@ -84,3 +84,6 @@ S109-S111 applied as panels (shot ids: S109 852c2177-2e89-4f85-86dc-3167c2b113d2
 - S112 (media 8d3acf76-9801-4d3d-902e-d3575798b668-0, 7 credits): side-on duel, blades locked. Faces and dress match both sheets. Defect: both swords show a small crossbar at the hilt (same recurring issue as S97); owner to accept or redo.
 - S113 (media 2944d042-db58-4a28-a1ea-99a7146f8526-0, 5 credits, Chandragupta sheet only): close-up on his back in the dust, breathing, calm and waiting; no weapon. Good.
 - S114 (media a90d8cb5-31e9-430e-a0cb-eadbe0e726c6-0, 7 credits): Chandragupta on one knee, commander's wrist struck, sword spinning high, plain blade and grip with no visible guard (prompt kept swords small and motion-blurred). Good.
+
+## Applied 2026-12-09 (owner: "Accept as is")
+S112-S114 applied as panels (shot ids: S112 78def63c-2333-4654-80a0-3ce8f17b83b9, S113 1fbaaf09-816d-47ab-9bb0-a30a54e34eb5, S114 f932e794-57a4-4791-abbe-edfa9edc89a8). S112 accepted with the small crossbars on both sword hilts (as S97 was). Apply cost no credits.
