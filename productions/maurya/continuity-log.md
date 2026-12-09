@@ -137,3 +137,5 @@ Newest first. Record every inconsistency found, every fix, every open item.
 - 2026-12-09 (Scene 9): NANDA COMMANDER element and sheet created (S112-S114); 3 credits. Awaiting owner view of the sheet.
 
 - 2026-12-09 (Scene 9 drafts S100-S104): Mauryan army dress fixed as plain undyed cream and earth-brown tunics and turbans, round wooden shields, ochre pennants; Nanda army all maroon with dark red pennants (S101). Drafts logged in credits.md and prompts/scene-09-plan.md; none applied. Open: S104 hair length, S101 chariot wheels.
+
+- 2026-12-09 (Scene 9 drafts S105-S108): banner is a plain ochre rectangle (no emblem) as in Scene 8; drafts logged, none applied.

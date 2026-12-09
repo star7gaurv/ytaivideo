@@ -62,3 +62,9 @@ S100-S103 set as panels with the draft as base reference and a "BASE IMAGE" shot
 - S104 draft 2 (media 9cf8bd7d-9339-47e2-817a-e7c951e5de16-0, 7 credits): prompt adds "head shaved bare, ONE thin lock". Result: bare shaved head, staff in the right hand, armies small and distant; the lock is still long (to mid-back) but now a single thin lock. Awaiting owner decision (accept or redo). Not applied.
 
 - S104 draft 2 accepted and applied 2026-12-09 (hair: single thin lock to mid-back, accepted by owner).
+
+## Drafts S105-S108 (2026-12-09; none applied; village draft node)
+- S105 (media 0e0ffe65-d5e4-4c5a-9f35-68df7124a254-0, 7 credits): four Nanda war elephants charge toward camera, the Mauryan front line scatters in dust; no blood. Good.
+- S106 (media ec3e87ef-1c69-4dcd-a1d6-9f546024ffdf-0, 3 credits, no references): plain ochre banner tilting on its pole, elephant foot and stumbling men blurred behind. Good.
+- S107 (media fd70bb37-81a4-4e3f-b390-436e26de0bf5-0, 5 credits, YOUNG CHANDRAGUPTA sheet): both hands drive the banner pole into the earth, eyes fierce. Minor: little dust on his face.
+- S108 (media a5b8f837-5ad0-429f-8c17-93dfae791a6d-0, 7 credits, Chandragupta + plains sheets): from behind about twenty Mauryan soldiers turning toward Chandragupta, who stands by the planted banner with elephants in dust behind. Good.
