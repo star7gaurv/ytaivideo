@@ -26,8 +26,8 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (handoff 2026-12-09)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done and approved for Scenes 1-11 (S1-S147); specs and scene docs built for Scenes 4-11. Scenes 12-18 (S148-S213) remain. Credits 1407 (about $7.04). Method from 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet); one scene per run in batches of about six. See `rules/audit-2026-12-09.md`.
-- Credits spent: 1407 (about $7.04), see `productions/maurya/credits.md`.
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done and approved for Scenes 1-12 (S1-S157); specs and scene docs built for Scenes 4-11. Scenes 13-18 (S158-S213) remain. Credits 1414 (about $7.07). Method from 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet); one scene per run in batches of about six. See `rules/audit-2026-12-09.md`.
+- Credits spent: 1414 (about $7.07), see `productions/maurya/credits.md`.
 - Ashoka (`productions/ashoka/`): story script draft 3 awaiting owner approval; no ScreenWeaver project yet.
 
 ### Today (2026-12-09)

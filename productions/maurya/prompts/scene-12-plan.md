@@ -14,3 +14,6 @@ S154 60c84b18-9e94-46a7-8aa2-8ff425388e48-0 carved rock: DEFECT, the script look
 S155 6a750f1f-0203-47d0-beb2-95a418b11bbb-0 informant whispering: good.
 S156 59ada964-010a-41bf-9111-94b629e350d8-0 hand turning palm-leaf: good; faint script looks Devanagari-like but tiny.
 S157 0c90657c-d46a-47c8-9e14-1410d7981205-0 scholar with palm-leaf bundle: good.
+
+## Approved 2026-12-09 (owner: "approve")
+S154 redone a8f4a163-f913-4e13-adaa-5d499a1f4249-0 (7 credits, total 1414): angular early-Brahmi-style script, no Devanagari headline bars; a few glyphs resemble Latin letters, accepted. Scene 12 approved; specs/scene-12.json and scenes/scene-12.md built, lint clean.
