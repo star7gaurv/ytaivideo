@@ -134,4 +134,7 @@
 | S123 draft 1 (not yet approved; media 9d70f4a4-84c3-4bd1-bd97-e99d2912ee3c-0, 2 references: DHANANDA sheet, NANDA COURT sheet) | 7 | 1107 |
 | S124 draft 1 (not yet approved; media 96bb4b8d-da44-4465-bcfa-f60807df5f39-0, 3 references: DHANANDA, CHANAKYA LOOSE HAIR, NANDA COURT sheets) | 10 | 1117 |
 
-Total: 1117 credits, about $5.59. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+| S125 draft 1 (not yet approved; media b9524f90-7c3d-4723-9c65-0f84bfb7afc6-0, 1 reference: plains sheet) | 5 | 1122 |
+| S126 draft 1 (not yet approved; media f6697032-870d-4bed-a06e-6cbc6d323075-0, no references) | 3 | 1125 |
+
+Total: 1125 credits, about $5.63. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

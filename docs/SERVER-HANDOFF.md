@@ -26,7 +26,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (handoff 2026-12-09)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-8 (S1-S99); Scene 9 in progress: S100-S119 applied 2026-12-09, S120-S124 drafted; no specs/scene-09.json yet. Scene 8 applied 2026-12-09 (owner: "Apply all nine"; panel, reference image and prompt set on each shot; apply cost no credits).
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-8 (S1-S99); Scene 9 in progress: S100-S124 applied 2026-12-09, S125-S126 drafted; no specs/scene-09.json yet. Scene 8 applied 2026-12-09 (owner: "Apply all nine"; panel, reference image and prompt set on each shot; apply cost no credits).
 - Credits spent: 953 (about $4.77), see `productions/maurya/credits.md`.
 - Ashoka (`productions/ashoka/`): story script draft 3 awaiting owner approval; no ScreenWeaver project yet.
 
@@ -36,7 +36,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Vault committed and pushed; compile check 213 shots, 0 errors; lint scene-08 0 errors.
 
 ### Next step
-1. Scene 9: continue from S125 (S120-S124 awaiting approval) (plan in `productions/maurya/prompts/scene-09-plan.md`); build `specs/scene-09.json`. Credits 1117.
+1. Scene 9: apply S125-S126 on approval, then build specs/scene-09.json (plan in `productions/maurya/prompts/scene-09-plan.md`); build `specs/scene-09.json`. Credits 1125.
 2. Scene 8 open points: no fort captain sheet; S97 keeps a small disc sword guard (accepted); banners plain ochre cloth; message is a palm-leaf slip.
 3. Procedure notes: the draft node cites the character sheet by its image node (`<entityId>-story-gen`); the `-story-element` token does not resolve on a draft node. Each run overwrites the node output, so record the media id straight after every run.
 

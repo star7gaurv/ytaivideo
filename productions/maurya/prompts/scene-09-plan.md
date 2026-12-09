@@ -104,3 +104,10 @@ S115-S119 applied as panels with BASE IMAGE prompts (shot ids: S115 54fbe8f8-8f4
 - S122 (media 45518440-cad8-4014-8002-50f6a6371a40-0, 7 credits, court + Nanda soldier sheets): tired maroon-clad guard lowers his spear, downcast. Good.
 - S123 (media 9d70f4a4-84c3-4bd1-bd97-e99d2912ee3c-0, 7 credits, Dhananda + court sheets): Dhananda, in gold armour, three-quarter back view before the closed carved doors, long shadow. Good.
 - S124 (media 96bb4b8d-da44-4465-bcfa-f60807df5f39-0, 10 credits, Dhananda + Chanakya loose-hair + court sheets): Dhananda without crown or armour, plain cream cloth, hands folded; Chanakya at right with staff in right hand. Notes: Dhananda has a red forehead mark; Chanakya's lock hangs to the waist (as in S104, accepted); Dhananda's build looks heavier than on his sheet.
+
+## Applied 2026-12-09 (owner: "Apply all, draft next")
+S120-S124 applied as panels with BASE IMAGE prompts (shot ids: S120 caf375bb-cdcc-4d97-b5d1-62ac44da948b, S121 207fde3e-b972-451f-b40b-33e47686cd19, S122 fe31da52-422f-4614-9816-d9843667b9a6, S123 97d5eca7-b712-4580-baaa-c299b5bd3d66, S124 8ecb73bf-7c03-4747-95ef-4a8ded477bc1). S124 accepted with the red forehead mark and long lock noted. Apply cost no credits.
+
+## Drafts S125-S126 (2026-12-09; none applied)
+- S125 (media b9524f90-7c3d-4723-9c65-0f84bfb7afc6-0, 5 credits, plains sheet): one loaded chariot leaves the open timber gate at dawn, a lone figure walking behind, Mauryan soldiers standing at a distance. Good.
+- S126 (media f6697032-870d-4bed-a06e-6cbc6d323075-0, 3 credits, no sheet): lamp-lit wooden stage, ascetic teacher actor and minister actor, audience backs in foreground. Good.
