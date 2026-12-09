@@ -13,3 +13,5 @@ Owner: "I dont like the way this story is written. I is not clear and understand
 Applied: draft 4 (story/script-story-v4.md) in Maurya scene format, catchy hook per scene, detailed ACTION blocks. Draft 3 superseded.
 
 - 2026-12-09: "Approve draft 4 and continue" - draft 4 approved and locked; split into story/scene-00..18.md. Grade C check: only F51 (Satyameva Jayate, Mundaka Upanishad) is C; not used in draft 4, so no cut needed.
+
+- 2026-12-09: "yes" - entity plan approved (13 sheets, reuse Maurya Pataliputra look) and ScreenWeaver project created: w6taa6qhS8mdnVzuxoZ5 (16:9, film), https://app.screenweaver.ai/w6taa6qhS8mdnVzuxoZ5. No entities or credits yet.
