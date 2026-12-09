@@ -68,3 +68,11 @@ S100-S103 set as panels with the draft as base reference and a "BASE IMAGE" shot
 - S106 (media ec3e87ef-1c69-4dcd-a1d6-9f546024ffdf-0, 3 credits, no references): plain ochre banner tilting on its pole, elephant foot and stumbling men blurred behind. Good.
 - S107 (media fd70bb37-81a4-4e3f-b390-436e26de0bf5-0, 5 credits, YOUNG CHANDRAGUPTA sheet): both hands drive the banner pole into the earth, eyes fierce. Minor: little dust on his face.
 - S108 (media a5b8f837-5ad0-429f-8c17-93dfae791a6d-0, 7 credits, Chandragupta + plains sheets): from behind about twenty Mauryan soldiers turning toward Chandragupta, who stands by the planted banner with elephants in dust behind. Good.
+
+## Applied 2026-12-09 (owner: "Apply all, draft next")
+S105-S108 applied as panels (shot ids: S105 2379c0fa-bd40-4c1b-8335-79a335511b4f, S106 cf4e1bd8-4a80-4a3b-a8ec-6de369009a1a, S107 69c99eb0-a63c-4121-8519-11011e29b0a6, S108 58c58c0d-90d9-4aa3-919f-751196dced23); apply cost no credits.
+
+## Drafts S109-S111 (2026-12-09; none applied; village draft node)
+- S109 (media dda18a94-55ff-4382-a55c-0e2757acbad8-0, 7 credits, Chanakya + plains sheets): saffron cloth raised in the LEFT hand, staff in the RIGHT; armies below. Lock thin but still long (as accepted in S104).
+- S110 (media 9d816e4d-c3bd-4756-b216-7bb7c4d32fc3-0, 5 credits, plains sheet): high view; the Mauryan centre withdraws in a column toward camera while both wings hold, the Nanda army pursues into the gap.
+- S111 (media 5f1e72be-7645-4931-a59e-46b952031302-0, 5 credits, plains sheet): crane view; two lines of Mauryan horsemen sweep in from both flank ridges toward the Nanda army (no stirrups stated).
