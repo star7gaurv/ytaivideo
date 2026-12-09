@@ -10,7 +10,7 @@ Shots S100-S126 (27). Narration is Hindi V.O.; shots carry no speech.
 
 ## Gaps to decide before drafting
 1. Shots S100-S119 and S125 cite PATALIPUTRA BATTLE PLAIN (no sheet), S120-S124 the Nanda court, S126 LAMP-LIT STAGE (no sheet). Proposal: cite the PLAINS AND PALACE sheet for S100-S119 and S125, the court sheet for S120-S124, no sheet for S126 (text only).
-2. No Nanda commander (S112-S114): one new character sheet (about 3 credits), or draft S112 text-only and cite it afterwards.
+2. Nanda commander: sheet created 2026-12-09 (`5f9089fb-1c8f-43e8-85d3-f7da43e31477-0`, 3 credits); owner to approve.
 3. No Mauryan soldier look: Chandragupta's army (S103, S108, S116-S117) needs one stated dress (plain undyed cloth, ochre banners as Scene 8).
 4. No elephant, chariot or horse references: state each in text; period arms unverified.
 5. SAFFRON CLOTH has no sheet: state "plain saffron-orange cloth, about one metre square".

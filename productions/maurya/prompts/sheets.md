@@ -155,3 +155,6 @@ No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, water
 ## Scene 7 sheets (2026-12-08, nano-banana-2, 16:9, 1K)
 - VILLAGE MOTHER: default photoreal character template, unchanged. Media `b9f9d3f8-c988-4283-a7a3-78fb8ef4c4a3-0`.
 - HUNGRY CHILD: default photoreal child template, unchanged. Media `853e0c04-2a02-4be3-8148-4b09f1102929-0`.
+
+## Scene 9 sheet (2026-12-09, gpt-image-2.5-sunburst, 16:9, 1K)
+- NANDA COMMANDER: four views plus face inset, photorealistic wording replacing the default 3D previs template, no references. Media `5f9089fb-1c8f-43e8-85d3-f7da43e31477-0`. Result: faces, maroon turban, scale breastplate and plain sword consistent across views; not yet owner-approved.

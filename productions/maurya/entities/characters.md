@@ -82,3 +82,6 @@ Chandragupta as a trainee warrior of about eighteen at Takshashila, 4th century 
 
 ## NANDA SOLDIER (`@characters.nanda_soldier`, sheet: yes)
 A foot soldier of the Nanda army of Magadha, 4th century BCE: a fit adult man with a dark moustache and short beard, a tightly wound maroon turban, a sleeveless maroon tunic to the knees over maroon lower cloth, two crossed brown leather straps with a round bronze disc on the chest, a broad leather belt, leather wrist guards, plain leather sandals. Carries a long iron-tipped spear and a tall narrow rawhide shield. No metal helmet, no full armour, no gold.
+
+## NANDA COMMANDER (`@characters.nanda_commander`, sheet: yes, Scene 9)
+Commander of the Nanda army of Magadha, 4th century BCE: broad-shouldered man of about 40, dark skin, thick black moustache and full short black beard, stern heavy-browed face, hair knotted at the back under a tightly wound dark maroon turban. Maroon short-sleeved knee-length tunic, leather breastplate of overlapping dark-brown plates, crossed brown leather chest straps with a round bronze disc, broad leather belt, leather wrist guards, leather sandals. Plain ancient Indian iron sword, broad straight blade, plain wrapped grip, no crossguard. No helmet, no gold, no cape. Sheet media `5f9089fb-1c8f-43e8-85d3-f7da43e31477-0`; entity id `ea0bb034-b46a-43dc-ac45-49dc1d956bd9`.

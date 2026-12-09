@@ -133,3 +133,5 @@ Newest first. Record every inconsistency found, every fix, every open item.
 - Owner: channel not created yet; channel name, niche, audience and standard length to be filled in later (studio Context).
 
 - 2026-12-08 WARNING (found in Ashoka research): scene 16 narration dates the Brahmi breakthrough to 1837; NCERT Class 12 gives 1838 for Asokan Brahmi. Narration unchanged; owner to decide.
+
+- 2026-12-09 (Scene 9): NANDA COMMANDER element and sheet created (S112-S114); 3 credits. Awaiting owner view of the sheet.
