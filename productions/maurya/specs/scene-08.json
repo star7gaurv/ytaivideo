@@ -27,8 +27,9 @@
       "looks": {
         "young-chandragupta": "leather chest guard and wrist guards as his sheet; bruise healed"
       },
-      "status": "pending",
-      "duration_s": 4
+      "status": "approved",
+      "duration_s": 4,
+      "panel_media": "b1378df8-f9f9-4a0f-9aa9-edaf2916690c-0"
     },
     {
       "id": "S92",
@@ -39,8 +40,9 @@
       "characters": [],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
-      "duration_s": 3
+      "status": "approved",
+      "duration_s": 3,
+      "panel_media": "7aafadbb-d488-4a4e-abd9-023dec040ada-0"
     },
     {
       "id": "S93",
@@ -51,8 +53,9 @@
       "characters": [],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
-      "duration_s": 3
+      "status": "approved",
+      "duration_s": 3,
+      "panel_media": "dec5ce24-ec14-41bb-93b3-ed550334b623-0"
     },
     {
       "id": "S94",
@@ -65,9 +68,10 @@
       ],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
+      "status": "approved",
       "duration_s": 4,
-      "staff_hand": "right"
+      "staff_hand": "right",
+      "panel_media": "7e4ab370-cab0-4c73-8680-e8809af11525-0"
     },
     {
       "id": "S95",
@@ -78,8 +82,9 @@
       "characters": [],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
-      "duration_s": 4
+      "status": "approved",
+      "duration_s": 4,
+      "panel_media": "c8680efe-addd-4d53-83ef-496dce29d906-0"
     },
     {
       "id": "S96",
@@ -90,8 +95,9 @@
       "characters": [],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
-      "duration_s": 3
+      "status": "approved",
+      "duration_s": 3,
+      "panel_media": "7b2a53ef-eaf3-4f4b-8bd2-d8028196c53e-0"
     },
     {
       "id": "S97",
@@ -106,8 +112,9 @@
       "looks": {
         "young-chandragupta": "leather chest guard and wrist guards as his sheet; bruise healed"
       },
-      "status": "pending",
-      "duration_s": 4
+      "status": "approved",
+      "duration_s": 4,
+      "panel_media": "3d7cf7e4-6b86-4a08-b950-91f6de56a254-0"
     },
     {
       "id": "S98",
@@ -122,8 +129,9 @@
       "looks": {
         "young-chandragupta": "leather chest guard and wrist guards as his sheet; bruise healed"
       },
-      "status": "pending",
-      "duration_s": 3
+      "status": "approved",
+      "duration_s": 3,
+      "panel_media": "0722eae7-11dd-4948-a4ae-0a1b21e1ea13-0"
     },
     {
       "id": "S99",
@@ -134,8 +142,9 @@
       "characters": [],
       "background_characters": [],
       "looks": {},
-      "status": "pending",
-      "duration_s": 7
+      "status": "approved",
+      "duration_s": 7,
+      "panel_media": "0f4a692b-2be3-43f1-914d-b239a949c2fe-0"
     }
   ]
 }

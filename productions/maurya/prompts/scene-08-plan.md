@@ -1,4 +1,4 @@
-# Scene 8 framing plan (2026-12-08, not generated)
+# Scene 8 framing plan (2026-12-08; S91-S99 approved and applied 2026-12-09)
 
 Place: BORDER VILLAGES AND FRONTIER FORTS sheet (media 5358d5e3-7dfa-485c-adac-343fe7d3684c-0), LOOK ONLY with a new camera per shot.
 
@@ -23,3 +23,6 @@ Narration timing: 42 words at an assumed 2.2 per second need about 19 s; S91-S96
 - S99 draft 2 (media 0f4a692b-2be3-43f1-914d-b239a949c2fe-0, 3 credits): same prompt with the capital limited to low earthen and timber walls and square watchtowers, and explicit no domes, spires, temples, shrines, stupas, minarets.
 - S97 draft 2 (media 237df417-98be-4da3-8afe-59ebce8efab6-0, 5 credits): cites only the YOUNG CHANDRAGUPTA sheet; captain stocky, about 45, short black beard, bare head, maroon Nanda tunic; sword plain ancient Indian iron, broad straight blade, plain grip, no crossguard, falling mid-air; no wound, exactly two men.
 - S97 draft 3 (media 3d7cf7e4-6b86-4a08-b950-91f6de56a254-0, 5 credits): as draft 2, plus captain in a plain maroon short-sleeved knee-length tunic and cloth sash (no pleated skirt, studded belt or baldric, calm face), sword a long straight broad blade, wrapped cloth grip, flat round pommel, no crossguard, ring, collar or guard. Result still shows a small disc guard.
+
+## Status (2026-12-09)
+S91-S99 approved by the owner ("Apply all nine") and applied as shot panels; S97 draft 3 accepted with its small disc sword guard. Open: no fort captain sheet; banners plain ochre cloth; message is a palm-leaf slip.

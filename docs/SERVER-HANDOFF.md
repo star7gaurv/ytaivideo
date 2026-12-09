@@ -26,7 +26,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (handoff 2026-12-09)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-7 (S1-S90). Scene 8 (S91-S99) is drafted, nothing applied.
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-8 (S1-S99); Scene 9 (S100 onward) next. Scene 8 applied 2026-12-09 (owner: "Apply all nine"; panel, reference image and prompt set on each shot; apply cost no credits).
 - Credits spent: 953 (about $4.77), see `productions/maurya/credits.md`.
 - Ashoka (`productions/ashoka/`): story script draft 3 awaiting owner approval; no ScreenWeaver project yet.
 
@@ -36,12 +36,9 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Vault committed and pushed; compile check 213 shots, 0 errors; lint scene-08 0 errors.
 
 ### Next step
-1. Owner review of all nine Scene 8 drafts (none reviewed with the owner yet), then apply approved ones with `set_shot_panel` and update specs.
-2. S97 draft 3: no crossguard bar, but a small round disc guard remains and the blade is shortish. Owner to accept or order one more sword redo.
-3. S98 still cites the old S97 captain; regenerate it after S97 is approved so the captain matches.
-4. S95: the lamp reads as a torch and only one raise is shown. S99 draft 2 is clean (no shrine shapes).
-5. Scene 8 open: no fort captain sheet; banners are plain ochre cloth (no verified emblem); message is a palm-leaf slip, not paper.
-6. Procedure notes: the draft node cites the character sheet by its image node (`<entityId>-story-gen`); the `-story-element` token does not resolve on a draft node. Each run overwrites the node output, so record the media id straight after every run.
+1. Scene 9 (S100 onward): framing plan, then drafts for owner review.
+2. Scene 8 open points: no fort captain sheet; S97 keeps a small disc sword guard (accepted); banners plain ochre cloth; message is a palm-leaf slip.
+3. Procedure notes: the draft node cites the character sheet by its image node (`<entityId>-story-gen`); the `-story-element` token does not resolve on a draft node. Each run overwrites the node output, so record the media id straight after every run.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
