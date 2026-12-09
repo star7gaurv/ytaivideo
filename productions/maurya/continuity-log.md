@@ -2,6 +2,7 @@
 
 Newest first. Record every inconsistency found, every fix, every open item.
 
+- 2026-12-09 (S99 draft 2, 3 credits, not applied): redone with explicit "no domes, spires, temples, shrines, stupas" wording; media 0f4a692b-2be3-43f1-914d-b239a949c2fe-0. No shrine shapes; capital is a low hazy wall line with square timber watchtowers at frame right; four forts with plain ochre banners, river, dawn sun frame right. Draft 1 superseded.
 - 2026-12-09 (Scene 8 drafts S95, S96, S99; none applied, 9 credits): all three generated without references (the place sheet shows ruined walls). Findings: S95 lamp reads as a torch, only one raise shown, wall and gate good, lone figure on the rampart at frame right. S96 gate swings inward with five or six dim spearmen, a wall bracket lamp lit at frame right; faces unseen, spear tips fine. S99 four forts with plain ochre banners, river, sun at frame right; the capital at the right has dome and spire shapes that look like shrines (against the "no religious structures" rule), so it needs a redo before approval. Banner: plain ochre cloth, no emblem.
 
 - 2026-12-08 (Scene 8 prepared): S91, S97, S98 relinked from the emperor CHANDRAGUPTA to YOUNG CHANDRAGUPTA (vault and ScreenWeaver; narration unchanged). Open: no fort captain sheet (S97 sets the look); the place sheet shows broken, ruinous fort walls against the "rich or advanced" ruling; banner design undefined (plain cloth proposed); "paper" not to be used for the message (palm leaf).

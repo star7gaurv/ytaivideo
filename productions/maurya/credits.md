@@ -97,5 +97,6 @@
 | S95 draft (not yet approved; media c8680efe-addd-4d53-83ef-496dce29d906-0, village draft node, no references) | 3 | 934 |
 | S96 draft (not yet approved; media 7b2a53ef-eaf3-4f4b-8bd2-d8028196c53e-0, village draft node, no references) | 3 | 937 |
 | S99 draft (not yet approved; media e9e72074-4461-4a8b-9adf-325c5b7f05ed-0, village draft node, no references) | 3 | 940 |
+| S99 draft 2 (not yet approved; media 0f4a692b-2be3-43f1-914d-b239a949c2fe-0, village draft node, no references) | 3 | 943 |
 
-Total: 940 credits, about $4.70. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 943 credits, about $4.72. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
