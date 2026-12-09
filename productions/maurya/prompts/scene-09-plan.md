@@ -1,0 +1,51 @@
+# Scene 9 framing plan (2026-12-09, draft for owner review; nothing generated)
+
+Shots S100-S126 (27). Narration is Hindi V.O.; shots carry no speech.
+
+## Sheets available (media ids)
+- PLAINS AND PALACE OF PATALIPUTRA (place): `aa10396d-13de-4ed3-b5cd-a3f5f8a1b387-0` (wide elevated view; check it shows ramparts and the palace before use).
+- DHANANDA: `5d03f5fb-271f-4a6a-9d02-8a1b12d25db8-0` (gold crown and breastplate, red and gold brocade; Dhananda without armour in S124 needs a look note).
+- NANDA COURT, PATALIPUTRA: `11596672-223b-4309-88e4-d4db7e9a191f` (interior, for S120-S124).
+- YOUNG CHANDRAGUPTA `edc2ae24-dda0-4ccd-966e-5efdab2dbc6f-0`; CHANAKYA LOOSE HAIR `eff9e558-7ca0-42d0-98c2-75831df7b2f1-0`; NANDA SOLDIER `1dc04960-7332-4e12-8147-168867333030-0`.
+
+## Gaps to decide before drafting
+1. Shots S100-S119 and S125 cite PATALIPUTRA BATTLE PLAIN (no sheet), S120-S124 the Nanda court, S126 LAMP-LIT STAGE (no sheet). Proposal: cite the PLAINS AND PALACE sheet for S100-S119 and S125, the court sheet for S120-S124, no sheet for S126 (text only).
+2. No Nanda commander (S112-S114): one new character sheet (about 3 credits), or draft S112 text-only and cite it afterwards.
+3. No Mauryan soldier look: Chandragupta's army (S103, S108, S116-S117) needs one stated dress (plain undyed cloth, ochre banners as Scene 8).
+4. No elephant, chariot or horse references: state each in text; period arms unverified.
+5. SAFFRON CLOTH has no sheet: state "plain saffron-orange cloth, about one metre square".
+6. Dhananda without gold armour (S124): plain cream and red garment, crown removed, same face.
+7. Only Chanakya hair look is LOOSE HAIR; Chandragupta is the young warrior in his leather chest guard (look as S91-S99), bruise healed.
+8. Safety filter: battle violence is worded as no wounds and no blood (as S97).
+
+## Framing (one action per shot; camera differs from the previous shot)
+- S100: ramparts on the horizon at dawn, empty plain foreground, low sun behind camera.
+- S101: pan right across the Nanda army: elephants, chariots, rows of spears.
+- S102: Dhananda in gold armour laughing on the wall, seen from below.
+- S103: Chandragupta in front of his smaller silent army, eye level, back three-quarter.
+- S104: over Chanakya's shoulder from the rise toward the field; staff in the RIGHT hand.
+- S105: handheld long: elephants advance, the front line breaks, dust.
+- S106: insert: a tilting ochre banner, dust.
+- S107: Chandragupta catches the banner and drives the pole into the earth, dust on his face.
+- S108: retreating soldiers stop and turn back toward Chandragupta.
+- S109: Chanakya lifts the saffron cloth on the rise.
+- S110: extreme long: the Mauryan centre falls back on purpose.
+- S111: crane: hidden riders close in from both flanks like two arms.
+- S112: handheld medium: Chandragupta fights the Nanda commander in a clearing.
+- S113: close-up: Chandragupta thrown down, breathing, waiting.
+- S114: medium long: he sends the commander's sword flying (plain ancient Indian iron sword, no crossguard).
+- S115: sunset behind the ramparts, Nanda soldiers scatter, some toward the gates.
+- S116: Nanda soldiers lay weapons on the ground.
+- S117: Chandragupta raises his open hand to stop his men.
+- S118: crane: night, torches ring the city walls.
+- S119: the closed city gate glows in torchlight.
+- S120: night, Dhananda paces among heaps of gold (court sheet).
+- S121: ministers slip out one by one.
+- S122: a tired guard lowers his spear.
+- S123: dolly in: Dhananda stops at the great doors.
+- S124: Dhananda, no armour, folds his hands before Chanakya.
+- S125: a single loaded chariot rolls slowly out of the city, dusk.
+- S126: lamp-lit stage, two actors, a teacher and the minister Rakshasa (not Dhananda or Chanakya sheets; period of the play, centuries later).
+
+## Cost estimate (not authorised)
+27 shots at 3-9 credits (Scene 8 observed 3-8 per draft, 5 with references); about 130-200 credits ($0.65-$1.00) before redos, plus about 3 for a commander sheet.
