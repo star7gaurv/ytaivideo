@@ -118,4 +118,8 @@
 | S110 draft 1 (not yet approved; media 9d816e4d-c3bd-4756-b216-7bb7c4d32fc3-0, 1 reference: plains sheet) | 5 | 1030 |
 | S111 draft 1 (not yet approved; media 5f1e72be-7645-4931-a59e-46b952031302-0, 1 reference: plains sheet) | 5 | 1035 |
 
-Total: 1035 credits, about $5.18. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+| S112 draft 1 (not yet approved; media 8d3acf76-9801-4d3d-902e-d3575798b668-0, 2 references: YOUNG CHANDRAGUPTA sheet, NANDA COMMANDER sheet) | 7 | 1042 |
+| S113 draft 1 (not yet approved; media 2944d042-db58-4a28-a1ea-99a7146f8526-0, 1 reference: YOUNG CHANDRAGUPTA sheet) | 5 | 1047 |
+| S114 draft 1 (not yet approved; media a90d8cb5-31e9-430e-a0cb-eadbe0e726c6-0, 2 references: YOUNG CHANDRAGUPTA sheet, NANDA COMMANDER sheet) | 7 | 1054 |
+
+Total: 1054 credits, about $5.27. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

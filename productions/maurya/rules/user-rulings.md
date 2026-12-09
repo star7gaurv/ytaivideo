@@ -80,3 +80,5 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-09 (Scene 9): "Accept S104" - S104 draft 2 approved and applied (hair lock still long, accepted).
 
 - 2026-12-09: "Apply all, draft next" - S105-S108 approved and applied; S109-S111 drafted (17 credits), not applied.
+
+- 2026-12-09: "Apply all, draft next" - S109-S111 approved and applied; S112-S114 drafted (19 credits), not applied. Open: S112 sword crossbars.

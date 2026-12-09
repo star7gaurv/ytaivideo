@@ -76,3 +76,11 @@ S105-S108 applied as panels (shot ids: S105 2379c0fa-bd40-4c1b-8335-79a335511b4f
 - S109 (media dda18a94-55ff-4382-a55c-0e2757acbad8-0, 7 credits, Chanakya + plains sheets): saffron cloth raised in the LEFT hand, staff in the RIGHT; armies below. Lock thin but still long (as accepted in S104).
 - S110 (media 9d816e4d-c3bd-4756-b216-7bb7c4d32fc3-0, 5 credits, plains sheet): high view; the Mauryan centre withdraws in a column toward camera while both wings hold, the Nanda army pursues into the gap.
 - S111 (media 5f1e72be-7645-4931-a59e-46b952031302-0, 5 credits, plains sheet): crane view; two lines of Mauryan horsemen sweep in from both flank ridges toward the Nanda army (no stirrups stated).
+
+## Applied 2026-12-09 (owner: "Apply all, draft next")
+S109-S111 applied as panels (shot ids: S109 852c2177-2e89-4f85-86dc-3167c2b113d2, S110 154e5e84-833d-4f86-b843-4c588fe8240c, S111 ada69613-8fa4-40c1-bb9e-ff345bad61c1); apply cost no credits.
+
+## Drafts S112-S114 (2026-12-09; none applied; village draft node; refs Chandragupta and NANDA COMMANDER sheets)
+- S112 (media 8d3acf76-9801-4d3d-902e-d3575798b668-0, 7 credits): side-on duel, blades locked. Faces and dress match both sheets. Defect: both swords show a small crossbar at the hilt (same recurring issue as S97); owner to accept or redo.
+- S113 (media 2944d042-db58-4a28-a1ea-99a7146f8526-0, 5 credits, Chandragupta sheet only): close-up on his back in the dust, breathing, calm and waiting; no weapon. Good.
+- S114 (media a90d8cb5-31e9-430e-a0cb-eadbe0e726c6-0, 7 credits): Chandragupta on one knee, commander's wrist struck, sword spinning high, plain blade and grip with no visible guard (prompt kept swords small and motion-blurred). Good.
