@@ -99,5 +99,6 @@
 | S99 draft (not yet approved; media e9e72074-4461-4a8b-9adf-325c5b7f05ed-0, village draft node, no references) | 3 | 940 |
 | S99 draft 2 (not yet approved; media 0f4a692b-2be3-43f1-914d-b239a949c2fe-0, village draft node, no references) | 3 | 943 |
 | S97 draft 2 (not yet approved; media 237df417-98be-4da3-8afe-59ebce8efab6-0, village draft node, 1 reference: YOUNG CHANDRAGUPTA sheet) | 5 | 948 |
+| S97 draft 3 (not yet approved; media 3d7cf7e4-6b86-4a08-b950-91f6de56a254-0, village draft node, 1 reference: YOUNG CHANDRAGUPTA sheet) | 5 | 953 |
 
-Total: 948 credits, about $4.74. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 953 credits, about $4.77. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
