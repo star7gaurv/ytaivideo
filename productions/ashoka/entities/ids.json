@@ -1,1 +1,22 @@
-{"characters":{},"places":{},"objects":{}}
+{
+ "project_id": "w6taa6qhS8mdnVzuxoZ5",
+ "characters": {
+  "young_ashoka": "e2126467-5bcc-45d3-aa40-ce38d1ba5dc7",
+  "king_ashoka": "1eb96541-20d8-4ae3-802a-525630f8643b",
+  "aged_ashoka": "0f23349c-796d-4a9e-a6e6-1d29bfa4fc38",
+  "stone_carver": "efe34c5b-5918-4f3f-aa3e-35d3b294420d",
+  "james_prinsep": "80beab98-48ff-4581-a191-f741343b33da",
+  "george_turnour": "f74eebcf-94e5-42b3-82ab-0c865167d0ad",
+  "c_beadon": "2c1592ea-6ade-44b9-ba31-a798a441fcbc"
+ },
+ "places": {
+  "granite_hilltop": "4e4ae719-91ea-49ce-b9bc-92ddddb1ec32",
+  "pataliputra": "51204480-75e9-48fa-bce6-42b7e81b0cf7",
+  "pillar_courtyard": "f73284c2-eaad-469e-bb73-962f28f9d5a8",
+  "kalinga_plain": "6584c1ca-427f-4b77-ba32-dfa7b2c4bb59"
+ },
+ "objects": {
+  "ashoka_pillar": "3242fc18-22f5-43c9-9ca0-b7dbd9e030d4",
+  "edict_rock": "f46bdb61-f414-4aea-b9ba-11139013d2bf"
+ }
+}
