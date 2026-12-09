@@ -25,12 +25,23 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - After every approval, ruling or change: vault first, then ScreenWeaver, then `python3 -I tools/compile_prompts.py --prod <slug> --check` and `python3 -I tools/lint.py productions/<slug>/specs/scene-NN.json`, then commit and push.
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
-## Current state (handoff 2026-12-08)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-7 (S1-S90).
+## Current state (handoff 2026-12-09)
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-7 (S1-S90). Scene 8 (S91-S99) is drafted, nothing applied.
 - Credits spent: 953 (about $4.77), see `productions/maurya/credits.md`.
+- Ashoka (`productions/ashoka/`): story script draft 3 awaiting owner approval; no ScreenWeaver project yet.
+
+### Today (2026-12-09)
+- Drafted S95, S96, S99 (3 credits each, no references: the place sheet shows ruined walls). Redid S99 once (draft 1 had shrine-like domes). Redid S97 twice (draft 1 had a crossguard; draft 2 looked Roman; draft 3 fixed the captain's dress).
+- All drafts are logged in `credits.md`, `continuity-log.md` and `prompts/scene-08-plan.md`. Latest media ids: S95 `c8680efe-addd-4d53-83ef-496dce29d906-0`, S96 `7b2a53ef-eaf3-4f4b-8bd2-d8028196c53e-0`, S97 `3d7cf7e4-6b86-4a08-b950-91f6de56a254-0`, S99 `0f4a692b-2be3-43f1-914d-b239a949c2fe-0`; S91-S94, S98 ids are in `credits.md`.
+- Vault committed and pushed; compile check 213 shots, 0 errors; lint scene-08 0 errors.
 
 ### Next step
-Scene 8 (S91-S99) prepared: `specs/scene-08.json`, `prompts/scene-08-plan.md`. Owner approved "Draft all nine". All nine drafted (media ids in credits.md), none applied. S97 draft 3: captain's dress fixed, no crossguard bar, but a small round disc guard remains; S99 draft 2 fixes the domes; S95 lamp reads as a torch; S91-S96 and S98 not yet reviewed with the owner.
+1. Owner review of all nine Scene 8 drafts (none reviewed with the owner yet), then apply approved ones with `set_shot_panel` and update specs.
+2. S97 draft 3: no crossguard bar, but a small round disc guard remains and the blade is shortish. Owner to accept or order one more sword redo.
+3. S98 still cites the old S97 captain; regenerate it after S97 is approved so the captain matches.
+4. S95: the lamp reads as a torch and only one raise is shown. S99 draft 2 is clean (no shrine shapes).
+5. Scene 8 open: no fort captain sheet; banners are plain ochre cloth (no verified emblem); message is a palm-leaf slip, not paper.
+6. Procedure notes: the draft node cites the character sheet by its image node (`<entityId>-story-gen`); the `-story-element` token does not resolve on a draft node. Each run overwrites the node output, so record the media id straight after every run.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
