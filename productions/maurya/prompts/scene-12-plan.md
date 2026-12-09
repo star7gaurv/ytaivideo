@@ -2,3 +2,15 @@
 Montage of administration: 10 shots. No new sheets needed. Only S148 cites a real reference (PATALIPUTRA CITY sheet 71229684); the rest are inserts, interiors and provincial scenes with no recurring characters or city views, so prompts carry the palette (Mauryan plain cream and earth-brown, timber and earth only, no stone masonry, no statues).
 S153 Sudarshana lake: earthen embankment (no stone masonry). S154 Junagadh rock: abstract script, not readable. S157 Shamasastry 1905: Mysore manuscript room, one scholar, early-20th-century dress.
 Estimate 71 credits (cap 79), awaiting owner approval. Prompts set on shot panels, nothing generated yet.
+
+## Run 2026-12-09 (owner: "approve"), 71 credits, total 1407. All 10 succeeded, viewed at 768 px
+S148 0489c77e-d91f-4fa6-ba48-3cebabe157dc-0 aerial of timber city with palisade, towers, gate and bridge, river with square-sail boats: good; embankment foot reads slightly like masonry; two-river meeting not clear.
+S149 f55eb3b2-11ed-4926-94d1-9767f1cf5d4d-0 hands dividing cloth map: good.
+S150 c27bd4d9-4297-4f6a-890b-88e29429e46c-0 four officials with palm-leaf bundles in timber hall: good.
+S151 b78fd0ac-df0a-40cd-b769-9e9a0a91c5c9-0 farmers with grain at timber granary: good.
+S152 e819250b-773a-4d24-9b6c-0cb403f0179e-0 bullock carts on tree-lined road: good.
+S153 920ae868-2397-47c8-abeb-a044ee903937-0 workers raising earth embankment at lake: good.
+S154 60c84b18-9e94-46a7-8aa2-8ff425388e48-0 carved rock: DEFECT, the script looks like Devanagari, not early Brahmi. Redo candidate (7 credits): "early Brahmi, simple angular characters".
+S155 6a750f1f-0203-47d0-beb2-95a418b11bbb-0 informant whispering: good.
+S156 59ada964-010a-41bf-9111-94b629e350d8-0 hand turning palm-leaf: good; faint script looks Devanagari-like but tiny.
+S157 0c90657c-d46a-47c8-9e14-1410d7981205-0 scholar with palm-leaf bundle: good.
