@@ -60,3 +60,5 @@ Shots S100-S126 (27). Narration is Hindi V.O.; shots carry no speech.
 ## Applied 2026-12-09 (owner: "Apply S100-S103, redo S104")
 S100-S103 set as panels with the draft as base reference and a "BASE IMAGE" shot prompt (shot ids: S100 7fb2ccfe-2463-4148-9e90-3b092da85b53, S101 eef64ae9-56cf-4b8b-b252-eb18cc0c8919, S102 6b902b14-375e-4d7a-a527-2a67ebac4dba, S103 f6f19931-27fb-4502-9435-007e8c4a3980, S104 341616c3-9a44-40ae-8b3f-7f10db8175f1). Apply cost no credits.
 - S104 draft 2 (media 9cf8bd7d-9339-47e2-817a-e7c951e5de16-0, 7 credits): prompt adds "head shaved bare, ONE thin lock". Result: bare shaved head, staff in the right hand, armies small and distant; the lock is still long (to mid-back) but now a single thin lock. Awaiting owner decision (accept or redo). Not applied.
+
+- S104 draft 2 accepted and applied 2026-12-09 (hair: single thin lock to mid-back, accepted by owner).
