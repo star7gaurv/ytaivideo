@@ -146,5 +146,6 @@
 | Scene 10 S127-S135 panels, one run of nine (69 credits charged; panels generated directly on shot panel generators, not yet approved) | 69 | 1220 |
 | Scene 11 sheets SELEUCUS b40a9646-d4... and MEGASTHENES 2ed3fb49 (2 x 7) | 14 | 1234 |
 | Scene 11 S136-S147 panels, two runs of six (93 credits, owner approved) | 93 | 1327 |
+| Scene 11 S144 redo (bow aimed at throne, Chandragupta larger, counsellors cream/ochre) | 9 | 1336 |
 
-Total: 1327 credits, about $6.64. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 1336 credits, about $6.68. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

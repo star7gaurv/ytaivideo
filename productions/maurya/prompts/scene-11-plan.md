@@ -18,3 +18,6 @@ S145 bc216eb3-94bf-420e-a1f7-c0583af25a54-0 Megasthenes writing, timber palisade
 S146 bb7e324b-272a-4729-8bca-6c12a2969384-0 William Jones with manuscripts by candlelight: good.
 S147 586a9426-98a3-4dae-92e1-689938da9699-0 wide Ganga with timber palisade city: good, towers small at distance.
 No redo proposed. Panels set directly; spec/scene docs not built until owner approves Scene 11.
+
+## S144 redo 2026-12-09 (owner: "REDO"), 9 credits, total 1336
+Owner-flagged defects in first S144 (56a7247b...): bow aimed at camera, Chandragupta tiny, counsellors in mixed bright colours. Redo 96a2ad23-92e0-44b3-84e6-a6eaa5d2752b-0: Megasthenes in profile bowing toward the throne, Chandragupta clear with turban and beard, lions and curtains as designed. Residual: a few counsellors still wear blue/green/orange; accepted unless owner rules otherwise. Spec updated. Lesson: view panels at full size (1024) before approving; thumbnails hid this.
