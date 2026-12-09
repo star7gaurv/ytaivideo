@@ -27,10 +27,10 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 ## Current state (handoff 2026-12-08)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done for Scenes 1-7 (S1-S90).
-- Credits spent: 943 (about $4.72), see `productions/maurya/credits.md`.
+- Credits spent: 948 (about $4.74), see `productions/maurya/credits.md`.
 
 ### Next step
-Scene 8 (S91-S99) prepared: `specs/scene-08.json`, `prompts/scene-08-plan.md`. Owner approved "Draft all nine". All nine drafted (media ids in credits.md), none applied. S97 needs a redo (sword has a crossguard); S99 draft 2 fixes the domes; S95 lamp reads as a torch; S91-S96 and S98 not yet reviewed with the owner.
+Scene 8 (S91-S99) prepared: `specs/scene-08.json`, `prompts/scene-08-plan.md`. Owner approved "Draft all nine". All nine drafted (media ids in credits.md), none applied. S97 draft 2 has no crossguard but the sword and captain's dress read Roman; S99 draft 2 fixes the domes; S95 lamp reads as a torch; S91-S96 and S98 not yet reviewed with the owner.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
