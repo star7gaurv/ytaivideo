@@ -111,3 +111,6 @@ S120-S124 applied as panels with BASE IMAGE prompts (shot ids: S120 caf375bb-cdc
 ## Drafts S125-S126 (2026-12-09; none applied)
 - S125 (media b9524f90-7c3d-4723-9c65-0f84bfb7afc6-0, 5 credits, plains sheet): one loaded chariot leaves the open timber gate at dawn, a lone figure walking behind, Mauryan soldiers standing at a distance. Good.
 - S126 (media f6697032-870d-4bed-a06e-6cbc6d323075-0, 3 credits, no sheet): lamp-lit wooden stage, ascetic teacher actor and minister actor, audience backs in foreground. Good.
+
+## Closed 2026-12-09 (owner: "Apply and close")
+S125-S126 applied as panels (shot ids: S125 9040c99c-e82c-48e4-81cc-c861e362ed95, S126 e024bbdb-790e-428f-8860-1cd42237f021). Scene 9 complete: S100-S126, all 27 panels set. specs/scene-09.json and scenes/scene-09.md built; lint clean.

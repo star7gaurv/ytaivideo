@@ -1,0 +1,398 @@
+{
+ "scene": 9,
+ "title": "The fall of Pataliputra",
+ "project_id": "ZV8ltFyMoY1z1myWrYu4",
+ "locations": [
+  "plains",
+  "nanda-court",
+  "stage"
+ ],
+ "forbidden_terms": [
+  "unstitched",
+  "draped cloth"
+ ],
+ "shots": [
+  {
+   "id": "S100",
+   "shot_id": "7fb2ccfe-2463-4148-9e90-3b092da85b53",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "dawn",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "a49db569-99bc-46ff-bd32-09d613a9a4b9-0"
+  },
+  {
+   "id": "S101",
+   "shot_id": "eef64ae9-56cf-4b8b-b252-eb18cc0c8919",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "pan right",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "d3fd0a6b-3d90-48af-abd8-52f74b75d00b-0"
+  },
+  {
+   "id": "S102",
+   "shot_id": "6b902b14-375e-4d7a-a527-2a67ebac4dba",
+   "location": "plains",
+   "shot_value": "medium",
+   "camera": "wall above the plain",
+   "characters": [
+    "dhananda"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "35ecf242-c7f9-4c79-b7e8-c8debcdc91fc-0"
+  },
+  {
+   "id": "S103",
+   "shot_id": "f6f19931-27fb-4502-9435-007e8c4a3980",
+   "location": "plains",
+   "shot_value": "medium-long",
+   "camera": "",
+   "characters": [
+    "young-chandragupta"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "14e49f19-4ce0-4a19-b542-3e360712823e-0"
+  },
+  {
+   "id": "S104",
+   "shot_id": "341616c3-9a44-40ae-8b3f-7f10db8175f1",
+   "location": "plains",
+   "shot_value": "ots",
+   "camera": "from a rise",
+   "characters": [
+    "chanakya"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "9cf8bd7d-9339-47e2-817a-e7c951e5de16-0",
+   "staff_hand": "right"
+  },
+  {
+   "id": "S105",
+   "shot_id": "2379c0fa-bd40-4c1b-8335-79a335511b4f",
+   "location": "plains",
+   "shot_value": "long",
+   "camera": "handheld",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "0e0ffe65-d5e4-4c5a-9f35-68df7124a254-0"
+  },
+  {
+   "id": "S106",
+   "shot_id": "cf4e1bd8-4a80-4a3b-a8ec-6de369009a1a",
+   "location": "plains",
+   "shot_value": "insert",
+   "camera": "",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 2,
+   "panel_media": "ec3e87ef-1c69-4dcd-a1d6-9f546024ffdf-0"
+  },
+  {
+   "id": "S107",
+   "shot_id": "69c99eb0-a63c-4121-8519-11011e29b0a6",
+   "location": "plains",
+   "shot_value": "medium-close-up",
+   "camera": "",
+   "characters": [
+    "young-chandragupta"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "fd70bb37-81a4-4e3f-b390-436e26de0bf5-0"
+  },
+  {
+   "id": "S108",
+   "shot_id": "58c58c0d-90d9-4aa3-919f-751196dced23",
+   "location": "plains",
+   "shot_value": "long",
+   "camera": "",
+   "characters": [
+    "young-chandragupta"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "a5b8f837-5ad0-429f-8c17-93dfae791a6d-0"
+  },
+  {
+   "id": "S109",
+   "shot_id": "852c2177-2e89-4f85-86dc-3167c2b113d2",
+   "location": "plains",
+   "shot_value": "medium-long",
+   "camera": "on the rise",
+   "characters": [
+    "chanakya"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "dda18a94-55ff-4382-a55c-0e2757acbad8-0",
+   "staff_hand": "right"
+  },
+  {
+   "id": "S110",
+   "shot_id": "154e5e84-833d-4f86-b843-4c588fe8240c",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "9d816e4d-c3bd-4756-b216-7bb7c4d32fc3-0"
+  },
+  {
+   "id": "S111",
+   "shot_id": "ada69613-8fa4-40c1-bb9e-ff345bad61c1",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "crane",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "5f1e72be-7645-4931-a59e-46b952031302-0"
+  },
+  {
+   "id": "S112",
+   "shot_id": "78def63c-2333-4654-80a0-3ce8f17b83b9",
+   "location": "plains",
+   "shot_value": "medium",
+   "camera": "handheld",
+   "characters": [
+    "young-chandragupta",
+    "nanda-commander"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "8d3acf76-9801-4d3d-902e-d3575798b668-0"
+  },
+  {
+   "id": "S113",
+   "shot_id": "1fbaaf09-816d-47ab-9bb0-a30a54e34eb5",
+   "location": "plains",
+   "shot_value": "close-up",
+   "camera": "",
+   "characters": [
+    "young-chandragupta"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "2944d042-db58-4a28-a1ea-99a7146f8526-0"
+  },
+  {
+   "id": "S114",
+   "shot_id": "f932e794-57a4-4791-abbe-edfa9edc89a8",
+   "location": "plains",
+   "shot_value": "medium-long",
+   "camera": "",
+   "characters": [
+    "young-chandragupta",
+    "nanda-commander"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 2,
+   "panel_media": "a90d8cb5-31e9-430e-a0cb-eadbe0e726c6-0"
+  },
+  {
+   "id": "S115",
+   "shot_id": "54fbe8f8-8f4a-42a2-b4c0-c62167efe359",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "sunset",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "fd9ebeb5-f95d-47d0-bec1-91fa2096c9f1-0"
+  },
+  {
+   "id": "S116",
+   "shot_id": "30bf3d05-bc22-490d-9877-b8915350fe8f",
+   "location": "plains",
+   "shot_value": "medium",
+   "camera": "dusk",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4.5,
+   "panel_media": "3beef44f-5022-4da2-898a-8f491f3c4dbb-0"
+  },
+  {
+   "id": "S117",
+   "shot_id": "8717dad4-90ed-42b6-8924-c1954a3156f5",
+   "location": "plains",
+   "shot_value": "medium-close-up",
+   "camera": "dusk",
+   "characters": [
+    "young-chandragupta"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5.5,
+   "panel_media": "15c80ecc-77bd-41f9-b401-df3956f0cc9d-0"
+  },
+  {
+   "id": "S118",
+   "shot_id": "d3a982a4-c33d-4370-b670-5288510c1d61",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "crane; night",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 8,
+   "panel_media": "95801654-d3e2-4bbe-b249-4f87f581f2db-0"
+  },
+  {
+   "id": "S119",
+   "shot_id": "2c0d9567-9b8d-4e80-8fc3-0e307ba3efa2",
+   "location": "plains",
+   "shot_value": "long",
+   "camera": "night, torchlight",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "0d124cc7-6cb7-4dbe-a43f-e1c1b5f9c51d-0"
+  },
+  {
+   "id": "S120",
+   "shot_id": "caf375bb-cdcc-4d97-b5d1-62ac44da948b",
+   "location": "nanda-court",
+   "shot_value": "long",
+   "camera": "night",
+   "characters": [
+    "dhananda"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "b8704458-db00-4064-a5c6-eadc81bc733e-0"
+  },
+  {
+   "id": "S121",
+   "shot_id": "207fde3e-b972-451f-b40b-33e47686cd19",
+   "location": "nanda-court",
+   "shot_value": "medium-long",
+   "camera": "night",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "e8f1d51d-131c-4611-a7db-54392fd57a07-0"
+  },
+  {
+   "id": "S122",
+   "shot_id": "fe31da52-422f-4614-9816-d9843667b9a6",
+   "location": "nanda-court",
+   "shot_value": "medium-close-up",
+   "camera": "night",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "45518440-cad8-4014-8002-50f6a6371a40-0"
+  },
+  {
+   "id": "S123",
+   "shot_id": "97d5eca7-b712-4580-baaa-c299b5bd3d66",
+   "location": "nanda-court",
+   "shot_value": "long",
+   "camera": "dolly-in; night",
+   "characters": [
+    "dhananda"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "9d70f4a4-84c3-4bd1-bd97-e99d2912ee3c-0"
+  },
+  {
+   "id": "S124",
+   "shot_id": "8ecb73bf-7c03-4747-95ef-4a8ded477bc1",
+   "location": "nanda-court",
+   "shot_value": "medium",
+   "camera": "lamplight",
+   "characters": [
+    "dhananda",
+    "chanakya"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 8,
+   "panel_media": "96bb4b8d-da44-4465-bcfa-f60807df5f39-0"
+  },
+  {
+   "id": "S125",
+   "shot_id": "9040c99c-e82c-48e4-81cc-c861e362ed95",
+   "location": "plains",
+   "shot_value": "extreme-long",
+   "camera": "early morning",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 7,
+   "panel_media": "b9524f90-7c3d-4723-9c65-0f84bfb7afc6-0"
+  },
+  {
+   "id": "S126",
+   "shot_id": "e024bbdb-790e-428f-8860-1cd42237f021",
+   "location": "stage",
+   "shot_value": "long",
+   "camera": "evening, lamplight",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 8,
+   "panel_media": "f6697032-870d-4bed-a06e-6cbc6d323075-0"
+  }
+ ]
+}

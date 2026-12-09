@@ -88,3 +88,5 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-09: "Apply all, draft next" - S115-S119 approved and applied; S120-S124 drafted (36 credits), not applied.
 
 - 2026-12-09: "Apply all, draft next" - S120-S124 approved and applied; S125-S126 drafted (8 credits), not applied.
+
+- 2026-12-09: "Apply and close" - S125-S126 approved and applied; Scene 9 closed (S100-S126).
