@@ -1,0 +1,3 @@
+# Scene 10 plan (S127-S135), prepared 2026-12-09, not generated
+Method change: prompts are set directly on each shot's panel generator, with real sheet references (PATALIPUTRA CITY sheet e6e26000-a0c1-4ad1-856e-56996f1940d0-0 for city, YOUNG CHANDRAGUPTA 25901db4 for the king in royal dress, CHANAKYA 7356911f, NANDA COURT 4c335a8d), so a whole scene runs in one call. Panel generator costs about 7-8 credits per shot (estimate 69 for the nine); the draft node is cheaper (about 3-7) but one shot at a time.
+Prompts set (not yet run): S127 throne, S128 Chanakya moved, S129 conches and drums, S130 crane crowd at gate, S131 children on shoulders, S132 women light lamps, S133 old farmer, S134 balcony, S135 look west.
