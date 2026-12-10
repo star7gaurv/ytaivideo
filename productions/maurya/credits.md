@@ -151,5 +151,6 @@
 | Scene 12 S154 redo (early Brahmi script) | 7 | 1414 |
 | Scene 13 sheets BHADRABAHU, BINDUSARA, CHANDRAGUPTA ASCETIC (22) | 22 | 1436 |
 | Scene 13 S158-S166 panels, two runs of five and four (71 credits, owner approved) | 71 | 1507 |
+| Scene 14 S167-S173 panels, two runs of four and three (57 credits, owner approved) | 57 | 1564 |
 
-Total: 1507 credits, about $7.54. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 1564 credits, about $7.82. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
