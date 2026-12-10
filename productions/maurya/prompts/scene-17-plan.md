@@ -14,3 +14,6 @@ S203, S204, S206: 24 credits (cap 27), owner approval pending.
 ## Run 2026-12-10 (owner: "Yes, generate"), 24 credits, total 1918. Viewed at 1024 px
 S203 a49b6f2c-332e-43d2-816f-8c4cb4880e24-0 good. S206 522db66b-8920-4874-beb4-af8f4410f997-0 good.
 S204 2095d79e-9d4b-49bf-b7aa-175b8765b902-0: DEFECT, wrong place (tents, helmeted soldiers, dark flags), sword held off the belt in both hands. Redo prompt set, about 8 credits, owner approval pending.
+
+## Redo 2026-12-10 (owner: "Yes, redo S204"), 8 credits, total 1926
+S204 1d8e37e7-f0c9-4b4a-9242-e5dc815245cb-0 (replaces 2095d79e): parade ground, hand on grip: good. Scene 17 awaits owner approval.
