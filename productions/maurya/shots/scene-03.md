@@ -8,6 +8,15 @@ Aerial view of the capital of Magadha at @places.magadha_kingdom: a great walled
 ## S19 | long | pan-right | 5s 
 Inside @places.nanda_court_pataliputra, @characters.dhananda sits on his golden throne at the far end of the central aisle and holds a discussion with two facing rows of seven counsellors on carved chairs, who turn towards him, gesture and listen. A gilded seated lion on a carved stone pedestal flanks each side of the dais, two small gold vessels rest on the steps, and royal soldiers stand guard among the colossal gilded pillars. The voice-over continues.
 
+## S19A | long | pan-right | 2s 
+Low-angle extreme long view of endless ranks of war elephants with mahouts on their necks and red banners on the dusty parade ground outside the timber walls of Pataliputra, one huge tusker filling the foreground. The voice-over continues.
+
+## S19B | long | pan-right | 2s 
+High view of the vast Nanda army in tight formation to the horizon: spearmen with tall shields, archers, horsemen and chariots in dark red, with timber watch-towers behind. The voice-over continues.
+
+## S19C | long | pan-right | 1.8s 
+The royal treasury, a dim timber hall lit by oil lamps: open chests of punch-marked silver coins, stacked gold bars, vessels and jewels, with two guards at the heavy door. The voice-over continues.
+
 ## S20 | medium | dolly-in | 5s 
 Closer view of @characters.dhananda on his golden throne in @places.nanda_court_pataliputra, speaking with a stern face and one hand raised, a gilded seated lion on its stone pedestal on each side of him. The voice-over continues.
 

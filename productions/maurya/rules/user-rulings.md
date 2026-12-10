@@ -101,3 +101,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-10: "Yes, do that" - restore the first S197 (thin top strip, crop in edit), approve Scene 16 (S190-S199), prepare Scene 17.
 - 2026-12-10 "Approve, prepare 18": Scene 17 (S200-S207) approved; S205 is a cut to black made in the edit (no panel).
 - 2026-12-10 "Yes, do both": reuse S33, S56, S182 panels for S210-S212 and generate S208, S209, S213.
+- 2026-12-10 "Create and generate": three inserts S19A-S19C after S19 for the line "हज़ारों हाथी, विशाल सेना और अपार धन।" (elephants, army, treasury). Media: S19A 5a0289a9-d86b-41de-9832-4fc7d2364079-0, S19B d6b35c70-2581-49c3-821a-549717a5bda2-0, S19C 08b42ea4-ed70-4e3e-a17f-2cfcb57ec87a-0. Linked as continuations so S20 onwards keep their numbers.

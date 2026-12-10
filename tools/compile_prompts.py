@@ -58,7 +58,7 @@ def expand(scene, body, errors):
 
 def shots(scene):
     text = open(os.path.join(ROOT, "shots", f"scene-{scene:02d}.md"), encoding="utf-8").read()
-    for m in re.finditer(r"^## (S\d+) \|([^\n]*)\n(.*?)(?=^## |\Z)", text, re.S | re.M):
+    for m in re.finditer(r"^## (S\d+[A-Z]?) \|([^\n]*)\n(.*?)(?=^## |\Z)", text, re.S | re.M):
         yield m.group(1), m.group(2).strip(), m.group(3).strip()
 
 

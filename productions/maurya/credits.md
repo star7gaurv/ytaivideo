@@ -24,5 +24,6 @@ Earlier rows: [[credits-archive]].
 | Scene 17 S203, S204, S206 (owner approved) | 24 | 1918 |
 | Scene 17 S204 redo (owner approved) | 8 | 1926 |
 | Scene 18 S208, S209, S213 (owner approved) | 21 | 1947 |
+| Scene 3 inserts S19A-S19C (owner approved; S19A 12 on nano-banana-3, others 8) | 28 | 1975 |
 
-Total: 1947 credits, about $9.73.
+Total: 1975 credits, about $9.88.
