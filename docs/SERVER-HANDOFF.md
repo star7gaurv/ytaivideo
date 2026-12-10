@@ -28,7 +28,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 ## Current state (handoff 2026-12-10)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-17 (S1-S207); specs built for Scenes 4-17. S205 is a cut to black made in the edit. Scene 18 (S208-S213): panels in place (S210-S212 reused), awaiting owner approval (`prompts/scene-18-plan.md`).
 - Method since 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet). See `rules/audit-2026-12-09.md`.
-- Credits spent: 1975 (about $9.88), see `productions/maurya/credits.md`.
+- Credits spent: 1995 (about $9.98), see `productions/maurya/credits.md`.
 - Ashoka: see `productions/ashoka/README.md`.
 
 ### Next step
