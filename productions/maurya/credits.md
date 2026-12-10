@@ -159,5 +159,6 @@
 | Scene 15 S176, S178, S184, S186 redo (owner approved) | 33 | 1759 |
 | Scene 16 S190-S199 panels, one run of ten (owner approved) | 71 | 1830 |
 | Scene 16 S195, S196, S197 redo (owner approved) | 21 | 1851 |
+| Scene 17 sheets BRIHADRATHA, PUSHYAMITRA and S200-S202, S207 (owner approved) | 43 | 1894 |
 
-Total: 1851 credits, about $9.26. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 1894 credits, about $9.47. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
