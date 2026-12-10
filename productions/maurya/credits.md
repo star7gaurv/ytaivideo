@@ -155,5 +155,6 @@
 | Scene 14 S167 and S173 redo (uniform cream counsellors; S173 all standing) | 16 | 1580 |
 
 | Scene 15 BATTLEFIELD OF KALINGA sheet and Scene 14 S168 redo | 15 | 1595 |
+| Scene 15 S174-S189 panels, one run of sixteen (owner approved) | 131 | 1726 |
 
-Total: 1595 credits, about $7.98. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.
+Total: 1726 credits, about $8.63. Scene 7 spend so far (two sheets, fourteen drafts): 127 credits, about $0.64. Scene 6 spend including the soldier sheet: 83 credits, about $0.42. Scene 5 spend including sheets: 104 credits, about $0.52. Redo rate S37-S46: 16 images for 10 shots. Scene 4 (S37-S61) spend: 341 credits, about $1.71.

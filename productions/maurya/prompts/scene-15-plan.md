@@ -10,3 +10,23 @@ S168 (Scene 14) redo prompt set (no pediment, temples, columns, crenellations), 
 Kalinga sheet 8b6bf938-e53e-4eba-a648-c3294336cf8f-0: good, no people or bodies.
 S168 7a579931-ff52-4dc2-bf5d-1cb5efd53769-0: pediment, temple and crenellations gone: good; rider has stirrups (anachronism for 3rd century BCE), owner to rule.
 Scene 15 panels estimate: 131 credits (cap 145), owner approval pending.
+
+## Run 2026-12-10 (owner: "Yes, generate all"), 131 credits, total 1726. All 16 succeeded, viewed at 768 px
+S174 f68f026a-4dc7-4791-961b-5528d6feee48-0
+S175 379c3cb1-a020-43f4-a804-add52f48161f-0
+S176 fb2b7ac9-8151-4450-82be-3020d9992a90-0
+S177 a8a4f320-2adb-4657-903f-cfb72751749b-0
+S178 e6fc320c-992b-4c67-975b-82bf06bde95f-0
+S179 6ff6ef05-f801-4633-9b64-c095583152ae-0
+S180 7aaa7ed9-7d1c-406a-9886-965b957ab9e3-0
+S181 3482fdda-d493-48fe-bb6f-533b1c6cd8cd-0
+S182 d2c944d3-2a7c-4ed0-814d-436dd51e59a3-0
+S183 b0faaba6-e501-4b99-96f6-32e587f70eb0-0
+S184 20a00cd8-4551-458b-9365-d17dfe6d5b52-0
+S185 b6d9da0f-6b7b-4147-80cd-632c36d33045-0
+S186 2c51cde9-5507-4d93-8c32-7c5e4f385f01-0
+S187 767929aa-6a6b-4d80-9171-45c9ff353a33-0
+S188 6b864d44-bdd0-41cd-a1a8-d4bf67a137cf-0
+S189 38ff134f-787b-460f-9658-26969ebcbebd-0
+Defects: S178 second blade at left hip; S184 sword in left hand (hands should be empty); S176, S186 copy the sheet camera and layout (as do S175, S183, left as wide masters).
+Redo prompts set for S176, S178, S184, S186: 33 credits (cap 37), owner approval pending.
