@@ -148,3 +148,4 @@ Newest first. Record every inconsistency found, every fix, every open item.
 - 2026-12-10 BLOCKER (Scene 15): S178 shows two blades, S184 shows a sword after it was dropped; WARNING: S176, S186 repeat the sheet camera. Redo pending.
 - 2026-12-10 RESOLVED (Scene 15): S178, S184 sword continuity and S176, S186 repeated camera fixed by redo.
 - 2026-12-10 BLOCKER (Scene 16): S195 shows Mahendra and Sanghamitra leaving the boat, not boarding. WARNING: S196 bare shoulder, S197 top strip. Redo pending.
+- 2026-12-10 (Scene 16): S195, S196 fixed by redo. WARNING: S197 redo has letterbox bars; owner decision pending.

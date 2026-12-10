@@ -17,3 +17,8 @@ S198 f1330467-80f1-4a7b-ab6c-2b034cfa0e3a-0
 S199 4cac8604-aa9d-4ca4-b700-94dde96f9944-0
 Defects: S195 pair walk DOWN the gangplank (leaving the boat) and black letterbox bars; S196 bare shoulder (description: robe covers the body); S197 grey strip at top edge.
 Redo prompts set for S195, S196, S197, owner approval pending.
+
+## Redo 2026-12-10 (owner: "Yes, redo three"), 21 credits, total 1851. Viewed at 1024 px
+S195 f514b916-3f5a-4bee-b12f-a32a54a7341a-0 (replaces 2f565cc1): boarding, no bars: good.
+S196 375414bb-7235-4f80-a71b-4dd3a5d9916d-0 (replaces f145fd82): both shoulders covered: good.
+S197 be57daa4-447f-44c1-9da7-29768199c820-0: DEFECT, black bars top and bottom, worse than 40230ed4 (thin grey top strip). Recommended: restore 40230ed4 (free) and crop in edit. Owner decision pending.

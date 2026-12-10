@@ -36,6 +36,8 @@ Evidence: 16 images were generated for 10 shots (S37-S46); the 6 redos were all 
 - A place sheet cited without a camera warning is copied: same layout in every wide (Scene 15). State "LOOK ONLY, do not copy its composition or camera" on all but one master shot.
 - A character sheet with a sheathed sword adds it to the shot; state "no sword, no sheath" when the hands or hips must be bare (S178, S184).
 
+- Writing "no black bars, no letterbox, no strip" did not remove a top strip and produced bars (S197 redo). Do not name bars in prompts; crop a thin strip in the edit.
+
 ## Cost per image (observed)
 Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on references; 19 with seven references.
 - When a cart wheel is held or refitted, state "no other loose wheel or part anywhere on the ground" (S49 draft 1 added a third wheel).
