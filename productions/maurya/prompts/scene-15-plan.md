@@ -30,3 +30,10 @@ S188 6b864d44-bdd0-41cd-a1a8-d4bf67a137cf-0
 S189 38ff134f-787b-460f-9658-26969ebcbebd-0
 Defects: S178 second blade at left hip; S184 sword in left hand (hands should be empty); S176, S186 copy the sheet camera and layout (as do S175, S183, left as wide masters).
 Redo prompts set for S176, S178, S184, S186: 33 credits (cap 37), owner approval pending.
+
+## Redo 2026-12-10 (owner: "Yes, redo four"), 33 credits, total 1759. Viewed at 1024 px, all four good
+S176 419e5cfe-5c94-477f-b87c-ca5231426296-0 (replaces fb2b7ac9): village lane; minor: captives' tops look like modern kurtas.
+S178 65fbe4b9-5538-4a21-9e49-93421af73e82-0 (replaces e6fc320c): one sword, side view.
+S184 818836fa-d495-4a70-b724-2e01d8315d4f-0 (replaces 20a00cd8): empty open hands.
+S186 a2b632fa-024c-48d8-847e-fa83e5e2a6e4-0 (replaces 2c51cde9): low telephoto, lamps.
+Scene 15 awaits owner approval.

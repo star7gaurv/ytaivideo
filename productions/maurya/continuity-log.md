@@ -146,3 +146,4 @@ Newest first. Record every inconsistency found, every fix, every open item.
 
 - 2026-12-10 WARNING: S168 redo shows stirrups (not used in 3rd century BCE India); check other mounted shots; owner to rule.
 - 2026-12-10 BLOCKER (Scene 15): S178 shows two blades, S184 shows a sword after it was dropped; WARNING: S176, S186 repeat the sheet camera. Redo pending.
+- 2026-12-10 RESOLVED (Scene 15): S178, S184 sword continuity and S176, S186 repeated camera fixed by redo.
