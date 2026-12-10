@@ -27,5 +27,5 @@ English, formal, direct, corporate, dense and structured. Answer to the point; d
 ## Token discipline (owner-approved)
 - One scene per session. After a scene is committed, tell the owner to start a new session.
 - Read only the active scene's files from `story/`, `shots/`, `specs/` and `scenes/`, not the whole folders.
-- Run bulk ScreenWeaver calls (`set_prompt`, `add_reference_images`, `get_group`, `list_shots`) in a subagent that returns only IDs, status and errors. The owner authorises subagents for this.
+- Run bulk ScreenWeaver calls (`set_prompt`, `add_reference_images`, `get_group`, `list_shots`) in a Haiku subagent (`model: "haiku"`) that returns only IDs, status and errors. The owner authorises subagents for this. Pass it the exact prompt text from the vault, and check its first run for mistakes.
 - View each panel once; re-view only redone panels.
