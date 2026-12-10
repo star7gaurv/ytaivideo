@@ -17,3 +17,4 @@ S204 2095d79e-9d4b-49bf-b7aa-175b8765b902-0: DEFECT, wrong place (tents, helmete
 
 ## Redo 2026-12-10 (owner: "Yes, redo S204"), 8 credits, total 1926
 S204 1d8e37e7-f0c9-4b4a-9242-e5dc815245cb-0 (replaces 2095d79e): parade ground, hand on grip: good. Scene 17 awaits owner approval.
+Owner approved Scene 17 on 2026-12-10.

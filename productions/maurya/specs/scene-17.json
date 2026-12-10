@@ -1,0 +1,122 @@
+{
+ "scene": 17,
+ "title": "PARADE GROUND, PATALIPUTRA",
+ "project_id": "ZV8ltFyMoY1z1myWrYu4",
+ "locations": [
+  "PARADE GROUND, PATALIPUTRA"
+ ],
+ "forbidden_terms": [],
+ "shots": [
+  {
+   "id": "S200",
+   "shot_id": "2ba3d730-590c-4e02-a51d-eab080faa1a7",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "medium",
+   "camera": "dolly-in",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 8,
+   "panel_media": "81056cde-bb32-42f9-b023-0482fa38e21d-0"
+  },
+  {
+   "id": "S201",
+   "shot_id": "c12321db-4937-4d57-9adc-f0eb80ecf515",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "insert",
+   "camera": "none",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "f5a44a65-858f-46ed-b866-388daa47c734-0"
+  },
+  {
+   "id": "S202",
+   "shot_id": "635e9ffd-69c8-401d-9acc-98e23e4a7b86",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "long",
+   "camera": "none",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "46f63670-3bba-4a16-9d6a-f034ba85336c-0"
+  },
+  {
+   "id": "S203",
+   "shot_id": "d9c0d4f7-b6e9-4eca-a6c1-d648418f4e6a",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "medium-long",
+   "camera": "camera-follow",
+   "characters": [
+    "BRIHADRATHA",
+    "PUSHYAMITRA"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "a49b6f2c-332e-43d2-816f-8c4cb4880e24-0"
+  },
+  {
+   "id": "S204",
+   "shot_id": "9b1fa4a3-d861-4d3d-83a7-358d1b839130",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "close-up",
+   "camera": "none",
+   "characters": [
+    "PUSHYAMITRA"
+   ],
+   "background_characters": [
+    "BRIHADRATHA"
+   ],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "1d8e37e7-f0c9-4b4a-9242-e5dc815245cb-0"
+  },
+  {
+   "id": "S205",
+   "shot_id": "dc4cd291-ff2a-4eff-a1e9-88660cfa0167",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "insert",
+   "camera": "none",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "edit-only",
+   "duration_s": 1.5,
+   "panel_media": null
+  },
+  {
+   "id": "S206",
+   "shot_id": "e40ed510-2ded-4bf3-929d-7d28d567759b",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "insert",
+   "camera": "none",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "522db66b-8920-4874-beb4-af8f4410f997-0"
+  },
+  {
+   "id": "S207",
+   "shot_id": "426f66c8-344d-43f6-8a91-b67813922dcf",
+   "location": "PARADE GROUND, PATALIPUTRA",
+   "shot_value": "long",
+   "camera": "tilt-up",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 7,
+   "panel_media": "4f5f9faf-34bc-4555-8437-be9827632f78-0"
+  }
+ ]
+}

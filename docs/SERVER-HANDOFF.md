@@ -26,13 +26,13 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
 ## Current state (handoff 2026-12-10)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-16 (S1-S199); specs built for Scenes 4-16. Scene 17 (S200-S207) generated, awaiting owner approval; S205 is a cut to black made in the edit. Scene 18 (S208-S213) not generated.
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-17 (S1-S207); specs built for Scenes 4-17. S205 is a cut to black made in the edit. Scene 18 (S208-S213): prompts set, nothing generated, awaiting owner approval (`prompts/scene-18-plan.md`).
 - Method since 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet). See `rules/audit-2026-12-09.md`.
 - Credits spent: 1926 (about $9.63), see `productions/maurya/credits.md`.
 - Ashoka: see `productions/ashoka/README.md`.
 
 ### Next step
-1. Owner review of Scene 17, including the S201 map shape and the unconfirmed design choices in `prompts/scene-17-plan.md`; then spec, then Scene 18.
+1. Owner approval for Scene 18: three new panels (about 21 credits) and three flashbacks reused from S33, S56, S182; then review, spec.
 2. Open from the audit: re-check S100, S115, S118, S119, S125 for Pataliputra drift; merge the sheetless Pataliputra entities (needs owner approval).
 3. Scene 8 open points: no fort captain sheet; S97 keeps a small disc sword guard (accepted); banners plain ochre cloth; message is a palm-leaf slip.
 
