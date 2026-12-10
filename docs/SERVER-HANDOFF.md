@@ -25,20 +25,16 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - After every approval, ruling or change: vault first, then ScreenWeaver, then `python3 -I tools/compile_prompts.py --prod <slug> --check` and `python3 -I tools/lint.py productions/<slug>/specs/scene-NN.json`, then commit and push.
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
-## Current state (handoff 2026-12-09)
-- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels done and approved for Scenes 1-16 (S1-S199); specs and scene docs built for Scenes 4-11. Scenes 14-15 (S167-S189) approved 2026-12-10; Scene 16 approved; Scene 17 generated, awaiting approval; Scenes 17-18 (S200-S213) remain. Credits 1926 (about $9.63). Method from 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet); one scene per run in batches of about six. See `rules/audit-2026-12-09.md`.
+## Current state (handoff 2026-12-10)
+- Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-16 (S1-S199); specs built for Scenes 4-16. Scene 17 (S200-S207) generated, awaiting owner approval; S205 is a cut to black made in the edit. Scene 18 (S208-S213) not generated.
+- Method since 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet). See `rules/audit-2026-12-09.md`.
 - Credits spent: 1926 (about $9.63), see `productions/maurya/credits.md`.
-- Ashoka (`productions/ashoka/`): story script draft 3 awaiting owner approval; no ScreenWeaver project yet.
-
-### Today (2026-12-09)
-- Drafted S95, S96, S99 (3 credits each, no references: the place sheet shows ruined walls). Redid S99 once (draft 1 had shrine-like domes). Redid S97 twice (draft 1 had a crossguard; draft 2 looked Roman; draft 3 fixed the captain's dress).
-- All drafts are logged in `credits.md`, `continuity-log.md` and `prompts/scene-08-plan.md`. Latest media ids: S95 `c8680efe-addd-4d53-83ef-496dce29d906-0`, S96 `7b2a53ef-eaf3-4f4b-8bd2-d8028196c53e-0`, S97 `3d7cf7e4-6b86-4a08-b950-91f6de56a254-0`, S99 `0f4a692b-2be3-43f1-914d-b239a949c2fe-0`; S91-S94, S98 ids are in `credits.md`.
-- Vault committed and pushed; compile check 213 shots, 0 errors; lint scene-08 0 errors.
+- Ashoka: see `productions/ashoka/README.md`.
 
 ### Next step
-1. Scene 12 next (9 shots, about 70 credits), then 13-18 one scene at a time. Re-check S100, S115, S118, S119, S125 for Pataliputra drift. Pending owner approval: merge sheetless Pataliputra entities (see audit).
-2. Scene 8 open points: no fort captain sheet; S97 keeps a small disc sword guard (accepted); banners plain ochre cloth; message is a palm-leaf slip.
-3. Procedure notes: the draft node cites the character sheet by its image node (`<entityId>-story-gen`); the `-story-element` token does not resolve on a draft node. Each run overwrites the node output, so record the media id straight after every run.
+1. Owner review of Scene 17, including the S201 map shape and the unconfirmed design choices in `prompts/scene-17-plan.md`; then spec, then Scene 18.
+2. Open from the audit: re-check S100, S115, S118, S119, S125 for Pataliputra drift; merge the sheetless Pataliputra entities (needs owner approval).
+3. Scene 8 open points: no fort captain sheet; S97 keeps a small disc sword guard (accepted); banners plain ochre cloth; message is a palm-leaf slip.
 
 ### Drafting notes
 - Procedure: `productions/maurya/rules/workflow.md` and `rules/prompt-rules.md`. Owner rulings: `rules/user-rulings.md`.
