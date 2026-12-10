@@ -1,0 +1,235 @@
+{
+ "scene": 15,
+ "title": "Kalinga",
+ "project_id": "ZV8ltFyMoY1z1myWrYu4",
+ "locations": [
+  "kalinga"
+ ],
+ "forbidden_terms": [],
+ "shots": [
+  {
+   "id": "S174",
+   "shot_id": "ff51b191-431c-44fe-a7a6-73d54afa4853",
+   "location": "kalinga",
+   "shot_value": "extreme-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "f68f026a-4dc7-4791-961b-5528d6feee48-0"
+  },
+  {
+   "id": "S175",
+   "shot_id": "9fd1775e-b1c8-4fff-a679-c2cf8c8f1710",
+   "location": "kalinga",
+   "shot_value": "extreme-long",
+   "camera": "pan-right",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "379c3cb1-a020-43f4-a804-add52f48161f-0"
+  },
+  {
+   "id": "S176",
+   "shot_id": "3e7cbc6e-8657-45fa-b257-d035c3b81bd9",
+   "location": "kalinga",
+   "shot_value": "long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "419e5cfe-5c94-477f-b87c-ca5231426296-0"
+  },
+  {
+   "id": "S177",
+   "shot_id": "09bf3843-cd8d-4ff8-bd53-ef51b81fb520",
+   "location": "kalinga",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "a8a4f320-2adb-4657-903f-cfb72751749b-0"
+  },
+  {
+   "id": "S178",
+   "shot_id": "1846a1e7-8c4e-4a6f-afd6-8f28a1cbb95a",
+   "location": "kalinga",
+   "shot_value": "long",
+   "camera": "camera-follow",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "65fbe4b9-5538-4a21-9e49-93421af73e82-0"
+  },
+  {
+   "id": "S179",
+   "shot_id": "8bc982ad-b156-4c42-8ecc-192dd8d537f2",
+   "location": "kalinga",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "6ff6ef05-f801-4633-9b64-c095583152ae-0"
+  },
+  {
+   "id": "S180",
+   "shot_id": "3ada653c-8d89-481b-b02c-a41af6d0776e",
+   "location": "kalinga",
+   "shot_value": "ots",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "7aaa7ed9-7d1c-406a-9886-965b957ab9e3-0"
+  },
+  {
+   "id": "S181",
+   "shot_id": "27d46003-2ac8-4d20-84b8-841aa35d9ee7",
+   "location": "kalinga",
+   "shot_value": "extreme-close-up",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "3482fdda-d493-48fe-bb6f-533b1c6cd8cd-0"
+  },
+  {
+   "id": "S182",
+   "shot_id": "603fe1b2-fe4e-48cd-9c14-0a1da31c624d",
+   "location": "kalinga",
+   "shot_value": "insert",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "d2c944d3-2a7c-4ed0-814d-436dd51e59a3-0"
+  },
+  {
+   "id": "S183",
+   "shot_id": "a80d6631-0495-403a-a72c-cbc7cb35123f",
+   "location": "kalinga",
+   "shot_value": "extreme-long",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "b0faaba6-e501-4b99-96f6-32e587f70eb0-0"
+  },
+  {
+   "id": "S184",
+   "shot_id": "bb8150a6-87d5-4307-8f34-7e556175e82d",
+   "location": "kalinga",
+   "shot_value": "medium",
+   "camera": "slow-orbit",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 8,
+   "panel_media": "818836fa-d495-4a70-b724-2e01d8315d4f-0"
+  },
+  {
+   "id": "S185",
+   "shot_id": "cb706998-0134-4fb9-a22c-ab356d141d05",
+   "location": "kalinga",
+   "shot_value": "extreme-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "b6d9da0f-6b7b-4147-80cd-632c36d33045-0"
+  },
+  {
+   "id": "S186",
+   "shot_id": "353de8f8-c72d-4df8-93e5-4016db8558a8",
+   "location": "kalinga",
+   "shot_value": "long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "a2b632fa-024c-48d8-847e-fa83e5e2a6e4-0"
+  },
+  {
+   "id": "S187",
+   "shot_id": "f0b5b753-92d8-4e64-8f65-6a7f49bd32bb",
+   "location": "kalinga",
+   "shot_value": "insert",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "767929aa-6a6b-4d80-9171-45c9ff353a33-0"
+  },
+  {
+   "id": "S188",
+   "shot_id": "dd1f3123-82ad-498f-95f1-fe97be65ec0d",
+   "location": "kalinga",
+   "shot_value": "close-up",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "6b864d44-bdd0-41cd-a1a8-d4bf67a137cf-0"
+  },
+  {
+   "id": "S189",
+   "shot_id": "adbbe9f1-1f24-4190-a120-c4470293385d",
+   "location": "kalinga",
+   "shot_value": "extreme-long",
+   "camera": "dolly-out",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 7,
+   "panel_media": "38ff134f-787b-460f-9658-26969ebcbebd-0"
+  }
+ ]
+}

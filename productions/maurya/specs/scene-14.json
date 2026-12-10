@@ -1,0 +1,116 @@
+{
+ "scene": 14,
+ "title": "Bindusara and the rise of Ashoka",
+ "project_id": "ZV8ltFyMoY1z1myWrYu4",
+ "locations": [
+  "pataliputra-court",
+  "takshashila",
+  "ujjain-court"
+ ],
+ "forbidden_terms": [],
+ "shots": [
+  {
+   "id": "S167",
+   "shot_id": "c8fb52f2-37fc-4552-b54d-1d71f62e0b88",
+   "location": "pataliputra-court",
+   "shot_value": "long",
+   "camera": "static",
+   "characters": [
+    "bindusara"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "f2c9cf50-93eb-4bf6-9429-70ef0f4dea67-0"
+  },
+  {
+   "id": "S168",
+   "shot_id": "637add43-068c-479b-b50b-debc1866969a",
+   "location": "takshashila",
+   "shot_value": "long",
+   "camera": "camera-follow",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "7a579931-ff52-4dc2-bf5d-1cb5efd53769-0"
+  },
+  {
+   "id": "S169",
+   "shot_id": "1ae0cdc7-b1b0-472a-9588-caeb89a91e98",
+   "location": "takshashila",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "774ba16e-6047-4fc4-b2ed-9f5056cfe4e2-0"
+  },
+  {
+   "id": "S170",
+   "shot_id": "7dc177b6-1019-425f-9a3f-69f87d958a7f",
+   "location": "ujjain-court",
+   "shot_value": "medium-long",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "d29e8d61-63eb-4185-92a5-a100cb056457-0"
+  },
+  {
+   "id": "S171",
+   "shot_id": "4978f326-e8b8-4ee7-8ac0-90a9862dfdcb",
+   "location": "pataliputra-court",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 6,
+   "panel_media": "653df8bc-b5ce-4b5b-98af-fabe81e9c03e-0"
+  },
+  {
+   "id": "S172",
+   "shot_id": "b9c0ae0a-a0e3-44f5-9baa-4cdd6c87f939",
+   "location": "pataliputra-court",
+   "shot_value": "medium-close-up",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "ce86ae71-bc80-40bb-af28-4a1f8e961c8b-0"
+  },
+  {
+   "id": "S173",
+   "shot_id": "db2ced03-564a-4c42-a7e2-a049f20302d0",
+   "location": "pataliputra-court",
+   "shot_value": "long",
+   "camera": "dolly-in",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 7,
+   "panel_media": "7c9c9122-1065-420f-a8e7-be4b1d651995-0"
+  }
+ ]
+}
