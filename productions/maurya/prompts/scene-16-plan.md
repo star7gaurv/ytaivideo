@@ -22,3 +22,4 @@ Redo prompts set for S195, S196, S197, owner approval pending.
 S195 f514b916-3f5a-4bee-b12f-a32a54a7341a-0 (replaces 2f565cc1): boarding, no bars: good.
 S196 375414bb-7235-4f80-a71b-4dd3a5d9916d-0 (replaces f145fd82): both shoulders covered: good.
 S197 be57daa4-447f-44c1-9da7-29768199c820-0: DEFECT, black bars top and bottom, worse than 40230ed4 (thin grey top strip). Recommended: restore 40230ed4 (free) and crop in edit. Owner decision pending.
+S197 restored to 40230ed4 (free); Scene 16 approved. Crop the thin top strip in edit.

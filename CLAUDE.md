@@ -12,7 +12,7 @@ This repository is the single source of truth for a YouTube video studio. You ar
 4. State in one line: active production, current scene, last approved item, pending approvals.
 
 ## Productions
-- `productions/maurya/` - "Maurya: Rise and Fall", AI short film, ScreenWeaver project ZV8ltFyMoY1z1myWrYu4. Scenes 1-15 storyboard panels done and approved (S1-S189); Scenes 16-18 (S190-S213) remain. Handoff: `docs/SERVER-HANDOFF.md`.
+- `productions/maurya/` - "Maurya: Rise and Fall", AI short film, ScreenWeaver project ZV8ltFyMoY1z1myWrYu4. Scenes 1-16 storyboard panels done and approved (S1-S199); Scenes 17-18 (S200-S213) remain. Handoff: `docs/SERVER-HANDOFF.md`.
 - `productions/ashoka/` - Ashoka educational video (students, exam candidates). Story script draft 4 APPROVED and locked 2026-12-09 (story/script-story-v4.md, split into story/scene-00..18.md); draft 2 is the fact base; ScreenWeaver project w6taa6qhS8mdnVzuxoZ5 created (empty); 13 entities created (entities/ids.json); next: script import, sheets (credits), shot plan.
 
 ## Skills and handoff

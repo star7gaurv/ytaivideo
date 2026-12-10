@@ -1,0 +1,158 @@
+{
+ "scene": 16,
+ "title": "Dharma and its traces",
+ "project_id": "ZV8ltFyMoY1z1myWrYu4",
+ "locations": [
+  "calcutta",
+  "carving",
+  "dharma-tree",
+  "maski",
+  "road",
+  "sanchi",
+  "seashore",
+  "village",
+  "well"
+ ],
+ "forbidden_terms": [],
+ "shots": [
+  {
+   "id": "S190",
+   "shot_id": "0b9fb9a1-3eb6-46fc-b79e-158669a42045",
+   "location": "dharma-tree",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [
+    "ashoka"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "8d6bbda7-df3a-491e-bafb-e6490da13c57-0"
+  },
+  {
+   "id": "S191",
+   "shot_id": "9b015c9d-0eb7-4de3-85f3-1f02dbefce1a",
+   "location": "carving",
+   "shot_value": "close-up",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "76d0ff7d-267d-435c-99d9-815c7630ebd7-0"
+  },
+  {
+   "id": "S192",
+   "shot_id": "d8ed3cc9-bad9-42de-a6d3-464e970786df",
+   "location": "road",
+   "shot_value": "long",
+   "camera": "pan-right",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "0883ec5a-8776-4ded-b438-f3ae649b53c7-0"
+  },
+  {
+   "id": "S193",
+   "shot_id": "ccf06a27-df8b-4c17-b82c-527558cb696f",
+   "location": "well",
+   "shot_value": "insert",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "0670a108-d8f8-45a2-aedd-51f88128cafc-0"
+  },
+  {
+   "id": "S194",
+   "shot_id": "b574923d-9fc3-4965-a3a6-959b99a3cea6",
+   "location": "village",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 3,
+   "panel_media": "08405e9f-6e2c-4908-9132-c5e22719d5bb-0"
+  },
+  {
+   "id": "S195",
+   "shot_id": "fc18aff2-556b-480f-b897-601dcb09dc73",
+   "location": "seashore",
+   "shot_value": "long",
+   "camera": "static",
+   "characters": [
+    "mahendra",
+    "sanghamitra"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 5,
+   "panel_media": "f514b916-3f5a-4bee-b12f-a32a54a7341a-0"
+  },
+  {
+   "id": "S196",
+   "shot_id": "b6f552fa-027a-47a5-ad32-56bdf0e176b4",
+   "location": "seashore",
+   "shot_value": "close-up",
+   "camera": "static",
+   "characters": [
+    "sanghamitra"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 4,
+   "panel_media": "375414bb-7235-4f80-a71b-4dd3a5d9916d-0"
+  },
+  {
+   "id": "S197",
+   "shot_id": "c7f4963c-39fe-411c-a5ac-a74e34d6e1d1",
+   "location": "sanchi",
+   "shot_value": "extreme-long",
+   "camera": "crane",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 11,
+   "panel_media": "40230ed4-46f5-4ad0-856a-e66699d426df-0"
+  },
+  {
+   "id": "S198",
+   "shot_id": "c16cbfe6-9df1-42db-a776-7b9f71601033",
+   "location": "calcutta",
+   "shot_value": "medium-close-up",
+   "camera": "static",
+   "characters": [
+    "prinsep"
+   ],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 11,
+   "panel_media": "f1330467-80f1-4a7b-ab6c-2b034cfa0e3a-0"
+  },
+  {
+   "id": "S199",
+   "shot_id": "ad585490-8c6d-406a-a731-81856d9c482d",
+   "location": "maski",
+   "shot_value": "long",
+   "camera": "dolly-in",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 11,
+   "panel_media": "4cac8604-aa9d-4ca4-b700-94dde96f9944-0"
+  }
+ ]
+}
