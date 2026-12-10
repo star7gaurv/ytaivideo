@@ -14,3 +14,6 @@ S164 7d3c8cc9-9d75-4a32-bd2c-bb50fee276e2-0 line of white-clad monks walking sou
 S165 04f33f4b-4838-4f96-a885-183d05d5499e-0 ascetic Chandragupta among monks: good; background wall shows stone-like crenellations, minor drift from timber palisade (owner to rule).
 S166 b5003637-86f5-4100-9f38-c95486abe5a2-0 lone figure climbing bare granite hill at sunset: good.
 No redo proposed. Panels set directly; spec/scene doc built after owner approval.
+
+## Approved 2026-12-10 (owner: "do what is not done and move ahead")
+Scene 13 approved as generated; specs/scene-13.json and scenes/scene-13.md built, lint clean.
