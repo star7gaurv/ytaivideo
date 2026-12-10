@@ -100,3 +100,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 - 2026-12-10: "Yes, do that" - restore the first S197 (thin top strip, crop in edit), approve Scene 16 (S190-S199), prepare Scene 17.
 - 2026-12-10 "Approve, prepare 18": Scene 17 (S200-S207) approved; S205 is a cut to black made in the edit (no panel).
+- 2026-12-10 "Yes, do both": reuse S33, S56, S182 panels for S210-S212 and generate S208, S209, S213.
