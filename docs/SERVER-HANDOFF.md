@@ -31,6 +31,11 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Credits spent: 1995 (about $9.98), see `productions/maurya/credits.md`.
 - Ashoka: see `productions/ashoka/README.md`.
 
+### Video (2026-12-11, supersedes 'video generation not started' and the credit figure below/above)
+- Seedance 2.5, 720p, background sound only, owner's Higgsfield account; the owner presses Generate. S5 approved. S3, S4 generated, not reviewed. S1 and S2 clips predate the audio ruling: regenerate (the S2 retry was flagged and refunded).
+- A bare-chested child reference sheet is refused at upload: cite the clothed variant (BOY CHANDRAGUPTA `-prod-gen`).
+- ScreenWeaver credits spent: 2617.
+
 ### Next step
 1. Owner approval of Scene 18 (last scene); then spec and scene doc.
 2. Open from the audit: re-check S100, S115, S118, S119, S125 for Pataliputra drift; merge the sheetless Pataliputra entities (needs owner approval).
