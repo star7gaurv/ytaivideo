@@ -8,3 +8,5 @@ One change only: the boy is fully dressed on the upper body in a plain unbleache
 
 Photorealistic live-action costume test photography. No text, no labels, no watermarks, no border.
 ```
+
+Result: media a61339c2-0aaf-487a-b6a1-bb9474bb4581-0 (8 credits). Cited by the S5 video node.
