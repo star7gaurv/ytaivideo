@@ -110,3 +110,31 @@ Slow crane up behind the mounted leader. He stays with his back to camera; the c
 ```
 Slow dolly out from the ridge. The teacher and boy stand still, backs to camera, cloth moving in the wind; smoke and birds over the distant cities. Style: @#ad-text Open on exactly the composition of @#shot-631fbbda-ea50-4829-a04e-7698e368e867-story-gen and keep its architecture, costumes, props and light as shown. Use @#b2ea8ce8-3211-4d0d-baa2-11b649ea7824-story-gen, @#7356911f-fa95-4ab6-8796-0ed42466e196-story-gen and @#6ce470a9-f41b-4bf2-a18c-bfccedf472bc-story-gen only as appearance references. @#sound-eabda372-8a47-47ef-bd7b-ceb11ffcba03 is off-screen narration, for pacing and mood only. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound of wind and distant birds only, no speech, no music. No text, no new characters, no stirrups, no gore.
 ```
+
+
+## Scene 1 current prompts (2026-12-11: background sound only, no voice-over reference; supersedes all Scene 1 prompts above)
+
+### S1
+```
+Slow crane rise over the river capital at dawn. Boats glide, banners stir, smoke drifts, a flock of birds crosses. Style: @#ad-text Open on exactly the composition of @#shot-7af8b9a2-d29b-4a8f-9f50-7d2f3a6bbdce-story-gen and keep its architecture, props and light as shown. Use @#d9216b9f-c0c8-499f-9d0e-b0c038970533-story-gen only as the architecture reference for the Magadha capital. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (river water, boats and birds). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S2
+```
+Slow pan right across the hill city. Cloud shadows move over the slopes, riders travel the road, indigo banners flap, birds circle. Style: @#ad-text Open on exactly the composition of @#shot-f8f0820a-8e1e-4818-8f44-d5ab51bb555e-story-gen and keep its architecture, costumes, props and light as shown. Use @#d80bd163-b22c-4a3b-ae65-968c219a51d0-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (wind, birds and distant hooves). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S3
+```
+Slow pan left over the capital. Market crowd and bullock carts move, awnings and saffron banners stir, birds fly home. Style: @#ad-text Open on exactly the composition of @#shot-0582efb1-2faf-4bf2-a4ff-aee102bb5e76-story-gen and keep its architecture, costumes, props and light as shown. Use @#07755816-e846-4233-8668-36af711423bb-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (cart wheels, cattle, awnings in the breeze and birds). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S4
+```
+Slow crane up behind the mounted leader. He stays with his back to camera; the column marches away down the pass, dust rolling, cloak stirring. Style: @#ad-text Open on exactly the composition of @#shot-22eedda3-7163-48f3-873d-9d70423ba229-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen and @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (marching feet, hooves and wind). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S5
+```
+Slow dolly out from the ridge. The teacher and boy stand still, backs to camera, cloth moving in the wind; smoke and birds over the distant cities. Style: @#ad-text Open on exactly the composition of @#shot-631fbbda-ea50-4829-a04e-7698e368e867-story-gen and keep its architecture, costumes, props and light as shown. Use @#b2ea8ce8-3211-4d0d-baa2-11b649ea7824-story-gen, @#7356911f-fa95-4ab6-8796-0ed42466e196-story-gen and @#6ce470a9-f41b-4bf2-a18c-bfccedf472bc-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (wind and distant birds). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
