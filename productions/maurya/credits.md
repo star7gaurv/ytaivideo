@@ -27,5 +27,6 @@ Earlier rows: [[credits-archive]].
 | Scene 3 inserts S19A-S19C (owner approved; S19A 12 on nano-banana-3, others 8) | 28 | 1975 |
 | Scene 3 S19A, S19B redo for larger numbers (owner approved) | 20 | 1995 |
 | Scene 1 sheets MAGADHA and AVANTI redo for period architecture (owner approved) | 16 | 2011 |
+| Scene 1 S1 and S3 panel redo (owner approved) | 16 | 2027 |
 
-Total: 2011 credits, about $10.06.
+Total: 2027 credits, about $10.14.
