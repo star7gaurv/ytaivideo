@@ -1,0 +1,88 @@
+# Paste sheet: Scenes 1-2 video (Seedance 2.5)
+
+Image-to-video, start frame = the shot panel, 1080p, audio off if possible. Generate at "Set" seconds, trim to "Edit" seconds. Test S1, S12, S11 first.
+
+## S1 | Set 5 s | Edit 4.5 s
+```
+Slow crane rise over the river capital at dawn. Boats glide, banners stir, smoke drifts, a flock of birds crosses. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S2 | Set 4 s | Edit 3 s
+```
+Slow pan right across the hill city. Cloud shadows move over the slopes, riders travel the road, indigo banners flap, birds circle. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S3 | Set 5 s | Edit 5 s
+```
+Slow pan left over the capital. Market crowd and bullock carts move, awnings and saffron banners stir, birds fly home. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S4 | Set 7 s | Edit 6.3 s
+```
+Slow crane up behind the mounted leader. He stays with his back to camera; the column marches away down the pass, dust rolling, cloak stirring. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S5 | Set 6 s | Edit 5.9 s
+```
+Slow dolly out from the ridge. The teacher and boy stand still, backs to camera, cloth moving in the wind; smoke and birds over the distant cities. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S6 | Set 7 s | Edit 6.6 s
+```
+Slow pan right. Rowers pull and boats and rafts cross the current, leaving wakes; cloud shadows pass. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S7 | Set 6 s | Edit 5.9 s
+```
+Slow dolly in. Ambhi walks the last steps and offers the gift, his bearers following; Alexander stands still and watches. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S8 | Set 4 s | Edit 3.4 s
+```
+Slow tilt up to Porus. He stays motionless on the elephant; the elephant's ears and trunk move, banners snap, rain approaches. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S9 | Set 12 s | Edit 11.3 s
+```
+Slow pan left from Porus's bank across the swollen river to the Greek bank. River races, banners and horses shift. Armies stay on their own banks. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S10 | Set 10 s | Edit 10 s
+```
+Camera follows Alexander as he rides screen-right toward the water, slows and reins in at the edge, looking across. Porus's army waits on the far bank. No one enters the river. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S11 | Set 8 s | Edit 7.9 s
+```
+Slow crane up over the battle. Men and elephants surge in the mud, spray and mist rising, seen only at a distance. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S12 | Set 11 s | Edit 10.2 s
+```
+Static camera. Porus, hands bound, lifts his chin; Alexander holds his gaze. Rain, cloaks and the river move. Neither changes side. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S13 | Set 7 s | Edit 7 s
+```
+Slow dolly in. Alexander gives one slow, respectful nod; Porus holds still, then his expression eases slightly. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S14 | Set 11 s | Edit 11 s
+```
+Slow pan right over the camp. Heavy rain, smoke from cooking fires, a few hooded men trudge through the mud. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S15 | Set 7 s | Edit 7 s
+```
+Slow truck right past the seated soldiers. One lowers his head into his hand, another shakes his head slowly; none stands. Rain falls. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S16 | Set 6 s | Edit 6 s
+```
+Slow dolly in. Alexander stares across the river, jaw tightening, rain running down his face; he blinks once and does not turn. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+## S17 | Set 6 s | Edit 6 s
+```
+Slow dolly out. Alexander pulls the reins, the horse turns fully round to face screen-LEFT, and walks away to the left through the camp. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
