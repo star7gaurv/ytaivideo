@@ -37,3 +37,4 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 - 2026-12-11: S1 trial generated and playable (owner confirmed): vid-75681d5f-d814-4e37-8141-cde4e03a4eca, Seedance 2.5, 720p, 5 s, Higgsfield account. Node shows "Inputs changed since last run" (which input: unverified; audio in clip to be confirmed). Approval pending.
 
 - 2026-12-11: S2-S5 video nodes added and set up on Scene 1 canvas (owner: "Approve setup"). References, prompts, durations 4/5/7/6 s, 720p, audio on verified by get_group; credit source switched to My Higgsfield account in the UI. Nothing generated.
+- 2026-12-11: S2 720p generation started (owner: "Generate S2 only"), node aiVideoGen-c8d2df5a, Higgsfield. Output not yet received.
