@@ -32,7 +32,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - Ashoka: see `productions/ashoka/README.md`.
 
 ### Video (2026-12-11, supersedes 'video generation not started' and the credit figure below/above)
-- Seedance 2.5, 720p, background sound only, owner's Higgsfield account; the owner presses Generate. S5 approved. S3, S4 generated, not reviewed. S1 and S2 clips predate the audio ruling: regenerate (the S2 retry was flagged and refunded).
+- Seedance 2.5, 720p, background sound only, owner's Higgsfield account; the owner presses Generate. S3, S4, S5 approved. S1 and S2 clips predate the audio ruling: regenerate (the S2 retry was flagged and refunded).
 - A bare-chested child reference sheet is refused at upload: cite the clothed variant (BOY CHANDRAGUPTA `-prod-gen`).
 - ScreenWeaver credits spent: 2617.
 
