@@ -28,3 +28,4 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 
 - 2026-12-11: S1 video node added in the Scene 1 Production group (aiVideoGen-92dc65e8-b131-43ed-b6ba-07997c15a653): Seedance 2.5, 1080p, 5 s, audio off, S1 panel as start frame, prompt from prompts/video-paste-scene-01-02.md. Not generated yet; the UI shows no credit estimate. Balance before: 21,582.
 - 2026-12-11: S1 video generated (media vid-8ed0bf60-ef43-4b4b-8eba-54a14f4945db, 574 credits). NOT REVIEWED: player shows "Offline / could not be loaded" after reload. Node audio setting read ON after generation (set OFF before it); verify on playback.
+- 2026-12-11: S1 clip still "Offline". Browser request for the .mp4 on ScreenWeaver storage (firebasestorage.googleapis.com) ends net::ERR_ABORTED (canceled), no HTTP status; images load. Cause unknown. No regeneration; further video generation on hold.
