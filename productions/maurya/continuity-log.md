@@ -21,3 +21,4 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 - 2026-12-10 BLOCKER (Scene 17): S204 background is not the parade ground and the sword is off the belt; redo pending.
 - 2026-12-10 RESOLVED (Scene 17): S204 fixed by redo.
 - 2026-12-11 Readiness audit, Scenes 1-2: panels, sheet citations and compile check pass; S10 has no stirrups. WARNING: ScreenWeaver durations differ from `shots/` (S10 19 s, S9 2.3 s, S2 1.3 s); S1, S3 architecture reads later than 4th c. BCE; S9 Porus not distinct from the second elephant rider; S17 Alexander faces screen-right although he turns back west. No video generators yet. Owner decision pending.
+- 2026-12-11 RESOLVED (Scenes 1-2): owner approved the draft timing and video prompts ("Approve draft"); durations synced in ScreenWeaver and `shots/`. S1, S3, S9 panel points and the video model remain open.

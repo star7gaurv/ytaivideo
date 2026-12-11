@@ -1,6 +1,6 @@
-# Video draft: Scenes 1-2 (2026-12-11, AWAITING OWNER APPROVAL)
+# Video draft: Scenes 1-2 (2026-12-11, timing and wording APPROVED by owner)
 
-Not in ScreenWeaver. Nothing generated. Each clip starts from the shot's approved panel (image-to-video). Video model not chosen; check its allowed clip lengths. Generate at or above the edit length and trim.
+Timing applied in ScreenWeaver; video prompts not yet in ScreenWeaver. Nothing generated. Each clip starts from the shot's approved panel (image-to-video). Video model not chosen; check its allowed clip lengths. Generate at or above the edit length and trim.
 
 ## Common block (append to every prompt)
 Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
