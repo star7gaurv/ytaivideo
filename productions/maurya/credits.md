@@ -37,3 +37,4 @@ Total: 2617 credits, about $13.09.
 S1 720p trial (vid-75681d5f), Seedance 2.5, 5 s: paid on owner Higgsfield account, cost not shown. ScreenWeaver balance 21,008 -> 20,998 (10 credits, cause unverified).
 S2 720p (4 s), Seedance 2.5: started on owner Higgsfield account, cost not shown. ScreenWeaver balance 20,998 -> 20,988 (10 credits, cause unverified).
 Higgsfield account (separate from the totals above), from its transaction list, 2026-12-11: S1 35, S2 (with voice-over reference) 28, S3 35, S4 49 = 147 credits; S2 retry 28 charged and refunded.
+S5 (8 s): 56 Higgsfield credits (job 9d876744).
