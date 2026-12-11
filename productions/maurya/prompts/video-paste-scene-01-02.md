@@ -86,3 +86,27 @@ Slow dolly in. Alexander stares across the river, jaw tightening, rain running d
 ```
 Slow dolly out. Alexander pulls the reins, the horse turns fully round to face screen-LEFT, and walks away to the left through the camp. Photorealistic live-action historical film. Animate the supplied first frame; keep faces, costumes, props, architecture and light exactly as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound only, no speech, no music. No text, no new characters, no stirrups, no gore.
 ```
+
+
+## Reference setup S2-S5 (2026-12-11, owner approved; supersedes S2-S5 above)
+Seedance 2.5, 16:9, 720p, audio on, My Higgsfield account, no start frame. Not generated.
+
+### S2 (4 s, node aiVideoGen-c8d2df5a)
+```
+Slow pan right across the hill city. Cloud shadows move over the slopes, riders travel the road, indigo banners flap, birds circle. Style: @#ad-text Open on exactly the composition of @#shot-f8f0820a-8e1e-4818-8f44-d5ab51bb555e-story-gen and keep its architecture, costumes, props and light as shown. Use @#d80bd163-b22c-4a3b-ae65-968c219a51d0-story-gen only as appearance references. @#sound-eabda372-8a47-47ef-bd7b-ceb11ffcba03 is off-screen narration, for pacing and mood only. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound of wind, birds and distant hooves only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S3 (5 s, node aiVideoGen-cf4804ec)
+```
+Slow pan left over the capital. Market crowd and bullock carts move, awnings and saffron banners stir, birds fly home. Style: @#ad-text Open on exactly the composition of @#shot-0582efb1-2faf-4bf2-a4ff-aee102bb5e76-story-gen and keep its architecture, costumes, props and light as shown. Use @#07755816-e846-4233-8668-36af711423bb-story-gen only as appearance references. @#sound-eabda372-8a47-47ef-bd7b-ceb11ffcba03 is off-screen narration, for pacing and mood only. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound of market murmur without words, cart wheels and birds only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S4 (7 s, node aiVideoGen-6d38392f)
+```
+Slow crane up behind the mounted leader. He stays with his back to camera; the column marches away down the pass, dust rolling, cloak stirring. Style: @#ad-text Open on exactly the composition of @#shot-22eedda3-7163-48f3-873d-9d70423ba229-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen and @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. @#sound-eabda372-8a47-47ef-bd7b-ceb11ffcba03 is off-screen narration, for pacing and mood only. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound of marching feet, hooves and wind only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S5 (6 s, node aiVideoGen-4306219d)
+```
+Slow dolly out from the ridge. The teacher and boy stand still, backs to camera, cloth moving in the wind; smoke and birds over the distant cities. Style: @#ad-text Open on exactly the composition of @#shot-631fbbda-ea50-4829-a04e-7698e368e867-story-gen and keep its architecture, costumes, props and light as shown. Use @#b2ea8ce8-3211-4d0d-baa2-11b649ea7824-story-gen, @#7356911f-fa95-4ab6-8796-0ed42466e196-story-gen and @#6ce470a9-f41b-4bf2-a18c-bfccedf472bc-story-gen only as appearance references. @#sound-eabda372-8a47-47ef-bd7b-ceb11ffcba03 is off-screen narration, for pacing and mood only. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Ambient sound of wind and distant birds only, no speech, no music. No text, no new characters, no stirrups, no gore.
+```
