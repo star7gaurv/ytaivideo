@@ -38,3 +38,4 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 
 - 2026-12-11: S2-S5 video nodes added and set up on Scene 1 canvas (owner: "Approve setup"). References, prompts, durations 4/5/7/6 s, 720p, audio on verified by get_group; credit source switched to My Higgsfield account in the UI. Nothing generated.
 - 2026-12-11: S2 720p generation started (owner: "Generate S2 only"), node aiVideoGen-c8d2df5a, Higgsfield. Output not yet received.
+- 2026-12-11 ISSUE (Scene 1 audio audit, read-only): S2 clip (4.04 s) matches its panel but carries generated speech (owner: other language). Likely cause: full-scene voice-over wired as reference audio with audio generation on (agent setup error, same on S1 and S3-S5 nodes). Storyboard sound holds two voice-over clips (23.9 s + 17.7 s = 41.6 s) against one script line and 24.7 s of shots; second clip is probably an extra take (not heard). Scene 2: 4 lines, 4 audio nodes. Proposed fix awaits owner.
