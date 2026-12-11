@@ -28,5 +28,6 @@ Earlier rows: [[credits-archive]].
 | Scene 3 S19A, S19B redo for larger numbers (owner approved) | 20 | 1995 |
 | Scene 1 sheets MAGADHA and AVANTI redo for period architecture (owner approved) | 16 | 2011 |
 | Scene 1 S1 and S3 panel redo (owner approved) | 16 | 2027 |
+| Scene 3 S18 panel redo, closer palace view (owner approved) | 8 | 2035 |
 
-Total: 2027 credits, about $10.14.
+Total: 2035 credits, about $10.18.

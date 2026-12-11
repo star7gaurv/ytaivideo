@@ -14,3 +14,6 @@ Ujjayini, capital of Avanti, 4th century BCE: a prosperous, advanced, well-plann
 ## Shot action text (S1 and S3)
 - S1: replace "a magnificent timber palace" with "a magnificent timber palace of pillared halls under gabled timber roofs".
 - S3: replace "a royal palace" with "a timber-pillared royal palace under pitched tiled roofs".
+
+## S18 panel prompt (set 2026-12-11, generated, media 34295961)
+One single photorealistic live-action epic film still, 4th century BCE. AERIAL VIEW, clearly closer and lower than an establishing shot, descending towards the royal palace of the capital of Magadha at @places.magadha_kingdom: the grand timber palace fills the centre of the frame on a raised terrace, long halls with rows of carved wooden pillars under pitched and gabled timber roofs, wide stairway and forecourt with guards, elephants and tiny people, red banners; around it the walled timber city, a broad river with boats on the near side, green fields beyond, soft golden sunlight through cloud, birds. No domes, no pointed or rounded arches, no minarets, no East Asian curved upturned roofs. Not 3D, CGI or illustration. No text, captions, watermark or border.
