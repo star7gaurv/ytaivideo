@@ -1,6 +1,6 @@
-# Draft: S1 and S3 period fix (2026-12-11, AWAITING OWNER APPROVAL)
+# Draft: S1 and S3 period fix (2026-12-11, APPROVED; sheets generated, panels pending)
 
-The domes and arches come from the two location sheets, so redo each sheet first, then its panel. Nothing changed in ScreenWeaver. The architecture guidance is general knowledge, not checked against a source. S18 also uses the Magadha sheet and is not yet checked.
+The domes and arches come from the two location sheets, so redo each sheet first, then its panel. Applied in ScreenWeaver. The architecture guidance is general knowledge, not checked against a source. S18 also uses the Magadha sheet and is not yet checked.
 
 ## Period block (add to both sheet prompts)
 ARCHITECTURE OF THE 4th CENTURY BCE, MANDATORY: timber, mud brick, baked brick and earth. Flat timber lintels and square post-and-beam gateways. Roofs are low pitched, gabled or timber barrel-vaulted, in thatch, wood or plain clay tile. Watchtowers are square open timber platforms under simple pitched roofs. NO domes, NO cupolas, NO domed kiosks or chhatris, NO masonry arches, NO pointed arches, NO scalloped parapets, NO later Rajput or Mughal style, no glass windows. Photorealistic live-action, not 3D, not CGI.
