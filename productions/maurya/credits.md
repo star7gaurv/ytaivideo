@@ -32,3 +32,5 @@ Earlier rows: [[credits-archive]].
 | Scene 1 S1 video, Seedance 2.5, 1080p, 5 s (owner approved) | 574 | 2609 |
 
 Total: 2609 credits, about $13.05.
+
+S1 720p trial (vid-75681d5f), Seedance 2.5, 5 s: paid on owner Higgsfield account, cost not shown. ScreenWeaver balance 21,008 -> 20,998 (10 credits, cause unverified).
