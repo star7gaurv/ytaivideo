@@ -92,3 +92,11 @@ Sync (read time estimated at 2.4 words/s, VO not recorded):
 - Totals: 227 vault shots, 1261 s of shots, about 1146 s of narration.
 - Large surplus of shot time over narration, to check for dead stretches: Scene 3 (+24 s), 15 (+23 s), 14 (+19 s), 8 (+18 s), 9 (+16 s).
 - Slight shortfall: Scenes 5, 6, 7 (-5 s each), 11 and 13 (-4 s each).
+
+## 2026-12-12 - Observer's notes, whole film (full script read; panels of Scenes 1-2 only)
+- Sync (vault): every narration and dialogue line of all 18 scenes is linked to a shot, in story order. The link is per paragraph; sentence-to-picture match is checked only for Scenes 1-2. Live: S8A missing. VO not recorded.
+- WARNING Chanakya: after S128 (tuft tied again, 4 s) he is absent from Scenes 11-17 and the script never says what became of him, although the Scene 1 hook rests on him. The tying of the tuft, the vow's payoff, is not shown or narrated.
+- WARNING Scene 17: the fall (232-185 BCE) is told in two sentences with no causes, for a film titled "Rise and Fall".
+- WARNING Scenes 11, 12, 16: dates and scholar facts follow one another with little story or open loop; viewer drop risk.
+- WARNING Scenes 8 and 14: very little narration (42 and 44 words) for 35 s and 37 s; Scene 8 carries the strategy payoff.
+- IDEA: show Chanakya tying the tuft in Scene 10; add a hook at the end of Scene 10 for the second half. Script or story changes need owner approval.

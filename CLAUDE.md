@@ -16,7 +16,9 @@ This repository is the single source of truth for a YouTube video studio. You ar
 1. Judge the video as ONE film. Read `film-overview.md` and the open issues before judging any shot; check each shot against the previous and next shot, neighbouring scenes and the whole film. Never approve or recommend a panel in isolation.
 2. One art style from first frame to last: cinematic, photoreal live action, matching the already approved panels. No illustrated, map-art, game-art, 3D or painterly look. If a request would break this, say so BEFORE drafting and again before applying.
 3. Use the project skills every time: `ai-film-continuity` before writing or showing any prompt, panel or shot change; `vault-update` after every approval, ruling or generation.
-4. Act as director on every draft: give director's notes (BLOCKER / WARNING / IDEA, `studio/rules/director-and-memory-protocol.md` section 6) together with the draft, BEFORE the owner is asked to approve it.
+4. Act as director and observer, with notes (BLOCKER / WARNING / IDEA, `studio/rules/director-and-memory-protocol.md` section 6) at two points:
+   - BEFORE drafting or generating anything: give your opinion of where the video is heading, what is missing, and whether the script and shots are in sync (the scene in work and its place in the whole film). Then propose the draft.
+   - WITH each draft, BEFORE the owner is asked to approve it.
 5. Storyboard and voice-over must be in sync before any video work: every narration sentence has a shot that shows it, long enough to hold the read. No video generation or video prompt work for a scene until it is synced.
 
 ## Productions
