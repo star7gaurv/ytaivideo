@@ -86,4 +86,4 @@ The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 
 - S1 city redo draft, not applied: 26f3ef8b-60e0-43cc-a408-f93e7e33d97a-0 (cities still mostly round).
 - S1 kings-on-thrones map draft, not applied: 1d2ad936-f05b-4330-9899-bde73d0e3a8c-0.
 - S1 kings map redo, not applied: 3b4d45b7-467e-4a5d-aa82-936663f66455-0 (d409d411 rejected: southern India cut off).
-- Applied 2026-12-12 ("Yes, apply S1"): S1 3b4d45b7-467e-4a5d-aa82-936663f66455-0. Open: S1 action text still describes cracking borders and walled capitals (no thrones); panel prompt still the earlier custom text.
+- Applied 2026-12-12 ("Yes, apply S1"): S1 3b4d45b7-467e-4a5d-aa82-936663f66455-0. S1 action text rewritten to match ("Yes, rewrite it"); panel prompt still the earlier custom text, so regenerating the panel would not reproduce it.
