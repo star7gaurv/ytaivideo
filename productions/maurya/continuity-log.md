@@ -69,3 +69,26 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 - 2026-12-12 ISSUE: live framing/camera differ from the vault on S11A, S12A, S12B, S13A, S13B, S13C, S13D (list in vault file is the intent). Not changed.
 - 2026-12-12 ISSUE: Scene 1-2 shots were split and panels redone after the videos were generated. S1 and S9 panels replaced; new durations differ from video nodes (S8 clip 4 s, shot now 6.5 s; S9 12 s vs 4 s; S11 8 s vs 2.8 s). Unmade nodes S13-S17 still carry the old durations.
 - 2026-12-12 Scene 1 storyboard/VO audit (8 panels viewed, nothing changed): each narration clause maps to one shot; total 24.1 s matches the estimated read (51 words, not yet recorded). Issues: S1A-S3 are three similar aerial wides after the S1 aerial; S1A roofs read as East Asian; S1 map looks illustrated beside live-action panels; S5 boy bare-chested, action says cotton tunic. Proposed: draft new S1A, S2, S3 panels at lower, closer angles (about 25 credits, awaiting owner).
+
+## 2026-12-12 - Director's review, Scene 2 (19 live panels viewed; nothing changed)
+Sync (read time estimated at 2.4 words/s, VO not recorded):
+| Narration paragraph | Words | Read s | Shots | Shot s | Result |
+|---|---|---|---|---|---|
+| 1 Indus, Ambhi, Porus | 40 | 17 | S6-S8 | 19.4 | fits |
+| 2 Greeks, Hydaspes | 48 | 20 | S8A, S9, S10 | 20.5 (live 12.2) | BLOCKER: S8A not live |
+| 3 Battle, captive Porus | 50 | 21 | S11-S13 | 22.2 | fits |
+| 4 Beas, mutiny, turn west | 75 | 31 | S13A-S17 | 36.9 | fits |
+- BLOCKER S8A: missing live, so the lines on Greece and the name Hydaspes have no picture.
+- BLOCKER S13B: Magadha has tiered East Asian roofs (not 4th century BCE India); gold heap and throne read as game art.
+- WARNING S9, S13A, S13D, S17: visibly different grade and texture from the other panels (different image size, 1824x1024); S17 turns from monsoon to a painterly orange sunset with no transition.
+- WARNING S8 to S9: Porus has no mahout in S8 and has one in S9; gold hair ornament present in S12B, not in S12.
+- WARNING S11: a distant melee; Greek and Indian sides cannot be told apart.
+- WARNING S14-S16: same camp, same axis three times; S16 Alexander does not clearly look east across the river.
+- WARNING S9: tall blue Roman/medieval-style banners on the Greek bank (also banners in S7).
+- IDEA S13: returning a sword does not clearly say "kingdom returned"; IDEA S10: dark specks in the sky to clean.
+- Reads well: S6, S7, S11A, S12-S13, S13C, S15.
+
+## 2026-12-12 - Whole-film timing check (film-overview.md; text only, panels of Scenes 3-18 not reviewed)
+- Totals: 227 vault shots, 1261 s of shots, about 1146 s of narration.
+- Large surplus of shot time over narration, to check for dead stretches: Scene 3 (+24 s), 15 (+23 s), 14 (+19 s), 8 (+18 s), 9 (+16 s).
+- Slight shortfall: Scenes 5, 6, 7 (-5 s each), 11 and 13 (-4 s each).

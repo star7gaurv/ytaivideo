@@ -119,3 +119,5 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "Yes, apply S1": the kings-on-thrones map 3b4d45b7-467e-4a5d-aa82-936663f66455-0 is the S1 panel (replaces 2cb02712).
 - 2026-12-12: "Yes, rewrite it": S1 action text now describes the nine-kings map (vault and ScreenWeaver; VO unchanged).
 - 2026-12-12: "we have to fix and sync storyboard shots and with voiceover so that in our video does not feel like AI slop. then only video generation makes sense." No video work until storyboard and narration are synced.
+- 2026-12-12: "you must update this all rule in rule book or in instrctions or in main md file" - same art style (real cinematic), project skills (continuity, director) used every time, whole-video observation. Added to CLAUDE.md "Film rules".
+- 2026-12-12: "and you must oberserve the as one film so that you have the complete context everytime" - CLAUDE.md film rule 1; `film-overview.md` is the whole-film map.
