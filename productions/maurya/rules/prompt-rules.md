@@ -47,3 +47,6 @@ Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on refer
 - In a hand insert, state "exactly one hand in the whole picture, the other hand outside the frame" (S82 draft 1 added a second hand).
 - Name the side of any wound ("bruise on his RIGHT cheek"); in a profile that shows the other side, state that the visible cheek is clean (S87 moved the bruise).
 - An edit prompt did not move a bruise to the other cheek on a distant face (S78); remove the mark in one edit or regenerate.
+
+- Never put several similar unnamed rulers in one frame (S3A: three near-identical kings, action unreadable). One ruler per shot, distinct age, build, colour, place and a visible task.
+- New-shot panels were generated straight into the shot nodes (16 panels, 2026-12-12), against the draft-node step in workflow.md. Draft first; apply only after approval.

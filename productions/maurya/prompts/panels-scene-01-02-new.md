@@ -50,3 +50,15 @@ Redo, clear faults (not yet approved):
 Minor, owner's choice:
 - S3A: black bar across the bottom of the frame.
 - S9: second warrior-like rider on the foreground elephants.
+
+## Proposed fixes (2026-12-12, awaiting owner approval, nothing applied)
+S3A becomes three 1.2 s shots, one per kingdom, for "हर राजा केवल अपनी सत्ता बचाने में लगा था।" (S3B and S3C are new continuations).
+- S3A: Magadha, @characters.dhananda, deep red, night, timber hall, leans over a floor sand tray with river lines, moving clay markers; two ministers kneel opposite. Looks screen-right.
+- S3B: Gandhara, lean grey-bearded king, indigo, daylight stone rampart terrace, points to the mountain pass; two commanders with spears follow the line of his arm. Looks screen-left.
+- S3C: Avanti, young clean-shaven heavy-shouldered king, saffron, late afternoon pillared hall, hands a sealed cord-tied message to a travel-dusted rider; treasurer with coin chests behind. Looks screen-right.
+- S1: straight-down view from very high, whole Indian peninsula outline with sea on three sides and Himalaya at top, land broken into many patches by wide dark ravines, a walled city in each; no place sheet cited.
+- S8A: live-action photograph wording; marching Greek infantry only, no elephants, no Indian characters; no previs reference.
+- S13A: camera behind the column, only backs and backpacks visible, faces unseen, river ahead at top of frame.
+- S13D: bare arms, coarse sleeveless ancient Greek wool tunic pinned at one shoulder, no straps, shirt or buttons; keepsake is a round palm-sized unglazed clay disc on a leather cord.
+- S17: camera fixed; setting sun at frame LEFT edge; Alexander's horse in side profile with head to screen-left; army wheels left behind him.
+- S9: one elephant in foreground carrying exactly two men: Porus and a bare-chested driver in plain cotton.

@@ -105,3 +105,6 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-10 "elephants and army shown in the image is very less": mass-scale lines need the frame packed edge to edge to the horizon. S19A redone 8a6e8496-4e66-433f-bf27-816568e57c7a-0, S19B redone 5b9e994a-2660-47f5-8b86-d55eb5565d52-0.
 
 - 2026-12-11: "from every video generation want background audio not voice over audio." Every video prompt: background sound only, no narration or speech; no voice-over file as a video reference. Narration is placed in the timeline only.
+
+- 2026-12-12 (S3A rejected): "I did not like your shot 3A also. it is not clear what is happening in the shot. All three sitting in the chair are looking same. Here you have to show visuals where kings are making startegy to secure their kingdom."
+- 2026-12-12: "go and read instructions given in the memory vault, go though the changes which are mentioned there. Follow them sincerely."
