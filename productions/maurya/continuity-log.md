@@ -100,3 +100,31 @@ Sync (read time estimated at 2.4 words/s, VO not recorded):
 - WARNING Scenes 11, 12, 16: dates and scholar facts follow one another with little story or open loop; viewer drop risk.
 - WARNING Scenes 8 and 14: very little narration (42 and 44 words) for 35 s and 37 s; Scene 8 carries the strategy payoff.
 - IDEA: show Chanakya tying the tuft in Scene 10; add a hook at the end of Scene 10 for the second half. Script or story changes need owner approval.
+
+## 2026-12-12 - Director's review, Scenes 3-18 panels (199 live panels viewed; nothing changed in ScreenWeaver, nothing generated)
+Review ordered by owner: "Yes, view all". S205 has no panel (cut to black, intended); S210-S212 reuse S33, S56, S182.
+Overall: Scenes 3-10 are largely strong (one photoreal look, consistent Chanakya and Chandragupta; Scene 7 is the best-directed block, Scene 15 the strongest of the second half). Scenes 10-18 are mostly a different panel batch (1376x768, muted grade; Scenes 3-9 mostly 1824x1024, warm).
+
+BLOCKER
+- S154: Junagadh inscription carries invented Cyrillic-like letters (should be Brahmi).
+- S201: modern painted relief atlas; breaks the live-action style (film rule 2) and the period.
+- S136, S137, S140: Greek army wears Roman-looking muscle cuirasses, red cloaks and standards, not 305 BCE Hellenistic kit.
+- S134, S135, S139, S142: adult Chandragupta (turban, beard) reads as a different man from the long-haired youth of Scenes 7-9; no bridging shot.
+- S143, S150, S151: black bars at frame edges. S197: grey band at the top.
+
+WARNING
+- Pataliputra identity changes: S18 (stepped stone base, East Asian roofs), S22-S25 (Mughal/Rajput-style domed gatehouses through the doors), S30-S32 (another exterior), Scenes 9-17 (timber palisade, correct); S135 balcony is Mughal/Rajput carved stone.
+- S19 to S25: throne moves from the end of the aisle to a side dais.
+- S61, S71: Taxila with medieval battlement gate and Parthenon-like pediment.
+- S97, S98: night almost black; unreadable on a phone. S115, S116: sudden deep-orange grade.
+- S149: map of India assumes modern map knowledge (hand-drawn, less severe than S201).
+- S175, S183, S189: near-identical lone-figure wides. S181: extreme mouth close-up (scripted) reads odd.
+- S178-S188: Ashoka's moulded armour reads medieval/fantasy.
+- S200: plain dusty throne unlike the golden one. S207: green flag reads modern; earlier banners saffron/red.
+- Scenes 11-17: montage with few continuing characters; Chanakya absent after S128.
+
+IDEA
+- S128: show the tying of the tuft, not only the smile with tied hair.
+- S206: the dropped circlet echoes S163 well; keep.
+
+Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143, S150, S151, S197; 3) Greek kit S136, S137, S140; 4) adult Chandragupta S134-S142; 5) Pataliputra and gate identity S18, S22-S25, S135. A panel redraw is about 8 credits and needs approval; cropping the bars needs no generation.
