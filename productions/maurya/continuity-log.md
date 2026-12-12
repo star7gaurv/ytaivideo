@@ -128,3 +128,7 @@ IDEA
 - S206: the dropped circlet echoes S163 well; keep.
 
 Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143, S150, S151, S197; 3) Greek kit S136, S137, S140; 4) adult Chandragupta S134-S142; 5) Pataliputra and gate identity S18, S22-S25, S135. A panel redraw is about 8 credits and needs approval; cropping the bars needs no generation.
+
+## 2026-12-12 - Scene 2 fix drafts ("Scene 2 first")
+- Live check: S8A confirmed absent (19 shots in Scene 2, 226 in project; its panel 663c6d3d is on no shot). S13B panel 33aabd10 confirms the BLOCKER.
+- Drafts in `prompts/scene-02-fix-drafts.md`: restore S8A after S8 (no generation); redraw S13B (about 8 credits). Owner approval pending; nothing changed in ScreenWeaver.

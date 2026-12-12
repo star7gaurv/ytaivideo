@@ -10,6 +10,7 @@ Extreme-long, pan-right, 8.3 s. Action text as in [[../shots/scene-02]]. Panel: 
 Note with this panel: helmet crests and strip cuirasses lean Roman, the same kit fault as Scene 11 (WARNING).
 
 ## S13B - redraw (about 8 credits, one draft)
+Live check 2026-12-12 (media 33aabd10): tiered East Asian roofs, gold heaps, king posed to camera. Live framing is medium dolly-in; on apply set it back to extreme-long, pan-right.
 New action text:
 Extreme long shot: across a broad river, the great walled timber city of Magadha; in the foreground, on the timber terrace of his royal hall, @characters.dhananda, the Nanda king, sits on his throne beside chests of treasure, at @places.magadha_kingdom. The voice-over continues.
 
