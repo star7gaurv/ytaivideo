@@ -116,3 +116,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "look at the castle in this image. how kiddish it looks. they all look similar. i do not like it. Improvise it"
 - 2026-12-12: (S1, with a reference map image) "look at this image, produce something like this. instead of displaying kingdoms display kings sitting on throne in different region."
 - 2026-12-12: (S1 kings draft) "india looks really small"; fix shared lion-arm thrones and the bald king who looks like a monk.
+- 2026-12-12: "Yes, apply S1": the kings-on-thrones map 3b4d45b7-467e-4a5d-aa82-936663f66455-0 is the S1 panel (replaces 2cb02712).
