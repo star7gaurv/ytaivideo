@@ -132,3 +132,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 ## 2026-12-12 - Scene 2 fix drafts ("Scene 2 first")
 - Live check: S8A confirmed absent (19 shots in Scene 2, 226 in project; its panel 663c6d3d is on no shot). S13B panel 33aabd10 confirms the BLOCKER.
 - Drafts in `prompts/scene-02-fix-drafts.md`: restore S8A after S8 (no generation); redraw S13B (about 8 credits). Owner approval pending; nothing changed in ScreenWeaver.
+
+## 2026-12-12 - Scene 2 fixes, part applied (owner: "Yes, both")
+- S8A restored after S8 with panel 663c6d3d (0 credits). Live Scene 2 now 20 shots, 227 in project; paragraph 2 narration (Greece, Hydaspes) is back. Live labels after it shift by one (vault S8A shows as S9 in the app).
+- S13B: one draft d5e0e6d8 (5 credits, total 2817). Not applied; awaiting approval. Details in `prompts/scene-02-fix-drafts.md`.
+- Finding (WARNING): the MAGADHA KINGDOM reference sheet has tiered East Asian roofs and will pass them to any shot or video that cites it.
+- Finding (WARNING): live framing of continuation shots comes from the chain head; correcting S11A, S12A, S12B, S13A-S13D needs the continuation link cleared.
