@@ -82,3 +82,4 @@ The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 
 - Redo drafts, not applied: S9 6719822a-22ff-4eee-9895-ba84cf7495ff-0; S17 9854525a-1eda-40f9-876c-6880a60a1769-0; S8A 43ec3cf2-308e-4356-9ca7-7b6d577185ac-0 (ships fixed; horsemen face the city gate, so the column reads as marching in).
 - Applied 2026-12-12 ("Yes, both"): S9 6719822a, S17 9854525a. S8A second redo, not applied: 663c6d3d-0f8f-4ce8-883b-54bb8c3891c6-0 (column marches out of the gate).
 - Applied 2026-12-12 ("Yes, apply"): S8A 663c6d3d-0f8f-4ce8-883b-54bb8c3891c6-0.
+- S1 border redo draft, not applied: 591d7945-5cdb-4059-bb1f-bfca46ed8445-0.

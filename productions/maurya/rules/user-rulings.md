@@ -112,3 +112,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "Yes, do both" - apply the drafts for S3A, S1, S13A, S13D; redo S9, S17, S8A as drafts.
 - 2026-12-12: "Yes, both" - apply S9 and S17 redo drafts; redo S8A once more.
 - 2026-12-12: "Yes, apply" - S8A second redo draft applied.
+- 2026-12-12: "S1 shot india visual is good but the kingdom which is shown in the image i too unrealistic."
