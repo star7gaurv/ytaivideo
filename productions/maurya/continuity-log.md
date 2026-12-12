@@ -54,3 +54,10 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 - 2026-12-11 RULING (owner): "Approve S5". S5 video approved (Higgsfield job 9d876744, 8 s; trim to 5.9 s in the edit).
 - 2026-12-11 RULING (owner): "approved them as well". S3 and S4 videos approved (jobs ecacf2fd 5 s, 937aa6e9 7 s). 4 frames each viewed: both consistent with their panels; S4 cranes up from a high angle without sky and ends on the panel framing; crested Roman-like helmet at left remains (minor, accepted with approval). Audio not checked by the agent.
 - 2026-12-11 RULING (owner): "scene one i completed". Scene 1 video is complete: S1-S5 accepted. S1 (job 075db33e) and S2 (job 57809d78) were generated with the voice-over audio reference, before the background-audio ruling; kept, not to be regenerated. Check their sound in the edit and mute if narration is audible.
+
+## 2026-12-12 - Scene 2 video setup (S6-S11)
+- Owner: "start scene 2 video"; scope "Yes, S6-S11" (S12-S17 deferred: credits).
+- Six Seedance 2.5 video nodes added in the Scene 2 production group (browser), prompts from `prompts/video-paste-scene-02.md` applied via connector, all tokens resolved.
+- Nodes/durations: S6 aiVideoGen-13c634a8 7 s; S7 aiVideoGen-56836f7c 6 s; S8 aiVideoGen-e9bedb81 4 s; S9 aiVideoGen-17b93b26 12 s; S10 aiVideoGen-9a651ea6 10 s; S11 aiVideoGen-b5c78352 8 s. 720p, 16:9, audio on.
+- Cost S6-S11: 329 Higgsfield credits (balance 397). S12-S17 need 336 more.
+- Not generated. Owner selects "My Higgsfield account" and presses Generate.
