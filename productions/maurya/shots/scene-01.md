@@ -17,7 +17,7 @@ A vast sweep of Gandhara in clear morning light: a prosperous city of fine stone
 The prosperous capital of Avanti in warm late afternoon: a timber-pillared royal palace under pitched tiled roofs and fine multi-storey mansions behind a massive reddish-brown earthen rampart beside a winding river, saffron-yellow banners, a rich market avenue with coloured awnings, black-soil fields, bullock carts and birds heading home at @places.avanti_kingdom. The voice-over continues.
 
 ## S3A | medium | truck-right | 3.6s 
-Medium shot, camera trucking right: three ancient Indian kings, each alone on his own throne in a separate hall of the same frame, gripping the armrests while armed guards close around him, at @places.kingdoms_of_ancient_india_and_north_western_pass. The voice-over continues.
+Medium shot, camera trucking right: at night in a lamp-lit timber council chamber, @characters.dhananda kneels over a large sand map of rivers and clay forts and pushes a line of red stones to block the border, while an old minister points at an enemy fort and a general crouches beside him, at @places.magadha_kingdom. The voice-over continues.
 
 ## S4 | extreme-long | crane | 4.3s 
 @characters.alexander, seen from behind, leads a vast marching army of spears and horses stretching to the horizon through the dust of @places.north_western_mountain_pass under a copper sky. The voice-over continues.

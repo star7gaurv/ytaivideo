@@ -76,3 +76,7 @@ The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 
 | S13D | f1d3455a-2069-4cdf-a6ee-41c2161e11f5-0 | - |
 | S17 | ab919391-7fc9-4b81-af4c-0e9712e4698b-0 | Greek helmets and kit lean Roman |
 | S9 | d04f0106-3337-405a-9666-8c23e1d61651-0 | Indian infantry on the right bank looks Greek/Roman |
+
+### Update 2026-12-12
+- Applied on owner approval ("Yes, do both"): S3A 3529b013, S1 2cb02712, S13A d1fd98d0, S13D f1d3455a (shot panels and panel prompts set; S3A action text rewritten).
+- Redo drafts, not applied: S9 6719822a-22ff-4eee-9895-ba84cf7495ff-0; S17 9854525a-1eda-40f9-876c-6880a60a1769-0; S8A 43ec3cf2-308e-4356-9ca7-7b6d577185ac-0 (ships fixed; horsemen face the city gate, so the column reads as marching in).
