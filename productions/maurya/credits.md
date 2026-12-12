@@ -38,8 +38,9 @@ Earlier rows: [[credits-archive]].
 | S1 border redo draft | 5 | 2798 |
 | S1 city redo draft | 5 | 2803 |
 | S1 kings-on-map draft | 3 | 2806 |
+| S1 kings-on-map redo drafts, 2 | 6 | 2812 |
 
-Total: 2806 credits (dollar figure not recomputed).
+Total: 2812 credits (dollar figure not recomputed).
 
 S1 720p trial (vid-75681d5f), Seedance 2.5, 5 s: paid on owner Higgsfield account, cost not shown. ScreenWeaver balance 21,008 -> 20,998 (10 credits, cause unverified).
 S2 720p (4 s), Seedance 2.5: started on owner Higgsfield account, cost not shown. ScreenWeaver balance 20,998 -> 20,988 (10 credits, cause unverified).

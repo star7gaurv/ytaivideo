@@ -85,3 +85,4 @@ The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 
 - S1 border redo draft, not applied: 591d7945-5cdb-4059-bb1f-bfca46ed8445-0.
 - S1 city redo draft, not applied: 26f3ef8b-60e0-43cc-a408-f93e7e33d97a-0 (cities still mostly round).
 - S1 kings-on-thrones map draft, not applied: 1d2ad936-f05b-4330-9899-bde73d0e3a8c-0.
+- S1 kings map redo, not applied: 3b4d45b7-467e-4a5d-aa82-936663f66455-0 (d409d411 rejected: southern India cut off).
