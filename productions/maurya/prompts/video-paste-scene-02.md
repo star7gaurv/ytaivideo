@@ -1,4 +1,4 @@
-# Scene 2 video setup (Seedance 2.5) - DRAFT, not applied
+# Scene 2 video setup (Seedance 2.5) - S6-S17 set on nodes; S13-S17 not generated
 
 16:9, 720p, audio on, My Higgsfield account, no start frame, background sound only. About 7 Higgsfield credits per second.
 

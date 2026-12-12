@@ -27,9 +27,9 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 ## Live status (2026-12-12, read from ScreenWeaver and Higgsfield; supersedes older video, credit and next-step notes below)
 - Storyboard: 18 scenes, 216 shots; every shot has a panel except S205 (cut to black in the edit).
-- Video: Scene 1 (S1-S5) complete. Scene 2: S6-S12 generated, not reviewed; S13-S17 not generated. No videos for Scenes 3-18 in the Higgsfield history.
-- Higgsfield balance 40. S13-S17 need about 308 (estimate), about 268 short.
-- Next: owner reviews S6-S12 (check S12, its prompt had no motion or audio rules); then S13-S17 when credits allow.
+- Video: Scene 1 (S1-S5) complete. Scene 2: S6-S12 generated, not reviewed; S13-S17 nodes set up with prompts, not generated; S12 prompt completed, set to 11 s. Scene 3: S18-S20 (six shots) nodes set up with prompts, not generated. No videos for Scenes 3-18 in the Higgsfield history.
+- Higgsfield balance 40. S13-S17 need about 308 (estimate), S18-S20 about 182.
+- Next: owner reviews S6-S12 (regenerate S12 if wanted: its clip predates the motion and audio rules); then S13-S20 when credits allow.
 
 ## Current state (handoff 2026-12-10)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-17 (S1-S207); specs built for Scenes 4-17. S205 is a cut to black made in the edit. Scene 18 (S208-S213): panels in place (S210-S212 reused), awaiting owner approval (`prompts/scene-18-plan.md`).
