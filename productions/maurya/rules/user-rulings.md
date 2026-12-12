@@ -110,3 +110,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "go and read instructions given in the memory vault, go though the changes which are mentioned there. Follow them sincerely."
 - 2026-12-12: "keep one shot for S3 , do not create 3A, 3B,3C. work o other hots and fix thm". Applied as: no split; the existing S3A is the single shot; fix the other faulty shots; no new shots, nothing deleted.
 - 2026-12-12: "Yes, do both" - apply the drafts for S3A, S1, S13A, S13D; redo S9, S17, S8A as drafts.
+- 2026-12-12: "Yes, both" - apply S9 and S17 redo drafts; redo S8A once more.
