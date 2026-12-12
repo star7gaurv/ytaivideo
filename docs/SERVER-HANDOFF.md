@@ -25,6 +25,12 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - After every approval, ruling or change: vault first, then ScreenWeaver, then `python3 -I tools/compile_prompts.py --prod <slug> --check` and `python3 -I tools/lint.py productions/<slug>/specs/scene-NN.json`, then commit and push.
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
+## Live status (2026-12-12, read from ScreenWeaver and Higgsfield; supersedes older video, credit and next-step notes below)
+- Storyboard: 18 scenes, 216 shots; every shot has a panel except S205 (cut to black in the edit).
+- Video: Scene 1 (S1-S5) complete. Scene 2: S6-S12 generated, not reviewed; S13-S17 not generated. No videos for Scenes 3-18 in the Higgsfield history.
+- Higgsfield balance 40. S13-S17 need about 308 (estimate), about 268 short.
+- Next: owner reviews S6-S12 (check S12, its prompt had no motion or audio rules); then S13-S17 when credits allow.
+
 ## Current state (handoff 2026-12-10)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-17 (S1-S207); specs built for Scenes 4-17. S205 is a cut to black made in the edit. Scene 18 (S208-S213): panels in place (S210-S212 reused), awaiting owner approval (`prompts/scene-18-plan.md`).
 - Method since 2026-12-09: prompts set directly on shot panel generators with real references (city shots cite the Pataliputra masters and city sheet). See `rules/audit-2026-12-09.md`.

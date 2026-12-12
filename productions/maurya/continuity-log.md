@@ -61,3 +61,5 @@ Open issues first, then newest entries at the bottom. Entries before 2026-12-10:
 - Nodes/durations: S6 aiVideoGen-13c634a8 7 s; S7 aiVideoGen-56836f7c 6 s; S8 aiVideoGen-e9bedb81 4 s; S9 aiVideoGen-17b93b26 12 s; S10 aiVideoGen-9a651ea6 10 s; S11 aiVideoGen-b5c78352 8 s. 720p, 16:9, audio on.
 - Cost S6-S11: 329 Higgsfield credits (balance 397). S12-S17 need 336 more.
 - Not generated. Owner selects "My Higgsfield account" and presses Generate.
+- 2026-12-12 live check (ScreenWeaver + Higgsfield): S6-S12 videos generated (jobs S6 5c35dd60, S7 04cceb5d, S8 8e33dc40, S9 80690ac7, S10 ba830271, S11 0cfbf820, S12 0cccf52d), 720p; not viewed or heard. S13-S17 not generated. Higgsfield balance 40.
+- 2026-12-12 ISSUE (S12): node aiVideoGen-fc35aaf2 prompt holds only reference tokens: no motion instruction, no no-speech/no-music rules. Check the clip before accepting. An empty video node (aiVideoGen-88c7d838) is also on the Scene 2 canvas.
