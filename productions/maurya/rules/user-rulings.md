@@ -114,3 +114,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "Yes, apply" - S8A second redo draft applied.
 - 2026-12-12: "S1 shot india visual is good but the kingdom which is shown in the image i too unrealistic."
 - 2026-12-12: "look at the castle in this image. how kiddish it looks. they all look similar. i do not like it. Improvise it"
+- 2026-12-12: (S1, with a reference map image) "look at this image, produce something like this. instead of displaying kingdoms display kings sitting on throne in different region."
