@@ -31,8 +31,10 @@ Earlier rows: [[credits-archive]].
 | Scene 3 S18 panel redo, closer palace view (owner approved) | 8 | 2035 |
 | Scene 1 S1 video, Seedance 2.5, 1080p, 5 s (owner approved) | 574 | 2609 |
 | Boy Chandragupta clothed sheet for video (owner approved) | 8 | 2617 |
+| Scene 1-2 new-shot panels, 16 (owner approved) | 134 | 2751 |
+| Scene 1-2 fix drafts, 7, draft node | 26 | 2777 |
 
-Total: 2617 credits, about $13.09.
+Total: 2777 credits (dollar figure not recomputed).
 
 S1 720p trial (vid-75681d5f), Seedance 2.5, 5 s: paid on owner Higgsfield account, cost not shown. ScreenWeaver balance 21,008 -> 20,998 (10 credits, cause unverified).
 S2 720p (4 s), Seedance 2.5: started on owner Higgsfield account, cost not shown. ScreenWeaver balance 20,998 -> 20,988 (10 credits, cause unverified).

@@ -62,3 +62,17 @@ S3A becomes three 1.2 s shots, one per kingdom, for "हर राजा के�
 - S13D: bare arms, coarse sleeveless ancient Greek wool tunic pinned at one shoulder, no straps, shirt or buttons; keepsake is a round palm-sized unglazed clay disc on a leather cord.
 - S17: camera fixed; setting sun at frame LEFT edge; Alexander's horse in side profile with head to screen-left; army wheels left behind him.
 - S9: one elephant in foreground carrying exactly two men: Porus and a bare-chested driver in plain cotton.
+
+## Drafts (2026-12-12, draft node, awaiting owner approval, no shot changed)
+
+The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 26 credits. Prompts are in the ScreenWeaver draft-node history (node a50ef497-7480-4257-a079-cf92a222a38f-prod-gen).
+
+| Shot | Draft mediaId | Open point |
+|---|---|---|
+| S3A | 3529b013-86ae-49bf-8358-a1ec7056e022-0 | - |
+| S1 | 2cb02712-dc7c-48e3-b4c5-dbcd7bbf5238-0 | borders read as map lines, not ravines |
+| S8A | cb6fdb76-41a9-4fd0-beea-fea9accad667-0 | ship prows look Viking-like |
+| S13A | d1fd98d0-0294-4f20-a538-e77768db2b43-0 | - |
+| S13D | f1d3455a-2069-4cdf-a6ee-41c2161e11f5-0 | - |
+| S17 | ab919391-7fc9-4b81-af4c-0e9712e4698b-0 | Greek helmets and kit lean Roman |
+| S9 | d04f0106-3337-405a-9666-8c23e1d61651-0 | Indian infantry on the right bank looks Greek/Roman |
