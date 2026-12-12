@@ -1,4 +1,4 @@
-# Scene 2 fixes, drafts (2026-12-12; S8A restored; S13B draft awaiting owner approval)
+# Scene 2 fixes, drafts (2026-12-12; both applied)
 
 ## Director's notes, before drafting
 - BLOCKER S8A: the live scene skips Greece and Hydaspes (paragraph 2: about 20 s of narration against 12.2 s of live shots; 20.5 s with S8A). An approved panel already exists; restoring needs no generation.
@@ -25,3 +25,7 @@ SHOT: extreme long shot, high, warm late-afternoon light, one continuous real lo
 - Cause of the East Asian roofs: the MAGADHA KINGDOM reference sheet (52496fb3, story-gen) itself shows tiered roofs.
 - Notes on the draft: faults of the live panel gone (silver coins, one king matching his sheet, timber city). WARNING: two small tiered pavilions on the far skyline; king looks screen-right, the prompt asked screen-left. IDEA: the gilt high-backed throne reads slightly European.
 - On apply: set_shot_panel; new action text in shots/scene-02.md and live; live framing is inherited from the S13 chain (medium, dolly-in), so the continuation link must be cleared to set extreme-long, pan-right.
+
+## Applied (2026-12-12, owner: "Yes, apply it")
+- S13B (shotId 7e728914): panel d5e0e6d8; action text updated in vault and live; continuation link cleared; extreme-long, pan-right; shot panel prompt set to the draft prompt (custom).
+- S13C and S13D unlinked too, or they would have inherited S13B's framing: now extreme-long crane and close-up static, as in the vault.

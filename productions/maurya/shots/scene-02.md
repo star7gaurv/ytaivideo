@@ -42,7 +42,7 @@ Close-up of @characters.porus alone, facing screen-left, chin raised, answering 
 Extreme long shot: a mud-caked column of Greek soldiers winds down to the broad river Beas, marching away from the camera toward the far bank, at @places.beas_camp. Voice-over (V.O.): "{{VO:इसके बाद यूनानी दल}}"
 
 ## S13B | extreme-long | pan-right | 8.8s 
-Extreme long shot: across a broad river, the great walled timber city of Magadha; in the foreground of its royal hall @characters.dhananda, the Nanda king, sits on a golden throne among heaps of treasure, at @places.magadha_kingdom. The voice-over continues.
+Extreme long shot: across a broad river, the great walled timber city of Magadha; in the foreground, on the timber terrace of his royal hall, @characters.dhananda, the Nanda king, sits on his throne beside chests of treasure, at @places.magadha_kingdom. The voice-over continues.
 
 ## S13C | extreme-long | crane | 5.1s 
 Extreme long shot: rows of Nanda war elephants and infantry of @characters.nanda_soldier fill the plain to the horizon; in the foreground two Greek scouts crouch and stare in alarm. The voice-over continues.
