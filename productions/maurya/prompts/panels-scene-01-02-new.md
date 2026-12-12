@@ -39,5 +39,14 @@ SHOT: extreme long shot, high, from behind two Greek scouts crouching in the for
 SHOT: close-up, eye level. One Greek soldier, bare-headed, soaked brown tunic, holding a small plain clay keepsake with no figure or face on it, exactly two hands. LOCATION: rain-soaked Beas camp, tent cloth and grey river soft behind.
 
 ## Status (2026-12-12)
-Applied in ScreenWeaver; model set to nano-banana-2 (new shots defaulted to nano-banana-3). Not generated.
-Estimate: 100 credits for 12 panels (S1, S3A, S4A, S5, S8A, S9, S11A, S12A, S13, S13A, S14, S17). S12B, S13B, S13C, S13D cannot be estimated until the preceding panel exists (continuation chain); about 34 more, about 135 in total. Order: 12 first, then S12B and S13B, then S13C, then S13D. Awaiting owner approval.
+All 16 panels generated, 134 credits (owner-approved cap 150). Each viewed once.
+Passed: S4A, S5, S11A, S12A, S12B, S13, S13B, S13C, S14.
+Redo, clear faults (not yet approved):
+- S1: no subcontinent view, no borders dividing the land.
+- S8A: flat 3D render, not photoreal; war elephants in Greece.
+- S13A: column walks toward the camera, not away to the river.
+- S13D: modern-looking clothing; keepsake reads as a phone.
+- S17: Alexander faces screen-right, not screen-left toward the sunset.
+Minor, owner's choice:
+- S3A: black bar across the bottom of the frame.
+- S9: second warrior-like rider on the foreground elephants.
