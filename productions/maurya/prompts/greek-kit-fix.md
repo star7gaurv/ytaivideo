@@ -38,3 +38,7 @@ S140 redraft 747790d4-bb6d-4815-9b3a-27e22f920e6b-0 (5 credits): one sword, bare
 ## S140 applied; S138 draft (owner: "Yes, do both")
 S140 panel set to 747790d4 (app S148), panel prompt replaced.
 S138 draft e5364f25-2743-4f0b-a0af-acecf478a6a4-0 (5 credits): edit of current panel f0de396a; only the Macedonian side changed to blue banners and muted kit. Awaiting approval.
+
+## S138 applied (owner: "Yes, apply")
+Panel set to e5364f25 (app S146); panel prompt now describes blue banners and muted kit. Greek kit fix complete.
+Open: the S138 action line (story/scene-11.md, shots/scene-11.md, ScreenWeaver) still says "Greek bronze and red".

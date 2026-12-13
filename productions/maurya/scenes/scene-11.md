@@ -6,7 +6,7 @@ Generated from the spec file. Edit the JSON, not this file.
 |---|---|---|---|---|---|---|
 | S136 | frontier | medium | static |  | approved | da41992d-c534-4d87-aa8b-6d22a3327b2d-0 |
 | S137 | frontier | long | camera-follow |  | approved | fd0db5fc-3e60-4d67-8732-6203004811d8-0 |
-| S138 | frontier | extreme-long | static |  | approved | f0de396a-6e81-4e1c-bb63-995e5c76c431-0 |
+| S138 | frontier | extreme-long | static |  | approved | e5364f25-2743-4f0b-a0af-acecf478a6a4-0 |
 | S139 | frontier | medium-long | static |  | approved | 3516a11c-da14-495d-8797-06729206bc77-0 |
 | S140 | frontier | medium-long | static |  | approved | 747790d4-bb6d-4815-9b3a-27e22f920e6b-0 |
 | S141 | frontier | extreme-long | static |  | approved | 73d49d5e-ca14-45e0-9b35-287c73e240db-0 |
