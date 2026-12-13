@@ -182,3 +182,7 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - WARNING: S5 node prompt says backs to camera; the panel shows teacher and boy three-quarter front. Clip approved; check it against the panel in the edit.
 - WARNING: Scene 1 storyboard sound holds two voice-over clips (41.6 s against 24.7 s of shots); not heard. Kept S6, S7, S10, S11, S12 clips are not viewed or heard.
 - RESOLVED: the empty Text node (text-7e050711), added to Scene 1 production by a misclick, was deleted on 2026-12-13 (owner: "Yes, delete it").
+- 2026-12-13 Video preparation (owner: "complete it and rename video names as per shot name ... prepare all the things for video generation"). Renamed all 29 video nodes on the Scene 1 and 2 canvases to shot labels: "Video (5)" is now "S1", the old "Video" is now "S1 OLD - do not use". No credits spent.
+- Clip check (first frame against current panel; motion and sound not checked): S2, S3, S6, S7, S11, S12 match. S4 and S10 were made from panels since redrawn: moved to regenerate. S5 differs but the clip is approved and kept. Supersedes the earlier "not viewed" note for S6, S7, S10, S11, S12.
+- Applied: S4 node length 7 to 5 s; S10 node length 12 to 4 s and prompt states Porus is seen from behind; S5 node prompt corrected to the panel framing (closes the S5 prompt warning).
+- BLOCKER: Higgsfield balance 5; 693 needed for 99 s (728 with S1 regenerated inside ScreenWeaver).

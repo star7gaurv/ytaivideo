@@ -1,12 +1,14 @@
 # Video prompts, Scenes 1-2, final (2026-12-13)
 
-Seedance 2.5, 16:9, 720p, audio on, background sound only, credit source "My Higgsfield account". No start frame; the prompt cites the shot panel. About 7 Higgsfield credits per second. Supersedes video-scene-01-02.md and video-paste-scene-02.md. Labels are ScreenWeaver labels.
+Seedance 2.5, 16:9, 720p, audio on, background sound only, credit source "My Higgsfield account". No start frame; the prompt cites the shot panel. About 7 Higgsfield credits per second. Supersedes video-scene-01-02.md and video-paste-scene-02.md. Labels are ScreenWeaver labels. On 2026-12-13 every video node on both canvases was renamed to its shot label.
 
 Applied in ScreenWeaver on 2026-12-13: all nodes above exist with these prompts and lengths; not generated. S8 and S14 hold older clips that generation replaces (S8 4 s is shorter than the shot; the S14 clip predates the motion rules).
 
 ## Clips kept (not to be regenerated)
 
-S1 (job 8f3033b0, approved, outside ScreenWeaver), S2, S3, S4, S5 (approved), S6, S7, S10, S11, S12 (generated, not yet viewed or heard).
+S1 (job 8f3033b0, approved, outside ScreenWeaver), S2, S3, S5 (approved), S6, S7, S11, S12.
+
+Check of 2026-12-13 (first frame against the current panel only; motion and sound not checked): S2, S3, S6, S7, S11 and S12 match. S5 differs (clip shows both from behind, panel shows them three-quarter front); kept because the owner approved it. S4 and S10 were made from panels since redrawn and moved to "To generate".
 
 ## To generate
 
@@ -14,9 +16,11 @@ S1 (job 8f3033b0, approved, outside ScreenWeaver), S2, S3, S4, S5 (approved), S6
 |---|---|---|---|
 | S1A | 4 | 28 | 7dfe8a54 |
 | S3A | 4 | 28 | fb7117c6 |
+| S4 | 5 | 35 | 6d38392f |
 | S4A | 4 | 28 | 62ef8415 |
 | S8 | 7 | 49 | e9bedb81 |
 | S9 | 9 | 63 | 137d8fd1 |
+| S10 | 4 | 28 | 17b93b26 |
 | S13 | 4 | 28 | 0aa16096 |
 | S14 | 4 | 28 | fc35aaf2 |
 | S15 | 4 | 28 | 13a5fe2b |
@@ -30,9 +34,9 @@ S1 (job 8f3033b0, approved, outside ScreenWeaver), S2, S3, S4, S5 (approved), S6
 | S23 | 5 | 35 | af84a1d2 |
 | S24 | 4 | 28 | d9839d1c |
 | S25 | 4 | 28 | 5a48b9b1 |
-| Total | 90 | 630 | |
+| Total | 99 | 693 | |
 
-S1 only if it must sit inside ScreenWeaver: 5 s, 35 credits, node "Video (5)".
+S1 only if it must sit inside ScreenWeaver: 5 s, 35 credits, node "S1" (empty). The old node "S1 OLD - do not use" holds the superseded clip.
 
 ## Prompts
 
@@ -48,6 +52,11 @@ Gentle crane down toward the city, continuing the downward move of the shot befo
 Slow truck right. The king pushes the line of red stones forward across the sand map; the old minister points at the enemy fort; the general stays crouched and watches. Lamp flames flicker. Style: @#ad-text Open on exactly the composition of @#shot-2641de66-f41c-45d9-bc26-40c93a281d59-story-gen and keep its architecture, costumes, props and light as shown. Use @#05309d94-5777-4726-a4f1-26aa94fe723e-story-gen and @#d9216b9f-c0c8-499f-9d0e-b0c038970533-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (oil lamps, stones dragged through sand and cloth). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
 ```
 
+### S4 (5 s)
+```
+Slow crane up behind the mounted leader. He stays with his back to camera; the column marches away down the pass, dust rolling, cloak stirring. Style: @#ad-text Open on exactly the composition of @#shot-22eedda3-7163-48f3-873d-9d70423ba229-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen and @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (marching feet, hooves and wind). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
 ### S4A (4 s)
 ```
 Slow dolly out over the empty camp. Dust blows across the hoofprints and partly fills them; thin smoke lifts from the cold fire pits. No people or animals appear. Style: @#ad-text Open on exactly the composition of @#shot-5d11e962-e487-4e9f-8b26-09a97ef84cea-story-gen and keep its architecture, costumes, props and light as shown. Use @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (wind in the pass and blowing grit). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
@@ -56,6 +65,11 @@ Slow dolly out over the empty camp. Dust blows across the hoofprints and partly 
 ### S9 (9 s)
 ```
 Slow pan right. The column marches steadily down the road from the city gate, riders walking their horses, dust rising; ships rock on the blue sea. Style: @#ad-text Open on exactly the composition of @#shot-69e6f0ce-e3be-4b39-894c-862c392096f5-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (marching feet, hooves, shield rattle, sea wind and gulls). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S10 (4 s)
+```
+Slow pan left from behind Porus, who stays seated on his elephant, across the swollen river to the Greek bank. River races, banners and horses shift. Armies stay on their own banks. Style: @#ad-text Open on exactly the composition of @#shot-92ac951a-3ae4-41fb-b8bd-71be5c8caba8-story-gen and keep its architecture, costumes, props and light as shown. Use @#8f6ecfc9-4764-40e5-b4e8-7607219e29a6-story-gen and @#dc8fa33a-3e95-4840-b06b-122897d4e262-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (rushing river, wind, distant horses and thunder). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
 ```
 
 ### S13 (4 s)
@@ -107,3 +121,6 @@ Slow pan right over the camp. Heavy rain, smoke from cooking fires, a few bare-h
 ```
 Slow dolly out. Alexander, already turned from the river, rides forward toward screen-left and the low sun; the column follows him away from the camp. Style: @#ad-text Open on exactly the composition of @#shot-c3c8d07e-74cd-4f2a-9777-edfd149695b6-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen and @#e17dcf36-2c25-434f-b41a-ab7ead960230-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (hooves and boots in mud, river and wind). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
 ```
+
+## Kept node changed
+S5 node prompt corrected on 2026-12-13 to match the panel (approved clip unchanged): "The teacher and boy stand still as framed, the teacher gazing out over the land, the boy looking up at him".
