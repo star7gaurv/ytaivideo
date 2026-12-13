@@ -198,3 +198,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Voice-over starts: 0, 24.1, 43.4, 63.9, 86.1 s. The 25.1 s file in the Scene 2 group (Magadha / Nanda line) is not used. Scene 2's first narration file sits in the Scene 1 group.
 - Open: S8 clip is 4 s against a 6.5 s shot, so S9 starts about 2.3 s before its narration and S10 about 1.6 s early; in sync from S11. S6 is 0.4 s short, S7 0.6 s long. About 1.7 s of picture runs after the narration ends.
 - UNCONFIRMED: sound has not been listened to; only sample frames were viewed (about 27 s and 115 s).
+
+## 2026-12-13 Scene 2 voice nodes after the dialogue change
+- Shot text S12, S15, S16, S17 (ScreenWeaver labels) updated; the battle passage is split across narrator, ALEXANDER, PORUS, narrator.
+- Current nodes: sound-683c52d7 (narrator lead-in) and sound-542b4d05 ("Dialogue: ALEXANDER, PORUS, Voice-over"; no voices assigned yet; owner adds them).
+- Open: sound-752b7717 holds hand-pasted text with speaker names (would be read aloud). sound-542b4d05 and sound-21c5824c both carry the Beas paragraph (would be heard twice). Nothing deleted. Final edit audio and render still use the old narration.
