@@ -41,7 +41,7 @@ Earlier rows: [[credits-archive]].
 | S1 kings-on-map redo drafts, 2 | 6 | 2812 |
 | Scene 2 S13B redraw draft (d5e0e6d8), draft node | 5 | 2817 |
 
-Total: 2833 credits (dollar figure not recomputed).
+Total: 2855 credits (dollar figure not recomputed).
 
 S1 720p trial (vid-75681d5f), Seedance 2.5, 5 s: paid on owner Higgsfield account, cost not shown. ScreenWeaver balance 21,008 -> 20,998 (10 credits, cause unverified).
 S2 720p (4 s), Seedance 2.5: started on owner Higgsfield account, cost not shown. ScreenWeaver balance 20,998 -> 20,988 (10 credits, cause unverified).
@@ -52,3 +52,4 @@ Higgsfield S6-S12 (2026-12-12): 357 credits by balance difference (397 -> 40); n
 2026-12-13: S26 redraw draft, gpt-image-2.5-sunburst 1K, 5 credits (job e13e8fd0).
 2026-12-13: Seleucus sheet draft, gpt-image-2.5-sunburst 1K, 3 credits (job cf070b9f).
 2026-12-13: Seleucus sheet redraft, gpt-image-2.5-sunburst 1K, 3 credits (job d535c99e).
+2026-12-13: Greek kit drafts, gpt-image-2.5-sunburst 1K: S136 5, S137 5, S140 5, S142 7 = 22 credits.

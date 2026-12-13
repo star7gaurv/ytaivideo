@@ -155,3 +155,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Notes and sheet prompt in prompts/greek-kit-fix.md; S142 added to the affected shots. Owner approval pending; nothing generated.
 - Seleucus sheet draft 1 = cf070b9f (3 credits), bearded; awaiting owner decision. Not applied.
 - Seleucus sheet draft 2 = d535c99e (3 credits), recommended; awaiting approval. Not applied.
+- Seleucus sheet d535c99e applied to the element. Drafts S136/S137/S140/S142 made (22 credits), none applied; S140 needs a redraw.

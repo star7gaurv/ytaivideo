@@ -19,3 +19,14 @@ WARNING: boots look modern; helmet is crested, not Phrygian; hazy patch on the a
 Media d535c99e-6381-4037-ab26-91fb04b7e283-0, 3 credits. Recommended. Sandals, haze and helmet corrected (helmet is near-Phrygian with a forward-curling ridge). Not applied.
 Prompt changes from draft 1: open-toed strapped sandal-boots; Phrygian helmet described by shape; no haze.
 
+## Sheet applied (owner: "Yes, go ahead")
+d535c99e is the only reference of the SELEUCUS element (image node aiImageGen-61b5f9c0-ef59-4102-99a4-f5b0e5132dad); old node kept. The ScreenWeaver element description was not edited.
+
+## Shot drafts (2026-12-13, draft node; none applied)
+All prompts keep the standard photoreal style prefix, cite the new sheet and forbid Roman kit; full text is in the draft node versions.
+| Vault | App | Media | Verdict |
+|---|---|---|---|
+| S136 | S144 | da41992d-c534-4d87-aa8b-6d22a3327b2d-0 | Good. Seleucus in front, finger on the eastern map. |
+| S137 | S145 | fd0db5fc-3e60-4d67-8732-6203004811d8-0 | Good. Marches screen-right, blue banners. |
+| S140 | S148 | 09fb7c36-777a-4c52-a0ed-ea199373a59a-0 | BLOCKER: two swords; far bank has a Mediterranean hill town. |
+| S142 | S150 | 149012c8-4ba7-48c3-addc-305725997645-0 | Good. WARNING: temple-like tower on the distant hill. |
