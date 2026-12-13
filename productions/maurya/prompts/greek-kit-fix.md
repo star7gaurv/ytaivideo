@@ -41,4 +41,4 @@ S138 draft e5364f25-2743-4f0b-a0af-acecf478a6a4-0 (5 credits): edit of current p
 
 ## S138 applied (owner: "Yes, apply")
 Panel set to e5364f25 (app S146); panel prompt now describes blue banners and muted kit. Greek kit fix complete.
-Open: the S138 action line (story/scene-11.md, shots/scene-11.md, ScreenWeaver) still says "Greek bronze and red".
+S138 action line changed to "bronze and blue" (owner: "Yes, change it").

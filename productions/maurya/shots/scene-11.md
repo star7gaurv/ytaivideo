@@ -9,7 +9,7 @@ In a brief memory, the late conqueror's generals quarrel over a spread map near 
 Years later, @characters.seleucus rides east at the head of his army toward the Indus at @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
 
 ## S138 | extreme-long | none | 8s
-Across the river at @places.north_western_frontier_and_pataliputra_court, Greek bronze and red face Mauryan saffron and cream, war elephants looming behind the Mauryan lines. @characters.narrator keeps speaking
+Across the river at @places.north_western_frontier_and_pataliputra_court, Greek bronze and blue face Mauryan saffron and cream, war elephants looming behind the Mauryan lines. @characters.narrator keeps speaking
 
 ## S139 | medium-long | none | 7s
 @characters.chandragupta stands before his lines at @places.north_western_frontier_and_pataliputra_court. @characters.narrator (V.O.): "{{VO:इधर चंद्रगुप्त सिंधु}}"

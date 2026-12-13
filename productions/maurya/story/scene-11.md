@@ -2,7 +2,7 @@
 
 Scene id `68b9ef76-c2f7-4d63-92d2-0d1fea2470d9`. Place: NORTH-WESTERN FRONTIER AND PATALIPUTRA COURT. Shots: [[../shots/scene-11]].
 
-ACTION: Brief memory: Alexander's generals quarrel over a spread map. Years later, Seleucus rides east at the head of his army toward the Indus. Across the river, Greek bronze and red face Mauryan saffron and cream, war elephants looming behind the Mauryan lines.
+ACTION: Brief memory: Alexander's generals quarrel over a spread map. Years later, Seleucus rides east at the head of his army toward the Indus. Across the river, Greek bronze and blue face Mauryan saffron and cream, war elephants looming behind the Mauryan lines.
 
 NARRATOR (V.O.) (steady, assured):
 पश्चिम से आने वाली उस चुनौती का नाम था सेल्यूकस। वह उसी सिकंदर का सेनापति था, जिसे कभी ब्यास के तट से लौटना पड़ा था। लगभग 323 ईसा पूर्व में सिकंदर की मृत्यु हुई तो उसके सेनापतियों में साम्राज्य के लिए लंबा संघर्ष छिड़ा। समय के साथ पूर्व का विशाल भाग सेल्यूकस के हाथ आया, और अब उसकी दृष्टि भारत की सीमा पर थी।
