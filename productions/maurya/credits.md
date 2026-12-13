@@ -39,6 +39,7 @@ Earlier rows: [[credits-archive]].
 | S1 city redo draft | 5 | 2803 |
 | S1 kings-on-map draft | 3 | 2806 |
 | S1 kings-on-map redo drafts, 2 | 6 | 2812 |
+| S25 retreat draft | 7 | 2819 |
 | Scene 2 S13B redraw draft (d5e0e6d8), draft node | 5 | 2817 |
 
 Total: 2865 credits (dollar figure not recomputed).

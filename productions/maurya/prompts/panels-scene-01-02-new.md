@@ -87,3 +87,4 @@ The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 
 - S1 kings-on-thrones map draft, not applied: 1d2ad936-f05b-4330-9899-bde73d0e3a8c-0.
 - S1 kings map redo, not applied: 3b4d45b7-467e-4a5d-aa82-936663f66455-0 (d409d411 rejected: southern India cut off).
 - Applied 2026-12-12 ("Yes, apply S1"): S1 3b4d45b7-467e-4a5d-aa82-936663f66455-0. S1 action text rewritten to match ("Yes, rewrite it"); panel prompt still the earlier custom text, so regenerating the panel would not reproduce it.
+- S25 retreat draft, not applied: 905dcaf2-936d-42d8-b367-37e55aa3fdba-0.

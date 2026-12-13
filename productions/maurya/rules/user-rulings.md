@@ -122,3 +122,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "you must update this all rule in rule book or in instrctions or in main md file" - same art style (real cinematic), project skills (continuity, director) used every time, whole-video observation. Added to CLAUDE.md "Film rules".
 - 2026-12-12: "and you must oberserve the as one film so that you have the complete context everytime" - CLAUDE.md film rule 1; `film-overview.md` is the whole-film map.
 - 2026-12-12: "director's notes must be before draft as well for next generations so that we can understand the opinions where the video is heading is anything missing or is script synced with the shots? must check this as well. be an observer." CLAUDE.md film rule 4.
+- 2026-12-13: "In S25 sikender and his army should be seen going back from jhelum. Sikender in the front and army in the back" (river kept as Beas per script and voice-over; told owner).
