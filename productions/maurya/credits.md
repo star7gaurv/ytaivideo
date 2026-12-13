@@ -56,3 +56,4 @@ Higgsfield S6-S12 (2026-12-12): 357 credits by balance difference (397 -> 40); n
 2026-12-13: Greek kit drafts, gpt-image-2.5-sunburst 1K: S136 5, S137 5, S140 5, S142 7 = 22 credits.
 2026-12-13: S140 redraft, gpt-image-2.5-sunburst 1K, 5 credits (job 747790d4).
 2026-12-13: S138 banner fix draft, gpt-image-2.5-sunburst 1K, 5 credits (job e5364f25).
+2026-12-13: S154 Brahmi redraw draft, gpt-image-2.5-sunburst 1K, 7 credits (job 69b23cb7).

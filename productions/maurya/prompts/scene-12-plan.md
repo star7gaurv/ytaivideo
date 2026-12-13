@@ -17,3 +17,7 @@ S157 0c90657c-d46a-47c8-9e14-1410d7981205-0 scholar with palm-leaf bundle: good.
 
 ## Approved 2026-12-09 (owner: "approve")
 S154 redone a8f4a163-f913-4e13-adaa-5d499a1f4249-0 (7 credits, total 1414): angular early-Brahmi-style script, no Devanagari headline bars; a few glyphs resemble Latin letters, accepted. Scene 12 approved; specs/scene-12.json and scenes/scene-12.md built, lint clean.
+
+## 2026-12-13 - Fix batch (owner: "Yes, both")
+- Black bars cropped off S150 and S151 (ffmpeg/ImageMagick, 0 credits): new panels imp-de50949496249e04-p1 and imp-4f81c33d6cb30975-p1 (replace c27bd4d9 and b78fd0ac).
+- S154 (app S162) Brahmi draft 69b23cb7-5342-4e03-a70d-0e7647da1a2b-0 (7 credits, gpt-image-2.5-sunburst 1K): current panel a8f4a163 as base plus a Noto Sans Brahmi rendering (imp-9ab574e425e3495f-p1) of "siddham idam tadakam / sudarsanam girinagarad api / mrttikopalavistarayamocchraya". Letters follow the reference; two anusvara dots are missing on line 1; the letter forms are older than about 150 CE. NOT applied; awaiting approval.

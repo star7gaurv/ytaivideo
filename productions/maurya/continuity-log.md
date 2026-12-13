@@ -160,3 +160,12 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Applied S140. S138 draft e5364f25 awaiting approval. WARNING: S139 background is a flat wide river, unlike the mountain frontier in S138 and S140.
 - Applied S138; Greek kit fix (S136-S138, S140, S142) complete. Open: S138 action line still says "bronze and red"; S139 river background differs from the frontier.
 - S138 action line changed to "Greek bronze and blue" (story, shots, ScreenWeaver script and shot). Owner approved.
+
+## 2026-12-13 - Fix batch: labels, bars, S154 draft
+- Vault to app labels (app = vault + 8): S143=S151, S150=S158, S151=S159, S154=S162, S197=S205, S201=S209. This log uses vault labels.
+- Applied (owner: "Yes, both"): black bars cropped off S150 and S151; panels replaced in ScreenWeaver.
+- S154: Brahmi redraw draft 69b23cb7 (7 credits), awaiting approval. Supersedes the 2026-12-09 acceptance of a8f4a163, which carries Cyrillic-like letters.
+- WARNING: S149 map insert shows the modern outline of India; redraw not approved.
+- IDEA: the S153 lake panel is paler than its warm neighbours; grade in the edit.
+- WARNING: two sessions used the village draft node at the same time. The S154 draft was made on node aiImageGen-df564cbf in the same group; the village node's S25 prompt was restored.
+- Still open from the batch: S143 (bars), S197 (grey band), S201 (painted relief atlas).
