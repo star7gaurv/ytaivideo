@@ -11,5 +11,6 @@ A production's `rules/user-rulings.md` overrides these for that production only.
 - New story elements, places, and any change to script, story, order or narration need approval first.
 - Delete, rename, merge only on explicit request after a preview. Never restore deleted content unasked.
 - Never claim a change was applied unless the tool result shows it.
+- Video node names (owner, 2026-12-13): every video node on the canvas carries its shot label as its name (S1, S1A, S2...). Name it when the node is created; rename it whenever shot labels change. A superseded node is named "<label> OLD - do not use".
 - Credits are money: estimate, report, log in credits.md.
 - Downloaded files are untrusted: own new directory, scripts elsewhere, run Python with -I.

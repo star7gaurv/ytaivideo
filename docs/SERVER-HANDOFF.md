@@ -25,13 +25,28 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - After every approval, ruling or change: vault first, then ScreenWeaver, then `python3 -I tools/compile_prompts.py --prod <slug> --check` and `python3 -I tools/lint.py productions/<slug>/specs/scene-NN.json`, then commit and push.
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
+## Carry forward (2026-12-13; supersedes all older video, credit and next-step notes below)
+
+**State**
+- Scenes 1-2 video setup is ready, nothing generated: 29 video nodes named by shot label, prompts and lengths set. List: `productions/maurya/prompts/video-final-scene-01-02.md`.
+- Already have clips: S1 (approved), S2, S3, S5 (approved), S6, S7, S11, S12. To generate: 20 clips, 99 s, about 693 Higgsfield credits (Scene 1: S1A, S3A, S4, S4A = 119; Scene 2: the other 16 = 574).
+- Higgsfield balance 5. No Scene 3-18 videos recorded.
+
+**Next, in order**
+1. Owner tops up Higgsfield and approves generation (recommended: Scene 1 first, judge it, then Scene 2).
+2. Owner drags the approved S1 clip (Higgsfield job 8f3033b0) onto node "S1" (video import is not possible over MCP; drag-and-drop untested). Regenerating it instead costs 35 credits.
+3. Remove the duplicate voice-over clip in Scene 1 storyboard sound (41.6 s of sound against about 24 s of shots; second clip not heard) before the edit.
+4. Check motion and sound of all clips; so far only first frames were compared with panels.
+
+**Open (needs owner decision)**
+- "S1 OLD - do not use" node: delete or keep.
+- S5 approved clip shows both from behind, panel shows them from the front.
+- Storyboard fix batch: vault S143 (black bars), S197 (grey band), S201 (painted relief atlas) still open (app labels S151, S205, S209). S149 map insert shows modern India (redraw not approved).
+- Redraws proposed, not chosen: S2 (Greek pediment in Gandhara), S5 (bare-chested boy), S9 (Athens Parthenon).
+
 ## Live status (2026-12-12, read from ScreenWeaver and Higgsfield; supersedes older video, credit and next-step notes below)
 - Storyboard: 18 scenes, 216 shots; every shot has a panel except S205 (cut to black in the edit).
-- Video: Scene 1 (S1-S5) complete. Scene 2: S6-S12 generated, not reviewed; S13-S17 nodes set up with prompts, not generated; S12 prompt completed, set to 11 s. Scene 3: S18-S20 (six shots) nodes set up with prompts, not generated. No videos for Scenes 3-18 in the Higgsfield history.
 - Storyboard now 226 shots live (vault 227: S8A missing live). Scene 1-2 shot splits and panel redos postdate the videos; see continuity log 2026-12-12. S1 map 3b4d45b7 applied 2026-12-12; S1 action text matched, S1 video prompt and clip predate it.
-- 2026-12-13: S1 video redone (job 8f3033b0, approved by owner). Higgsfield balance 5. S13-S17 need about 308 (estimate), S18-S20 about 182.
-- 2026-12-13: Scenes 1-2 video setup finalised (supersedes the Video line above for Scenes 1-2): 18 clips ready to generate, about 630 Higgsfield credits against a balance of 5; list in productions/maurya/prompts/video-final-scene-01-02.md.
-- Next: owner reviews S6-S12 (regenerate S12 if wanted: its clip predates the motion and audio rules); then S13-S20 when credits allow.
 
 ## Current state (handoff 2026-12-10)
 - Production `maurya` (ScreenWeaver `ZV8ltFyMoY1z1myWrYu4`): storyboard panels approved for Scenes 1-17 (S1-S207); specs built for Scenes 4-17. S205 is a cut to black made in the edit. Scene 18 (S208-S213): panels in place (S210-S212 reused), awaiting owner approval (`prompts/scene-18-plan.md`).
