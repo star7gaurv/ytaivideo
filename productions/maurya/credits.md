@@ -61,3 +61,4 @@ S1 video redo (new map), Seedance 2.5, 720p, 5 s, job 8f3033b0: 35 Higgsfield cr
 2026-12-13: S1 node (5a2d388b) read with output vid-8a2c5887, model "happywan", 8 s, 720p, audio on (vault spec: Seedance 2.5, 5 s). Credits UNCONFIRMED; clip not yet reviewed or approved. The new audio wording is still unproven on Seedance 2.5.
 
 2026-12-13 (read from ScreenWeaver, not reviewed): 27 of 28 Scene 1-2 video nodes have output (S25 none). HappyWan: S1, S1A, S3A, S4A, S9, S13, S15-S24. Seedance 2.5: S2-S8, S10-S12, S14, of which S4, S8, S10, S14 are the older clips to replace. Balance shown 18,671 (20,411 recorded earlier); per-clip cost UNCONFIRMED.
+2026-12-13: two Eleven v4 dialogue takes by the owner (45.4 s, 45.8 s), 9 ScreenWeaver credits each as shown in the library; balance shown 18,647.
