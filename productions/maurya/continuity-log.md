@@ -157,3 +157,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Seleucus sheet draft 2 = d535c99e (3 credits), recommended; awaiting approval. Not applied.
 - Seleucus sheet d535c99e applied to the element. Drafts S136/S137/S140/S142 made (22 credits), none applied; S140 needs a redraw.
 - Applied S136, S137, S142 Greek kit panels. S140 redraft 747790d4 awaiting approval.
+- Applied S140. S138 draft e5364f25 awaiting approval. WARNING: S139 background is a flat wide river, unlike the mountain frontier in S138 and S140.

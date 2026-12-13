@@ -34,3 +34,7 @@ All prompts keep the standard photoreal style prefix, cite the new sheet and for
 ## Applied (owner: "Yes, do that")
 S136, S137, S142 panels set (app S144, S145, S150); panel prompts replaced with the draft prompts.
 S140 redraft 747790d4-bb6d-4815-9b3a-27e22f920e6b-0 (5 credits): one sword, bare Indus bank, faces screen-right. Awaiting approval. Prompt: draft-node version, "EXACTLY ONE sword ... far bank wild and empty".
+
+## S140 applied; S138 draft (owner: "Yes, do both")
+S140 panel set to 747790d4 (app S148), panel prompt replaced.
+S138 draft e5364f25-2743-4f0b-a0af-acecf478a6a4-0 (5 credits): edit of current panel f0de396a; only the Macedonian side changed to blue banners and muted kit. Awaiting approval.
