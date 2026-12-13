@@ -58,3 +58,4 @@ Higgsfield S6-S12 (2026-12-12): 357 credits by balance difference (397 -> 40); n
 2026-12-13: S138 banner fix draft, gpt-image-2.5-sunburst 1K, 5 credits (job e5364f25).
 2026-12-13: S154 Brahmi redraw draft, gpt-image-2.5-sunburst 1K, 7 credits (job 69b23cb7).
 S1 video redo (new map), Seedance 2.5, 720p, 5 s, job 8f3033b0: 35 Higgsfield credits (balance 40 -> 5). Not counted in the ScreenWeaver total.
+2026-12-13: S1 node (5a2d388b) read with output vid-8a2c5887, model "happywan", 8 s, 720p, audio on (vault spec: Seedance 2.5, 5 s). Credits UNCONFIRMED; clip not yet reviewed or approved. The new audio wording is still unproven on Seedance 2.5.
