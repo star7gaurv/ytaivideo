@@ -57,3 +57,4 @@ Higgsfield S6-S12 (2026-12-12): 357 credits by balance difference (397 -> 40); n
 2026-12-13: S140 redraft, gpt-image-2.5-sunburst 1K, 5 credits (job 747790d4).
 2026-12-13: S138 banner fix draft, gpt-image-2.5-sunburst 1K, 5 credits (job e5364f25).
 2026-12-13: S154 Brahmi redraw draft, gpt-image-2.5-sunburst 1K, 7 credits (job 69b23cb7).
+S1 video redo (new map), Seedance 2.5, 720p, 5 s, job 8f3033b0: 35 Higgsfield credits (balance 40 -> 5). Not counted in the ScreenWeaver total.
