@@ -144,3 +144,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Owner: "Yes, fix framing". S11A, S12A, S12B, S13A unlinked from their chains and set live: medium dolly-in, close-up dolly-in, close-up dolly-in, extreme-long crane. No credits.
 - Verified with list_shots: all 20 Scene 2 shots match the vault's framing, camera movement and duration. Supersedes the "Still mismatched live" note.
 - Open: Magadha reference sheet roofs.
+
+## 2026-12-13 - Magadha sheet redraw drafted
+- Draft b0aa5baf (prompts/magadha-sheet-draft.md), 5 credits, awaiting approval.
+- Finding (WARNING): approved panels S1A and S26 show the same tiered palace as the old sheet.
+
