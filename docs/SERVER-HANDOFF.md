@@ -29,12 +29,12 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 **State**
 - Scenes 1-2 video setup is ready, nothing generated: 28 video nodes named by shot label, prompts and lengths set. List: `productions/maurya/prompts/video-final-scene-01-02.md`.
-- Already have clips: S1 (approved), S2, S3, S5 (approved), S6, S7, S11, S12. To generate: 20 clips, 99 s, about 693 Higgsfield credits (Scene 1: S1A, S3A, S4, S4A = 119; Scene 2: the other 16 = 574).
-- Higgsfield balance 5. No Scene 3-18 videos recorded.
+- Already have clips: S1 (approved), S2, S3, S5 (approved), S6, S7, S11, S12. To generate: 20 clips, 99 s, about 4,630 ScreenWeaver credits, estimate UNCONFIRMED (Scene 1: S1A, S3A, S4, S4A = about 800; Scene 2: the other 16, 82 s, about 3,840). No Higgsfield for video (ruling 2026-12-13).
+- ScreenWeaver balance 20,411. The video runs listed in the Library all show "Failed, 0 cr" (S1, S5, S8, S11, S12 inputs); reason not read. No Scene 3-18 videos recorded.
 
 **Next, in order**
-1. Owner tops up Higgsfield and approves generation (recommended: Scene 1 first, judge it, then Scene 2).
-2. Owner drags the approved S1 clip (Higgsfield job 8f3033b0) onto node "S1" (video import is not possible over MCP; drag-and-drop untested). Regenerating it instead costs 35 credits.
+1. Owner generates one short clip (S1A) on the Production canvas with ScreenWeaver credits, to confirm a run succeeds and its price; then the rest (Scene 1 first, judge it, then Scene 2).
+2. Owner drags the approved S1 clip (Higgsfield job 8f3033b0) onto node "S1" (video import is not possible over MCP; drag-and-drop untested). Regenerating it instead costs about 230 ScreenWeaver credits.
 3. Remove the duplicate voice-over clip in Scene 1 storyboard sound (41.6 s of sound against about 24 s of shots; second clip not heard) before the edit.
 4. Check motion and sound of all clips; so far only first frames were compared with panels.
 

@@ -1,6 +1,6 @@
 # Video prompts, Scenes 1-2, final (2026-12-13)
 
-Seedance 2.5, 16:9, 720p, audio on, background sound only, credit source "My Higgsfield account". No start frame; the prompt cites the shot panel. About 7 Higgsfield credits per second. Supersedes video-scene-01-02.md and video-paste-scene-02.md. Labels are ScreenWeaver labels. On 2026-12-13 every video node on both canvases was renamed to its shot label.
+Seedance 2.5, 16:9, 720p, audio on, background sound only, credit source: ScreenWeaver credits (owner ruling 2026-12-13; no Higgsfield). No start frame; the prompt cites the shot panel. About 47 ScreenWeaver credits per second (UNCONFIRMED: one 234-credit hold on the S1 run, 5 s node). Supersedes video-scene-01-02.md and video-paste-scene-02.md. Labels are ScreenWeaver labels. On 2026-12-13 every video node on both canvases was renamed to its shot label.
 
 Applied in ScreenWeaver on 2026-12-13: all nodes above exist with these prompts and lengths; not generated. S8 and S14 hold older clips that generation replaces (S8 4 s is shorter than the shot; the S14 clip predates the motion rules).
 
@@ -14,29 +14,29 @@ Check of 2026-12-13 (first frame against the current panel only; motion and soun
 
 | Shot | Seconds | Credits | Node |
 |---|---|---|---|
-| S1A | 4 | 28 | 7dfe8a54 |
-| S3A | 4 | 28 | fb7117c6 |
-| S4 | 5 | 35 | 6d38392f |
-| S4A | 4 | 28 | 62ef8415 |
-| S8 | 7 | 49 | e9bedb81 |
-| S9 | 9 | 63 | 137d8fd1 |
-| S10 | 4 | 28 | 17b93b26 |
-| S13 | 4 | 28 | 0aa16096 |
-| S14 | 4 | 28 | fc35aaf2 |
-| S15 | 4 | 28 | 13a5fe2b |
-| S16 | 5 | 35 | 2164aa92 |
-| S17 | 5 | 35 | 88c7d838 |
-| S18 | 4 | 28 | a40c46e4 |
-| S19 | 9 | 63 | a9deb1e7 |
-| S20 | 6 | 42 | 89c65140 |
-| S21 | 4 | 28 | 7e593beb |
-| S22 | 4 | 28 | e1cea790 |
-| S23 | 5 | 35 | af84a1d2 |
-| S24 | 4 | 28 | d9839d1c |
-| S25 | 4 | 28 | 5a48b9b1 |
-| Total | 99 | 693 | |
+| S1A | 4 | ~190 | 7dfe8a54 |
+| S3A | 4 | ~190 | fb7117c6 |
+| S4 | 5 | ~230 | 6d38392f |
+| S4A | 4 | ~190 | 62ef8415 |
+| S8 | 7 | ~330 | e9bedb81 |
+| S9 | 9 | ~420 | 137d8fd1 |
+| S10 | 4 | ~190 | 17b93b26 |
+| S13 | 4 | ~190 | 0aa16096 |
+| S14 | 4 | ~190 | fc35aaf2 |
+| S15 | 4 | ~190 | 13a5fe2b |
+| S16 | 5 | ~230 | 2164aa92 |
+| S17 | 5 | ~230 | 88c7d838 |
+| S18 | 4 | ~190 | a40c46e4 |
+| S19 | 9 | ~420 | a9deb1e7 |
+| S20 | 6 | ~280 | 89c65140 |
+| S21 | 4 | ~190 | 7e593beb |
+| S22 | 4 | ~190 | e1cea790 |
+| S23 | 5 | ~230 | af84a1d2 |
+| S24 | 4 | ~190 | d9839d1c |
+| S25 | 4 | ~190 | 5a48b9b1 |
+| Total | 99 | ~4,630 | |
 
-S1 only if it must sit inside ScreenWeaver: 5 s, 35 credits, node "S1" (empty). The superseded "S1 OLD - do not use" node was deleted on 2026-12-13.
+S1 only if it must sit inside ScreenWeaver: 5 s, about 230 ScreenWeaver credits, node "S1" (empty). The superseded "S1 OLD - do not use" node was deleted on 2026-12-13.
 
 ## Prompts
 
