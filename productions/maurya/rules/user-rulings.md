@@ -126,3 +126,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-13: "S33 Is done by by mistake... change it back to previous shot. undo it". S33 panel restored to 02522439-1c42-41cf-b4cf-76d012ed40f8-0 (replaces angle test db26553c-c6f1-4524-9bde-50fca70adf72-0).
 - 2026-12-13: "Approve S1": S1 video (Higgsfield job 8f3033b0-81f9-4e3b-adff-0741850ee7f2, 720p, 5 s, from map panel d45d5421) approved. It replaces the earlier S1 clip.
 - 2026-12-13: "add in rulebook that vodeo node name should be as per shot name". Studio-wide rule in studio/rules/global-rules.md; all 29 Scene 1-2 video nodes already renamed.
+- 2026-12-13: "delete s1 old video node". The superseded node "S1 OLD - do not use" (Scene 1 production) deleted.

@@ -36,7 +36,7 @@ Check of 2026-12-13 (first frame against the current panel only; motion and soun
 | S25 | 4 | 28 | 5a48b9b1 |
 | Total | 99 | 693 | |
 
-S1 only if it must sit inside ScreenWeaver: 5 s, 35 credits, node "S1" (empty). The old node "S1 OLD - do not use" holds the superseded clip.
+S1 only if it must sit inside ScreenWeaver: 5 s, 35 credits, node "S1" (empty). The superseded "S1 OLD - do not use" node was deleted on 2026-12-13.
 
 ## Prompts
 

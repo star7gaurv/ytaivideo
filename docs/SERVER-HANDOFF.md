@@ -28,7 +28,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 ## Carry forward (2026-12-13; supersedes all older video, credit and next-step notes below)
 
 **State**
-- Scenes 1-2 video setup is ready, nothing generated: 29 video nodes named by shot label, prompts and lengths set. List: `productions/maurya/prompts/video-final-scene-01-02.md`.
+- Scenes 1-2 video setup is ready, nothing generated: 28 video nodes named by shot label, prompts and lengths set. List: `productions/maurya/prompts/video-final-scene-01-02.md`.
 - Already have clips: S1 (approved), S2, S3, S5 (approved), S6, S7, S11, S12. To generate: 20 clips, 99 s, about 693 Higgsfield credits (Scene 1: S1A, S3A, S4, S4A = 119; Scene 2: the other 16 = 574).
 - Higgsfield balance 5. No Scene 3-18 videos recorded.
 
@@ -39,7 +39,6 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 4. Check motion and sound of all clips; so far only first frames were compared with panels.
 
 **Open (needs owner decision)**
-- "S1 OLD - do not use" node: delete or keep.
 - S5 approved clip shows both from behind, panel shows them from the front.
 - Storyboard fix batch: vault S143 (black bars), S197 (grey band), S201 (painted relief atlas) still open (app labels S151, S205, S209). S149 map insert shows modern India (redraw not approved).
 - Redraws proposed, not chosen: S2 (Greek pediment in Gandhara), S5 (bare-chested boy), S9 (Athens Parthenon).

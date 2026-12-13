@@ -186,3 +186,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Clip check (first frame against current panel; motion and sound not checked): S2, S3, S6, S7, S11, S12 match. S4 and S10 were made from panels since redrawn: moved to regenerate. S5 differs but the clip is approved and kept. Supersedes the earlier "not viewed" note for S6, S7, S10, S11, S12.
 - Applied: S4 node length 7 to 5 s; S10 node length 12 to 4 s and prompt states Porus is seen from behind; S5 node prompt corrected to the panel framing (closes the S5 prompt warning).
 - BLOCKER: Higgsfield balance 5; 693 needed for 99 s (728 with S1 regenerated inside ScreenWeaver).
+- RESOLVED 2026-12-13: node "S1 OLD - do not use" (aiVideoGen-28205dd2) deleted on request; its clip vid-75681d5f remains in the Generation Center. Closes the old-clip S1 warning; the approved S1 clip (job 8f3033b0) is still not on node "S1". No credits spent.
