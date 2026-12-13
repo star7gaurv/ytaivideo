@@ -148,4 +148,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 ## 2026-12-13 - Magadha sheet redraw drafted
 - Draft b0aa5baf (prompts/magadha-sheet-draft.md), 5 credits, awaiting approval.
 - Finding (WARNING): approved panels S1A and S26 show the same tiered palace as the old sheet.
-
+- Sheet applied (owner: "Yes, apply, redraw"). S1A and S26 drafts awaiting approval. Two video nodes still link to the old sheet node; not changed.

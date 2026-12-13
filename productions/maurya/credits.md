@@ -41,7 +41,7 @@ Earlier rows: [[credits-archive]].
 | S1 kings-on-map redo drafts, 2 | 6 | 2812 |
 | Scene 2 S13B redraw draft (d5e0e6d8), draft node | 5 | 2817 |
 
-Total: 2822 credits (dollar figure not recomputed).
+Total: 2827 credits (dollar figure not recomputed).
 
 S1 720p trial (vid-75681d5f), Seedance 2.5, 5 s: paid on owner Higgsfield account, cost not shown. ScreenWeaver balance 21,008 -> 20,998 (10 credits, cause unverified).
 S2 720p (4 s), Seedance 2.5: started on owner Higgsfield account, cost not shown. ScreenWeaver balance 20,998 -> 20,988 (10 credits, cause unverified).
@@ -49,3 +49,4 @@ Higgsfield account (separate from the totals above), from its transaction list, 
 S5 (8 s): 56 Higgsfield credits (job 9d876744).
 Higgsfield S6-S12 (2026-12-12): 357 credits by balance difference (397 -> 40); not checked against the transaction list.
 2026-12-13: MAGADHA KINGDOM sheet draft, gpt-image-2.5-sunburst 1K, 5 credits (job b0aa5baf).
+2026-12-13: S26 redraw draft, gpt-image-2.5-sunburst 1K, 5 credits (job e13e8fd0).
