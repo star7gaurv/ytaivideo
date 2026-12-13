@@ -5,7 +5,7 @@ Read this every session before judging any shot. Read time = spoken words / 2.4 
 | Scene | Title | Shots | Shot s | Words | Read s | Gap s |
 |---|---|---|---|---|---|---|
 | 1 | EXT. KINGDOMS OF ANCIENT INDIA AND NORTH-WESTERN PASS - DAWN | 8 | 24 | 51 | 21 | +3 |
-| 2 | EXT. THE INDUS, THE JHELUM AND THE BEAS - MONTAGE, DAY TO DUSK | 20 | 99 | 213 | 89 | +10 |
+| 2 | EXT. THE INDUS, THE JHELUM AND THE BEAS - MONTAGE, DAY TO DUSK | 20 | 99 | 211 | 88 | +11 |
 | 3 | INT. NANDA COURT, PATALIPUTRA - DAY | 22 | 110 | 207 | 86 | +24 |
 | 4 | EXT. VILLAGE GROUND BESIDE A TREE - AFTERNOON TO DUSK | 25 | 157 | 379 | 158 | -1 |
 | 5 | EXT./INT. TAKSHASHILA - MONTAGE, PASSING YEARS | 10 | 60 | 155 | 65 | -5 |
@@ -22,7 +22,7 @@ Read this every session before judging any shot. Read time = spoken words / 2.4 
 | 16 | EXT. ROCK EDICTS, ROADSIDES AND SEASHORE - MORNING | 10 | 60 | 130 | 54 | +6 |
 | 17 | EXT. PARADE GROUND, PATALIPUTRA - DAY | 8 | 36 | 61 | 25 | +10 |
 | 18 | EXT. THE LION CAPITAL, SARNATH, TO PRESENT-DAY INDIA - SUNRISE | 6 | 32 | 66 | 28 | +4 |
-| All | | 227 | 1261 | 2751 | 1146 | +114 |
+| All | | 227 | 1261 | 2749 | 1145 | +115 |
 
 ## Story beats in order
 
