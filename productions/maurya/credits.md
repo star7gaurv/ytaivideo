@@ -59,3 +59,5 @@ Higgsfield S6-S12 (2026-12-12): 357 credits by balance difference (397 -> 40); n
 2026-12-13: S154 Brahmi redraw draft, gpt-image-2.5-sunburst 1K, 7 credits (job 69b23cb7).
 S1 video redo (new map), Seedance 2.5, 720p, 5 s, job 8f3033b0: 35 Higgsfield credits (balance 40 -> 5). Not counted in the ScreenWeaver total.
 2026-12-13: S1 node (5a2d388b) read with output vid-8a2c5887, model "happywan", 8 s, 720p, audio on (vault spec: Seedance 2.5, 5 s). Credits UNCONFIRMED; clip not yet reviewed or approved. The new audio wording is still unproven on Seedance 2.5.
+
+2026-12-13 (read from ScreenWeaver, not reviewed): 27 of 28 Scene 1-2 video nodes have output (S25 none). HappyWan: S1, S1A, S3A, S4A, S9, S13, S15-S24. Seedance 2.5: S2-S8, S10-S12, S14, of which S4, S8, S10, S14 are the older clips to replace. Balance shown 18,671 (20,411 recorded earlier); per-clip cost UNCONFIRMED.
