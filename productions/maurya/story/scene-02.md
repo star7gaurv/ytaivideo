@@ -18,7 +18,7 @@ PORUS:
 जैसा एक राजा दूसरे राजा के साथ करता है।
 
 NARRATOR (V.O.):
-इस स्वाभिमान से प्रभावित होकर विजेता ने उनका राज्य वापस कर दिया।
+इस स्वाभिमान से प्रभावित होकर सिकंदर ने उनका राज्य वापस कर दिया।
 
 ACTION: The rain-soaked camp on the Beas. Soldiers sit beside broken wheels and rusted shields and refuse to rise. Alexander stares east across the swollen river, jaw tight, then slowly turns his horse west.
 
