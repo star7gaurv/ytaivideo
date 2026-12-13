@@ -170,3 +170,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - WARNING: two sessions used the village draft node at the same time. The S154 draft was made on node aiImageGen-df564cbf in the same group; the village node's S25 prompt was restored.
 - Still open from the batch: S143 (bars), S197 (grey band), S201 (painted relief atlas).
 - Applied (owner: "Apply the draft"): S154 panel = 69b23cb7; the script BLOCKER is closed. Accepted: two missing anusvara dots, letter forms older than about 150 CE.
+- 2026-12-13 Scene 1 and 2 finalisation review (28 live panels viewed; owner wants a short video of both): proposed redraws S1 (game-art map), S2 (Greek pediment in Gandhara), S5 (boy bare-chested), S9 (Athens Parthenon). Owner chose S1 only ("Only S1 map"). Draft 6d71dbd3-eda4-42f1-8081-8a930a43ca89-0 awaiting approval; live S1 unchanged (3b4d45b7).

@@ -89,3 +89,4 @@ The split of S3A was rejected; it stays one shot. Model gpt-image-2.5-sunburst, 
 - Applied 2026-12-12 ("Yes, apply S1"): S1 3b4d45b7-467e-4a5d-aa82-936663f66455-0. S1 action text rewritten to match ("Yes, rewrite it"); panel prompt still the earlier custom text, so regenerating the panel would not reproduce it.
 - S25 retreat draft, not applied: 905dcaf2-936d-42d8-b367-37e55aa3fdba-0.
 - S25 retreat draft approved and applied 2026-12-13: 905dcaf2-936d-42d8-b367-37e55aa3fdba-0.
+- 2026-12-13 S1 photoreal redraw draft (owner: "Only S1 map"), not applied: 6d71dbd3-eda4-42f1-8081-8a930a43ca89-0 (gpt-image-2.5-sunburst, 3 credits; aerial of five rival walled towns with banners and camps, replaces the kings-on-thrones map). Made on the unused production reference node of the KINGDOMS place (b2ea8ce8 prod-gen); its default prompt was restored, the draft stays as that node's output. Full prompt in that node's history.
