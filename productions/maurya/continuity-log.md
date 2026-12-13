@@ -181,4 +181,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - WARNING: S1 node "Video" still holds the old river-capital clip and prompt; the approved S1 clip (job 8f3033b0) is not on the canvas. Use of "Video (5)" would regenerate it (35 credits).
 - WARNING: S5 node prompt says backs to camera; the panel shows teacher and boy three-quarter front. Clip approved; check it against the panel in the edit.
 - WARNING: Scene 1 storyboard sound holds two voice-over clips (41.6 s against 24.7 s of shots); not heard. Kept S6, S7, S10, S11, S12 clips are not viewed or heard.
-- An empty Text node (text-7e050711) was added to the Scene 1 production group by a misclick on 2026-12-13; delete on the owner's approval.
+- RESOLVED: the empty Text node (text-7e050711), added to Scene 1 production by a misclick, was deleted on 2026-12-13 (owner: "Yes, delete it").
