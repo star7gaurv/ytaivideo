@@ -5,3 +5,5 @@
 - Draft cost scales with references: about 7 credits with 2, 9 with 3, 12 with 4-5, 19 with 7 (1 credit = $0.005).
 - Verify facts (clothing, architecture, history) before putting them in rules or prompts; unconfirmed claims stay labelled.
 - ScreenWeaver shot labels are numbered across the whole project. Insert a new shot as a continuation of the preceding shot (label S3A) or every later label shifts. A continuation inherits that shot's size and camera, so state the framing in its action text.
+
+- ScreenWeaver timeline edits by page script: `triggerNodeChanges` changes the screen only and is lost on reload. Use the app's `onUpdateNodeData(nodeId, {clips})`, then reload and re-check before reporting.

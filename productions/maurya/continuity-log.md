@@ -191,3 +191,10 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - 2026-12-13: S1 node (5a2d388b) read with output vid-8a2c5887, model "happywan", 8 s, 720p, audio on (vault spec: Seedance 2.5, 5 s). Credits UNCONFIRMED; clip not yet reviewed or approved. The new audio wording is still unproven on Seedance 2.5.
 - 2026-12-13 First full cut, Scenes 1-2 (owner: "I do not want to go further"): voice-over audio exists (Scene 1 24.1 s; Scene 2 19.3 + 20.5 + 22.2 + 30.9 s) and matches the shot durations (24.1 s and 94.7 s). Open: S25 has no clip; S4, S8, S10, S14 clips are outdated; motion and sound of the other clips not reviewed. ScreenWeaver timeline has a Render button; render cost and clip-audio handling UNCONFIRMED. Assembly route awaits owner decision.
 - 2026-12-13 RESOLVED: S25 now has a clip (HappyWan, vid-9535f8e6), so all 28 Scene 1-2 nodes have output. Owner accepts S4, S8, S10, S14 (see rulings); this closes the open points in the entry above. Still open: S8 4 s vs 7 s discrepancy not re-checked by playback; assembly in ScreenWeaver untested.
+
+## 2026-12-13 First full cut rendered: Scenes 1-2 (ScreenWeaver, Final edit)
+- Owner: "you do final seembly in  final edit in screenweaver".
+- Timeline `videoTimeline-6d1f1ca9-2d98-4703-8728-adb3829a3f1f`: 28 clips in story order, 5 Hindi voice-over files, clip sound track at 27%. Render 1:58.7, 1280x720, 0 credits; in the ScreenWeaver library as "Timeline render". Persisted after page reload (timeline); not downloaded.
+- Voice-over starts: 0, 24.1, 43.4, 63.9, 86.1 s. The 25.1 s file in the Scene 2 group (Magadha / Nanda line) is not used. Scene 2's first narration file sits in the Scene 1 group.
+- Open: S8 clip is 4 s against a 6.5 s shot, so S9 starts about 2.3 s before its narration and S10 about 1.6 s early; in sync from S11. S6 is 0.4 s short, S7 0.6 s long. About 1.7 s of picture runs after the narration ends.
+- UNCONFIRMED: sound has not been listened to; only sample frames were viewed (about 27 s and 115 s).
