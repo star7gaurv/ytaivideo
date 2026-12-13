@@ -169,3 +169,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - IDEA: the S153 lake panel is paler than its warm neighbours; grade in the edit.
 - WARNING: two sessions used the village draft node at the same time. The S154 draft was made on node aiImageGen-df564cbf in the same group; the village node's S25 prompt was restored.
 - Still open from the batch: S143 (bars), S197 (grey band), S201 (painted relief atlas).
+- Applied (owner: "Apply the draft"): S154 panel = 69b23cb7; the script BLOCKER is closed. Accepted: two missing anusvara dots, letter forms older than about 150 CE.
