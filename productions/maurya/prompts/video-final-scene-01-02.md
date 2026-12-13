@@ -1,0 +1,109 @@
+# Video prompts, Scenes 1-2, final (2026-12-13)
+
+Seedance 2.5, 16:9, 720p, audio on, background sound only, credit source "My Higgsfield account". No start frame; the prompt cites the shot panel. About 7 Higgsfield credits per second. Supersedes video-scene-01-02.md and video-paste-scene-02.md. Labels are ScreenWeaver labels.
+
+Applied in ScreenWeaver on 2026-12-13: all nodes above exist with these prompts and lengths; not generated. S8 and S14 hold older clips that generation replaces (S8 4 s is shorter than the shot; the S14 clip predates the motion rules).
+
+## Clips kept (not to be regenerated)
+
+S1 (job 8f3033b0, approved, outside ScreenWeaver), S2, S3, S4, S5 (approved), S6, S7, S10, S11, S12 (generated, not yet viewed or heard).
+
+## To generate
+
+| Shot | Seconds | Credits | Node |
+|---|---|---|---|
+| S1A | 4 | 28 | 7dfe8a54 |
+| S3A | 4 | 28 | fb7117c6 |
+| S4A | 4 | 28 | 62ef8415 |
+| S8 | 7 | 49 | e9bedb81 |
+| S9 | 9 | 63 | 137d8fd1 |
+| S13 | 4 | 28 | 0aa16096 |
+| S14 | 4 | 28 | fc35aaf2 |
+| S15 | 4 | 28 | 13a5fe2b |
+| S16 | 5 | 35 | 2164aa92 |
+| S17 | 5 | 35 | 88c7d838 |
+| S18 | 4 | 28 | a40c46e4 |
+| S19 | 9 | 63 | a9deb1e7 |
+| S20 | 6 | 42 | 89c65140 |
+| S21 | 4 | 28 | 7e593beb |
+| S22 | 4 | 28 | e1cea790 |
+| S23 | 5 | 35 | af84a1d2 |
+| S24 | 4 | 28 | d9839d1c |
+| S25 | 4 | 28 | 5a48b9b1 |
+| Total | 90 | 630 | |
+
+S1 only if it must sit inside ScreenWeaver: 5 s, 35 credits, node "Video (5)".
+
+## Prompts
+
+S8, S14, S23 and S24 keep the prompt already on the node; only the length changes.
+
+### S1A (4 s)
+```
+Gentle crane down toward the city, continuing the downward move of the shot before. Boats glide on both rivers, banners stir, smoke drifts, a flock of birds crosses. Style: @#ad-text Open on exactly the composition of @#shot-7462995f-a279-4ca0-96cb-04e568a26989-story-gen and keep its architecture, costumes, props and light as shown. Use @#d9216b9f-c0c8-499f-9d0e-b0c038970533-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (river water, birds and distant city life). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S3A (4 s)
+```
+Slow truck right. The king pushes the line of red stones forward across the sand map; the old minister points at the enemy fort; the general stays crouched and watches. Lamp flames flicker. Style: @#ad-text Open on exactly the composition of @#shot-2641de66-f41c-45d9-bc26-40c93a281d59-story-gen and keep its architecture, costumes, props and light as shown. Use @#05309d94-5777-4726-a4f1-26aa94fe723e-story-gen and @#d9216b9f-c0c8-499f-9d0e-b0c038970533-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (oil lamps, stones dragged through sand and cloth). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S4A (4 s)
+```
+Slow dolly out over the empty camp. Dust blows across the hoofprints and partly fills them; thin smoke lifts from the cold fire pits. No people or animals appear. Style: @#ad-text Open on exactly the composition of @#shot-5d11e962-e487-4e9f-8b26-09a97ef84cea-story-gen and keep its architecture, costumes, props and light as shown. Use @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (wind in the pass and blowing grit). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S9 (9 s)
+```
+Slow pan right. The column marches steadily down the road from the city gate, riders walking their horses, dust rising; ships rock on the blue sea. Style: @#ad-text Open on exactly the composition of @#shot-69e6f0ce-e3be-4b39-894c-862c392096f5-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (marching feet, hooves, shield rattle, sea wind and gulls). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S13 (4 s)
+```
+Slow dolly in on Porus. He stays kneeling and breathes heavily, chin lifting; the soldiers hold their spears level without striking; the fallen elephant lies still; rain moves on the river. Style: @#ad-text Open on exactly the composition of @#shot-3df3cfea-7cf9-4188-a37c-6a7c3721c270-story-gen and keep its architecture, costumes, props and light as shown. Use @#8f6ecfc9-4764-40e5-b4e8-7607219e29a6-story-gen and @#dc8fa33a-3e95-4840-b06b-122897d4e262-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (rain, river, armour creaking and heavy breathing). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S15 (4 s)
+```
+Slow dolly in. Alexander holds a measured, curious look toward screen-right, blinks once and tilts his head slightly; his mouth stays closed; hair and cloak stir. Style: @#ad-text Open on exactly the composition of @#shot-263718af-8d51-449b-8619-62c804bb0ef3-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen and @#dc8fa33a-3e95-4840-b06b-122897d4e262-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (river, wind and light rain). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S16 (5 s)
+```
+Slow dolly in. Porus, facing screen-left, raises his chin a little and holds a steady, unafraid gaze; his mouth stays closed; rain clouds drift. Style: @#ad-text Open on exactly the composition of @#shot-01c18713-668c-49f5-9f70-7944d05def17-story-gen and keep its architecture, costumes, props and light as shown. Use @#8f6ecfc9-4764-40e5-b4e8-7607219e29a6-story-gen and @#dc8fa33a-3e95-4840-b06b-122897d4e262-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (river, wind and distant thunder). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S17 (5 s)
+```
+Slow dolly in. Alexander offers the sword hilt first; Porus closes his hand on the hilt and takes the weight as Alexander lets go. The cut ropes stay on the ground. Style: @#ad-text Open on exactly the composition of @#shot-f16f5b1c-89ae-4be7-a763-ed7062e5fb0d-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen, @#8f6ecfc9-4764-40e5-b4e8-7607219e29a6-story-gen and @#dc8fa33a-3e95-4840-b06b-122897d4e262-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (river, wind and a soft ring of iron). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S18 (4 s)
+```
+Slow crane up. The column trudges away from the camera through the mud toward the river, rain falling, shields swaying on their backs. Style: @#ad-text Open on exactly the composition of @#shot-2ce5d0a4-9963-4996-8775-d2822fd494a5-story-gen and keep its architecture, costumes, props and light as shown. Use @#e17dcf36-2c25-434f-b41a-ab7ead960230-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (heavy rain, boots in mud and river). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S19 (9 s)
+```
+Slow pan right from the king on his terrace across the river to the walled city. Attendants sift coins in the chests, banners stir, boats glide, birds cross. Style: @#ad-text Open on exactly the composition of @#shot-7e728914-a9a4-4b4a-a6fc-d6baee9dc976-story-gen and keep its architecture, costumes, props and light as shown. Use @#05309d94-5777-4726-a4f1-26aa94fe723e-story-gen and @#d9216b9f-c0c8-499f-9d0e-b0c038970533-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (river water, coins, banners and distant city life). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S20 (6 s)
+```
+Slow crane up past the two scouts to widen the view of the army. Elephants and infantry advance slowly, dust rolling; the scouts stay crouched and still. Style: @#ad-text Open on exactly the composition of @#shot-97e33ce6-8040-4636-9c29-1e62f160baa5-story-gen and keep its architecture, costumes, props and light as shown. Use @#1cc7e7a7-e5cb-4165-8897-fc9c64b8d206-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (distant marching, elephant calls and wind). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S21 (4 s)
+```
+Static camera. The soldier turns the small clay keepsake gently with his thumb and lowers his eyes to it; water drips from his hair; rain falls behind. Style: @#ad-text Open on exactly the composition of @#shot-e6664d59-3b3a-4e67-8e27-388b2f5e34ce-story-gen and keep its architecture, costumes, props and light as shown. Use @#e17dcf36-2c25-434f-b41a-ab7ead960230-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (rain and distant river). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S22 (4 s)
+```
+Slow pan right over the camp. Heavy rain, smoke from cooking fires, a few bare-headed soldiers in soaked tunics and cloaks cross the mud. No hoods or robes. Style: @#ad-text Open on exactly the composition of @#shot-42a1b032-7265-4660-8ddf-66c9220fd171-story-gen and keep its architecture, costumes, props and light as shown. Use @#e17dcf36-2c25-434f-b41a-ab7ead960230-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (heavy rain, crackling fires and river). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
+
+### S25 (4 s)
+```
+Slow dolly out. Alexander, already turned from the river, rides forward toward screen-left and the low sun; the column follows him away from the camp. Style: @#ad-text Open on exactly the composition of @#shot-c3c8d07e-74cd-4f2a-9777-edfd149695b6-story-gen and keep its architecture, costumes, props and light as shown. Use @#bd0c5dc9-daa7-4cd2-9e86-e33203717a10-story-gen and @#e17dcf36-2c25-434f-b41a-ab7ead960230-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (hooves and boots in mud, river and wind). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
+```
