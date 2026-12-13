@@ -1,5 +1,5 @@
 # Greek kit fix (vault S136, S137, S140; app S144, S145, S148), notes 2026-12-13
-Status: proposed, not approved. Nothing generated.
+Status: sheet draft 1 made (owner: "Yes, draft it"); not applied.
 
 ## Findings (panels viewed)
 - Root cause: the SELEUCUS sheet (b40a9646) has a muscle cuirass, red cloak and leather strap skirt; the three panels copy it and dress the whole army the same way.
@@ -10,3 +10,8 @@ Status: proposed, not approved. Nothing generated.
 
 ## Seleucus sheet draft prompt
 Photorealistic live-action character reference sheet of Seleucus, Macedonian king, about 53, 305 BCE: strong build, weathered tanned face, short curly dark hair greying at the temples, trimmed short greying beard, plain white royal headband. Dress: Hellenistic linen cuirass (linothorax) with two shoulder flaps and modest bronze fittings, one row of linen flaps at the waist, short off-white tunic, deep purple-brown Macedonian cloak pinned at the right shoulder, bronze greaves, laced leather boots, a plain bronze Phrygian helmet with a forward-curving crown held under his arm, a short Greek sword in a scabbard. Not Roman: no muscle cuirass, no leather strap skirt, no bright red cloak, no transverse or horsehair crest. Neutral light-grey background: full-body front, full-body side, head-and-shoulders close-up. No text.
+
+## Sheet draft 1 (2026-12-13)
+Media cf070b9f-f5be-4706-bc35-4ac89a2aca31-0, 3 credits. Good: linen cuirass, dark cloak, headband, greaves, face close to the old sheet.
+WARNING: boots look modern; helmet is crested, not Phrygian; hazy patch on the arm holding the helmet.
+

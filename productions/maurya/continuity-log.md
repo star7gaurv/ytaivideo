@@ -153,3 +153,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 
 ## 2026-12-13 - Greek kit fix started
 - Notes and sheet prompt in prompts/greek-kit-fix.md; S142 added to the affected shots. Owner approval pending; nothing generated.
+- Seleucus sheet draft 1 = cf070b9f (3 credits), bearded; awaiting owner decision. Not applied.
