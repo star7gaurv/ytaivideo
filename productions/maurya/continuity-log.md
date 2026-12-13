@@ -139,3 +139,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Finding (WARNING): the MAGADHA KINGDOM reference sheet has tiered East Asian roofs and will pass them to any shot or video that cites it.
 - Finding (WARNING): live framing of continuation shots comes from the chain head; correcting S11A, S12A, S12B, S13A-S13D needs the continuation link cleared.
 - Applied (owner: "Yes, apply it"): S13B panel d5e0e6d8, action text, extreme-long pan-right. S13C and S13D unlinked and set to vault framing. Still mismatched live: S11A, S12A, S12B, S13A. Still open: Magadha reference sheet roofs.
+
+## 2026-12-13 - Scene 2 live framing matched to vault
+- Owner: "Yes, fix framing". S11A, S12A, S12B, S13A unlinked from their chains and set live: medium dolly-in, close-up dolly-in, close-up dolly-in, extreme-long crane. No credits.
+- Verified with list_shots: all 20 Scene 2 shots match the vault's framing, camera movement and duration. Supersedes the "Still mismatched live" note.
+- Open: Magadha reference sheet roofs.
