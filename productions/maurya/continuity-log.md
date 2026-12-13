@@ -150,3 +150,6 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Finding (WARNING): approved panels S1A and S26 show the same tiered palace as the old sheet.
 - Sheet applied (owner: "Yes, apply, redraw"). S1A and S26 drafts awaiting approval. Two video nodes still link to the old sheet node; not changed.
 - Applied (owner: "Yes, apply both"): S1A panel = b0aa5baf; app S26 (vault S18) panel = e13e8fd0; both panel prompts now custom photoreal. Scene 1 video not checked for the old palace.
+
+## 2026-12-13 - Greek kit fix started
+- Notes and sheet prompt in prompts/greek-kit-fix.md; S142 added to the affected shots. Owner approval pending; nothing generated.
