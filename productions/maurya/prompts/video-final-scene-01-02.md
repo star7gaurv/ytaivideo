@@ -124,3 +124,8 @@ Slow dolly out. Alexander, already turned from the river, rides forward toward s
 
 ## Kept node changed
 S5 node prompt corrected on 2026-12-13 to match the panel (approved clip unchanged): "The teacher and boy stand still as framed, the teacher gazing out over the land, the boy looking up at him".
+
+## S1 prompt (node 5a2d388b, revised 2026-12-13 after the audio copyright block)
+```
+Slow, smooth aerial crane descent over the Indian subcontinent at dawn, the camera moving gently down and forward toward the heart of the land. Soft clouds drift at the edges of the frame, sunlight glints and shifts on the ocean, light haze moves over the Himalaya. The coastline, mountains, rivers and thin golden borders stay exactly as in the first frame and do not move, redraw or change shape. Photorealistic live-action historical film, real land seen from high above. Style: @#ad-text Open on exactly the composition of @#shot-7af8b9a2-d29b-4a8f-9f50-7d2f3a6bbdce-story-gen and keep its land, sea and light as shown. One continuous take, no cuts. Audio: a plain field recording of steady high-altitude wind and faint distant surf, nothing else. No music of any kind, no score, no instruments, no drums, no chanting, no singing, no voices, no narration. No text, no labels, no new objects.
+```

@@ -50,3 +50,4 @@ Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on refer
 
 - Never put several similar unnamed rulers in one frame (S3A: three near-identical kings, action unreadable). One ruler per shot, distinct age, build, colour, place and a visible task.
 - New-shot panels were generated straight into the shot nodes (16 panels, 2026-12-12), against the draft-node step in workflow.md. Draft first; apply only after approval.
+- Video audio block (S1, ScreenWeaver, Seedance 2.5, task cgt-20261213180021-2gbrk: "output audio may be related to copyright restrictions"; 0 credits kept). Cause not proven; likely generated music. Write audio as a plain field recording of named ambient sounds "and nothing else", and exclude music, score, instruments, drums and chanting.
