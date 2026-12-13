@@ -123,3 +123,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-12: "and you must oberserve the as one film so that you have the complete context everytime" - CLAUDE.md film rule 1; `film-overview.md` is the whole-film map.
 - 2026-12-12: "director's notes must be before draft as well for next generations so that we can understand the opinions where the video is heading is anything missing or is script synced with the shots? must check this as well. be an observer." CLAUDE.md film rule 4.
 - 2026-12-13: "In S25 sikender and his army should be seen going back from jhelum. Sikender in the front and army in the back" (river kept as Beas per script and voice-over; told owner).
+- 2026-12-13: "S33 Is done by by mistake... change it back to previous shot. undo it". S33 panel restored to 02522439-1c42-41cf-b4cf-76d012ed40f8-0 (replaces angle test db26553c-c6f1-4524-9bde-50fca70adf72-0).
