@@ -60,4 +60,4 @@ Exhausted Greek soldiers sit beside broken wheels and rusted shields at @places.
 @characters.alexander stares east across the swollen river from @places.beas_camp, jaw tight. The voice-over continues.
 
 ## S17 | long | dolly-out | 3.3s 
-@characters.alexander turns his horse to screen-left, toward the setting sun, and his army turns and follows him away from @places.beas_camp. The voice-over continues.
+@characters.alexander rides in front, heading left toward the setting sun, his back to the river, and his army follows behind him in a long column away from @places.beas_camp. The voice-over continues.
