@@ -1,4 +1,4 @@
-# MAGADHA KINGDOM sheet redraw (2026-12-13; sheet applied; panel redraws awaiting approval)
+# MAGADHA KINGDOM sheet redraw (2026-12-13; sheet and both panel redraws applied)
 
 - Reason: sheet 52496fb3 has tiered East Asian roofs.
 - Draft: media b0aa5baf-6d51-4b3a-9402-c8a4124df176-0 (5 credits). Applied (owner: "Yes, apply, redraw"): image node aiImageGen-fea64887, now the only reference of the MAGADHA KINGDOM element.
@@ -17,10 +17,11 @@ Every building has exactly one roof, on top. Strictly none of these: tiered or s
 
 Real photograph with natural lens character and film grain; not a model, painting, 3D or CGI. No text, labels, watermarks or borders.
 
-## Panel drafts (not applied)
+## Panels (applied 2026-12-13, owner: "Yes, apply both")
+- App S26 is vault S18 (first shot of Scene 3).
 - S1A: the new sheet image itself (b0aa5baf) as the panel, no credits. The old panel was the same composition as the old sheet.
 - S26: media e13e8fd0-aa3d-47de-9b16-c4912b9b54f6-0 (5 credits). Single roofs; IDEA two guardian lions at the stairway (lions also appear in the approved court panels).
-- On apply, set each shot panel prompt to a photoreal custom prompt: S1A is still on the app's 3D previs template.
+- Both shot panel prompts are now custom photoreal prompts citing the MAGADHA element (S1A left the app's 3D previs template). The text lives on the two shot panels in ScreenWeaver.
 
 ## S26 prompt
 One single photorealistic live-action epic film still, 16:9, 4th century BCE.
