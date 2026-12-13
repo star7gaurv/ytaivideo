@@ -15,3 +15,7 @@ Photorealistic live-action character reference sheet of Seleucus, Macedonian kin
 Media cf070b9f-f5be-4706-bc35-4ac89a2aca31-0, 3 credits. Good: linen cuirass, dark cloak, headband, greaves, face close to the old sheet.
 WARNING: boots look modern; helmet is crested, not Phrygian; hazy patch on the arm holding the helmet.
 
+## Sheet draft 2 (owner: "Yes, redraft")
+Media d535c99e-6381-4037-ab26-91fb04b7e283-0, 3 credits. Recommended. Sandals, haze and helmet corrected (helmet is near-Phrygian with a forward-curling ridge). Not applied.
+Prompt changes from draft 1: open-toed strapped sandal-boots; Phrygian helmet described by shape; no haze.
+
