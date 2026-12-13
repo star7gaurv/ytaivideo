@@ -30,3 +30,7 @@ All prompts keep the standard photoreal style prefix, cite the new sheet and for
 | S137 | S145 | fd0db5fc-3e60-4d67-8732-6203004811d8-0 | Good. Marches screen-right, blue banners. |
 | S140 | S148 | 09fb7c36-777a-4c52-a0ed-ea199373a59a-0 | BLOCKER: two swords; far bank has a Mediterranean hill town. |
 | S142 | S150 | 149012c8-4ba7-48c3-addc-305725997645-0 | Good. WARNING: temple-like tower on the distant hill. |
+
+## Applied (owner: "Yes, do that")
+S136, S137, S142 panels set (app S144, S145, S150); panel prompts replaced with the draft prompts.
+S140 redraft 747790d4-bb6d-4815-9b3a-27e22f920e6b-0 (5 credits): one sword, bare Indus bank, faces screen-right. Awaiting approval. Prompt: draft-node version, "EXACTLY ONE sword ... far bank wild and empty".
