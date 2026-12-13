@@ -128,3 +128,4 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-13: "add in rulebook that vodeo node name should be as per shot name". Studio-wide rule in studio/rules/global-rules.md; all 29 Scene 1-2 video nodes already renamed.
 - 2026-12-13: "delete s1 old video node". The superseded node "S1 OLD - do not use" (Scene 1 production) deleted.
 - 2026-12-13: "WE WILL NOT USE higgsfiled for video generation use screenweaver credits". All further video generation uses ScreenWeaver credits, generated on the Production canvas. Supersedes every earlier instruction to use the Higgsfield account for video. Existing Higgsfield clips, including the approved S1, are not affected.
+- 2026-12-13: "S5 has clips i just checked. S8 is fine. and S4,S10,S14 are not outdated. just tell me how i get the assembled video". S4, S8, S10, S14 clips stand; no regeneration for the first cut.
