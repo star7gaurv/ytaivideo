@@ -242,3 +242,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - The city shot (vault S147, app shot_id 451804f6, media in git history of specs/scene-11.json) is no longer in ScreenWeaver; removed from the vault.
 - OPEN: "और इससे प्राचीन भारत की तिथियाँ तय करने में बड़ी सहायता मिली।" has no shot of its own.
 - Durations taken from the app for S138, S141, S142, S146, S147B, S147E.
+
+## 2026-12-14 Scene 18 narration: Mundaka Upanishad sentence added (owner)
+- Owner: "yes this is better. now go and make chnage in script". Added after "…मुंडक उपनिषद से लिया गया है।": "अथर्ववेद से जुड़ा यह प्राचीन ग्रंथ भारत के प्रमुख उपनिषदों में गिना जाता है, जो सत्य और आत्मज्ञान का मार्ग बताता है।" (script and app S221 text).
+- OPEN: Scene 18 audio must be regenerated; shot durations need about 8 s more; no shot shows the emblem with the motto.
+- WARNING app order: the child shot (S223) now precedes the three memory shots; vault order differs.

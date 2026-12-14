@@ -21,8 +21,8 @@ Read this every session before judging any shot. Read time = spoken words / 2.4 
 | 15 | EXT. BATTLEFIELD OF KALINGA - DUSK | 16 | 83 | 143 | 60 | +23 |
 | 16 | EXT. ROCK EDICTS, ROADSIDES AND SEASHORE - MORNING | 13 | 66 | 130 | 54 | +11 |
 | 17 | EXT. PARADE GROUND, PATALIPUTRA - DAY | 8 | 36 | 61 | 25 | +10 |
-| 18 | EXT. THE LION CAPITAL, SARNATH, TO PRESENT-DAY INDIA - SUNRISE | 6 | 32 | 66 | 28 | +4 |
-| All | | 236 | 1288 | 2751 | 1146 | +142 |
+| 18 | EXT. THE LION CAPITAL, SARNATH, TO PRESENT-DAY INDIA - SUNRISE | 6 | 32 | 88 | 37 | -5 |
+| All | | 236 | 1288 | 2773 | 1155 | +132 |
 
 ## Story beats in order
 
