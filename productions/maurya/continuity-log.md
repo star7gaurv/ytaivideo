@@ -230,4 +230,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Added S147D (western frontier secured) and S147E ("और अब समय था…", missed in the earlier batch) after app S154; new app labels S155 and S156, later shots +2. S147A-C are now app S157-S159; S148A app S161; S149A app S163.
 - Megasthenes to Jones narration split from app S151 across S151-S154; S154 shortened to 4 s.
 - WARNING app S152 (9 s) and S153 (11 s) may now run longer than their lines; durations not changed.
-- S147D and S147E panels not generated (estimate 15 credits, awaiting approval).
+- S147D and S147E draft panels generated 2026-12-14 (15 credits); awaiting owner approval.

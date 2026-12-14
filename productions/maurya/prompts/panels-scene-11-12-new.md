@@ -41,14 +41,14 @@ COURT: the same Pataliputra timber throne hall as this sheet, gilded wooden pill
 SHOT: medium shot, eye level, static, side view of two men standing at the foot of the dais. Chandragupta on the right places a small round bronze seal into the two open hands of a newly appointed governor on the left, a middle-aged man with a plain cream turban and ochre shoulder cloth who bows his head. Both faces in profile, the seal and hands clear at the centre of the frame. Soft side light, shallow depth of field. No idols, no text.
 ```
 
-## S147D (not generated yet)
+## S147D (draft panel, awaiting approval)
 
 ```
 One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE, north-western frontier), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame edge to edge, no black bars, no text, captions, watermark or border.
 SHOT: medium-long shot, eye level, static, warm afternoon sun in dry brown hills without snow. A simple timber and stone frontier gate stands wide open over a dusty road. A small caravan walks through towards the camera: two Bactrian camels and porters with tied bundles, led by a Greek envoy in a pale chiton and deep blue cloak. On one side of the gate two Greek guards with crested bronze helmets, bronze cuirasses, blue cloaks and round bronze shields; on the other side two Mauryan guards in saffron and cream cotton with cloth head wraps, long bamboo spears and tall hide shields. All four stand relaxed, spear butts resting on the ground, one Greek and one Mauryan talking. Calm, peaceful mood. No horses, no stirrups, no flags with symbols, no modern objects.
 ```
 
-## S147E (not generated yet)
+## S147E (draft panel, awaiting approval)
 
 ```
 One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE), 50mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame edge to edge, no black bars, no text, captions, watermark or border.
