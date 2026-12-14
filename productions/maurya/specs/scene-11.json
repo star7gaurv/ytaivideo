@@ -6,7 +6,10 @@
   "frontier",
   "nanda-court",
   "pataliputra",
-  "study"
+  "study",
+  "hindukush",
+  "bengal",
+  "deccan"
  ],
  "forbidden_terms": [],
  "shots": [
@@ -165,6 +168,45 @@
    "status": "approved",
    "duration_s": 7,
    "panel_media": "586a9426-98a3-4dae-92e1-689938da9699-0"
+  },
+  {
+   "id": "S147A",
+   "shot_id": "4ff8c322-a83f-41a7-8e2b-ee4dda46cbf1",
+   "location": "hindukush",
+   "shot_value": "extreme-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 3,
+   "panel_media": "18559923-dbbd-4a56-9b3f-9086992e171b-0"
+  },
+  {
+   "id": "S147B",
+   "shot_id": "d99c328b-2c94-42cf-9823-cef1f8238acc",
+   "location": "bengal",
+   "shot_value": "extreme-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 3,
+   "panel_media": "5b4e7409-8376-4f6c-acca-4f4afab23914-0"
+  },
+  {
+   "id": "S147C",
+   "shot_id": "d8e5ee7d-44af-4aa8-ad13-45377c48bac8",
+   "location": "deccan",
+   "shot_value": "extreme-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 4,
+   "panel_media": "73a00929-06a4-4c9d-a194-1ba3d926c197-0"
   }
  ]
 }

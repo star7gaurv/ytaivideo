@@ -1,0 +1,42 @@
+# Panel prompts: S147A-C, S148A, S149A (2026-12-14)
+
+Model nano-banana-2, 16:9, 1K. Status: drafts, awaiting owner approval.
+
+## S147A
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE, Hindu Kush frontier), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame, no text, captions, watermark or border.
+SHOT: extreme long shot, slightly high eye level, static, first light of dawn on a high mountain pass between huge snow-covered ridges of the Hindu Kush. A small guard post of rough stone and timber sits beside a narrow winding track. A handful of Mauryan soldiers on foot in saffron and cream cotton with cloth head wraps, long bamboo spears and tall hide shields stand watch and look west. Cold blue shadows, warm orange light on the peaks, thin mist in the valley. The mountains dominate, the men are tiny. No horses, no stirrups, no flags with symbols, no modern objects.
+```
+
+## S147B
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE, Bengal), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame, no text, captions, watermark or border.
+SHOT: extreme long shot, high vantage, static, soft humid morning light over a vast river delta in Bengal: many wide channels, lush green banks, palm groves, paddy fields and bamboo huts with thatched roofs. Wooden cargo boats with plain square sails move on the water. In the near foreground on a grassy bank stand a few small Mauryan soldiers in saffron and cream with spears and hide shields. Hazy horizon. No modern objects, no brick towers, no flags with symbols.
+```
+
+## S147C
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE, Deccan plateau), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame, no text, captions, watermark or border.
+SHOT: extreme long shot, eye level slightly high, static, late afternoon sun over the dry rocky Deccan plateau: huge rounded granite boulders, flat-topped hills, red soil, sparse thorn trees. A long column of Mauryan soldiers on foot in saffron and cream with spears and hide shields, with several Indian war elephants with small ears and plain cloth covers, winds south along a dirt track, raising dust, seen side-on from a distance. No horses, no stirrups, no African elephants, no flags with symbols, no modern objects.
+```
+
+## S148A
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame, no text, captions, watermark or border.
+Identity: CHANDRAGUPTA matches this sheet in face, mature about 40, short trimmed beard, plain gold-banded cloth turban, cream wrap with shoulder cloth, thin gold necklace: @#25901db4-fd3e-488d-80eb-8356f4318123-story-gen . He appears exactly once; never copy sheet backgrounds or extra views.
+COURT: the same Pataliputra timber throne hall as this sheet, gilded wooden pillars, red and ochre curtains behind the throne, polished dark stone aisle, small golden lions beside the throne: @#4c335a8d-a0f5-43f7-950c-b0b0da1c90bf-story-gen
+SHOT: medium-long shot, camera at shoulder height behind and beside a queue of messengers, static. In the foreground and left side, a line of four travel-stained messengers in dust-covered plain cotton, seen from the side and behind, each holding a small roll or bundle of palm-leaf letters tied with cord and a clay seal. Beyond them Chandragupta sits on the throne, leaning forward, weighed down in thought, one hand at his chin. Morning light through tall openings. No idols, no text.
+```
+
+## S149A
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame, no text, captions, watermark or border.
+Identity: CHANDRAGUPTA matches this sheet in face, mature about 40, short trimmed beard, plain gold-banded cloth turban, cream wrap with shoulder cloth, thin gold necklace: @#25901db4-fd3e-488d-80eb-8356f4318123-story-gen . He appears exactly once; never copy sheet backgrounds or extra views.
+COURT: the same Pataliputra timber throne hall as this sheet, gilded wooden pillars, red and ochre curtains, polished dark stone floor: @#4c335a8d-a0f5-43f7-950c-b0b0da1c90bf-story-gen
+SHOT: medium shot, eye level, static, side view of two men standing at the foot of the dais. Chandragupta on the right places a small round bronze seal into the two open hands of a newly appointed governor on the left, a middle-aged man with a plain cream turban and ochre shoulder cloth who bows his head. Both faces in profile, the seal and hands clear at the centre of the frame. Soft side light, shallow depth of field. No idols, no text.
+```

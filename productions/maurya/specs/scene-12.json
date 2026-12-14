@@ -21,8 +21,21 @@
    "background_characters": [],
    "looks": {},
    "status": "approved",
-   "duration_s": 9,
+   "duration_s": 8,
    "panel_media": "0489c77e-d91f-4fa6-ba48-3cebabe157dc-0"
+  },
+  {
+   "id": "S148A",
+   "shot_id": "2af5cc4a-4fd9-4cb3-b82a-744ba6306180",
+   "location": "pataliputra",
+   "shot_value": "medium-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 4,
+   "panel_media": "10aeda3b-df6b-4450-916e-66f1b2c36964-0"
   },
   {
    "id": "S149",
@@ -34,8 +47,21 @@
    "background_characters": [],
    "looks": {},
    "status": "approved",
-   "duration_s": 6,
+   "duration_s": 3,
    "panel_media": "f55eb3b2-11ed-4926-94d1-9767f1cf5d4d-0"
+  },
+  {
+   "id": "S149A",
+   "shot_id": "cc1551ab-ea5f-4f2a-8d0b-199693d144af",
+   "location": "pataliputra",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 3,
+   "panel_media": "e855020d-6cd3-4e8a-9a58-92499a544572-0"
   },
   {
    "id": "S150",

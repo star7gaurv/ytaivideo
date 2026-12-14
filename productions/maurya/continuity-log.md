@@ -214,3 +214,13 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Voice nodes not edited; canvas not checked (browser tab unavailable). The dialogue node with Alexander/Porus lines and delivery tags is out of date and must not be used.
 - Final edit audio still says विजेता: regenerate that narration before the final render, or the owner reverts the word.
 - S12 (2.8 s) carries the whole 50-word passage; it runs on over S13 to S17, as before.
+
+## 2026-12-14 New shots S147A-C, S148A, S149A (drafts, not approved)
+- Owner asked for shots for the lines from "अब साम्राज्य पश्चिम में हिंदूकुश…" to "…अधिकारी नियुक्त किए गए।", continuing from app shot 154 ("Create and draft"). ScreenWeaver labels: S155-S157 (Scene 11), S159 and S161 (Scene 12); later shots moved up by 5.
+- Narration split so each new shot carries its own line; app S158, S160 and S162 shortened to match.
+- WARNING S147B and S147C: thin black bar at the frame edge (S147B top and bottom, S147C top).
+- WARNING S149A: Chandragupta reads about 30, not the mature 40 of the court shots; the face reference sheet shows a young man.
+- WARNING S148A: symmetrical throne hall repeats the composition of the approved court shot (app S152 area).
+- WARNING S147A-C are scripted as the start of Scene 12 but sit at the end of Scene 11 in the app and vault.
+- WARNING app S162 still carries about five sentences on a 6 s shot.
+- Open: app shot 60 (vault S52) is blank.

@@ -37,3 +37,12 @@ Calcutta, 1793: by candlelight in @places.calcutta_study, a scholar, William Jon
 
 ## S147 | extreme-long | none | 7s
 @places.pataliputra_city spreads wide and calm in daylight. @characters.narrator keeps speaking
+
+## S147A | extreme-long | none | 3s
+At dawn, Mauryan soldiers in saffron and cream guard a snowy mountain pass of the Hindu Kush at @places.north_western_mountain_pass. @characters.narrator (V.O.): "अब साम्राज्य पश्चिम में हिंदूकुश से लेकर"
+
+## S147B | extreme-long | none | 3s
+A wide river delta of Bengal at @places.pataliputra_and_the_provinces, cargo boats on the water and Mauryan soldiers on the green bank. @characters.narrator (V.O.): "पूर्व में बंगाल तक"
+
+## S147C | extreme-long | none | 4s
+A column of Mauryan soldiers and elephants crosses the rocky Deccan plateau at @places.pataliputra_and_the_provinces. @characters.narrator (V.O.): "और दक्षिण में दक्कन के बड़े भागों तक फैल चुका था।"
