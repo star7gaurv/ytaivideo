@@ -231,3 +231,4 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Megasthenes to Jones narration split from app S151 across S151-S154; S154 shortened to 4 s.
 - WARNING app S152 (9 s) and S153 (11 s) may now run longer than their lines; durations not changed.
 - S147D and S147E draft panels generated 2026-12-14 (15 credits); awaiting owner approval.
+- 2026-12-14 owner: "Approve both" - S147D (app S155) and S147E (app S156) panels approved. S147A-C, S148A, S149A still awaiting approval.
