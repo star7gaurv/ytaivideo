@@ -6,6 +6,7 @@
   "calcutta",
   "carving",
   "dharma-tree",
+  "market",
   "maski",
   "road",
   "sanchi",
@@ -31,6 +32,58 @@
    "panel_media": "8d6bbda7-df3a-491e-bafb-e6490da13c57-0"
   },
   {
+   "id": "S194",
+   "shot_id": "b574923d-9fc3-4965-a3a6-959b99a3cea6",
+   "location": "village",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "approved",
+   "duration_s": 2,
+   "panel_media": "08405e9f-6e2c-4908-9132-c5e22719d5bb-0"
+  },
+  {
+   "id": "S194A",
+   "shot_id": "e4eef98f-c9e6-458a-bd45-aa7b1289b83a",
+   "location": "market",
+   "shot_value": "close-up",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 2,
+   "draft_media": "18dc6033-d62b-4467-ac62-37309f68dd22-0"
+  },
+  {
+   "id": "S194B",
+   "shot_id": "f3fef19d-e08e-4667-8560-ef0ba892f2e2",
+   "location": "village",
+   "shot_value": "medium-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 2,
+   "draft_media": "2cbbc04b-9aff-4a2f-892a-42854859a48a-0"
+  },
+  {
+   "id": "S194C",
+   "shot_id": "6e7763d8-bc65-43df-a590-8dd8fcce1fb0",
+   "location": "dharma-tree",
+   "shot_value": "long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 3,
+   "draft_media": "b796bca7-7642-4081-81b8-0617d11cf4e4-0"
+  },
+  {
    "id": "S191",
    "shot_id": "9b015c9d-0eb7-4de3-85f3-1f02dbefce1a",
    "location": "carving",
@@ -40,7 +93,7 @@
    "background_characters": [],
    "looks": {},
    "status": "approved",
-   "duration_s": 4,
+   "duration_s": 3.6,
    "panel_media": "76d0ff7d-267d-435c-99d9-815c7630ebd7-0"
   },
   {
@@ -68,19 +121,6 @@
    "status": "approved",
    "duration_s": 3,
    "panel_media": "0670a108-d8f8-45a2-aedd-51f88128cafc-0"
-  },
-  {
-   "id": "S194",
-   "shot_id": "b574923d-9fc3-4965-a3a6-959b99a3cea6",
-   "location": "village",
-   "shot_value": "medium",
-   "camera": "static",
-   "characters": [],
-   "background_characters": [],
-   "looks": {},
-   "status": "approved",
-   "duration_s": 3,
-   "panel_media": "08405e9f-6e2c-4908-9132-c5e22719d5bb-0"
   },
   {
    "id": "S195",
