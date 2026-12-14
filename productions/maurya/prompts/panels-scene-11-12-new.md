@@ -40,3 +40,18 @@ Identity: CHANDRAGUPTA matches this sheet in face, mature about 40, short trimme
 COURT: the same Pataliputra timber throne hall as this sheet, gilded wooden pillars, red and ochre curtains, polished dark stone floor: @#4c335a8d-a0f5-43f7-950c-b0b0da1c90bf-story-gen
 SHOT: medium shot, eye level, static, side view of two men standing at the foot of the dais. Chandragupta on the right places a small round bronze seal into the two open hands of a newly appointed governor on the left, a middle-aged man with a plain cream turban and ochre shoulder cloth who bows his head. Both faces in profile, the seal and hands clear at the centre of the frame. Soft side light, shallow depth of field. No idols, no text.
 ```
+
+## S147D (not generated yet)
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE, north-western frontier), 35mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame edge to edge, no black bars, no text, captions, watermark or border.
+SHOT: medium-long shot, eye level, static, warm afternoon sun in dry brown hills without snow. A simple timber and stone frontier gate stands wide open over a dusty road. A small caravan walks through towards the camera: two Bactrian camels and porters with tied bundles, led by a Greek envoy in a pale chiton and deep blue cloak. On one side of the gate two Greek guards with crested bronze helmets, bronze cuirasses, blue cloaks and round bronze shields; on the other side two Mauryan guards in saffron and cream cotton with cloth head wraps, long bamboo spears and tall hide shields. All four stand relaxed, spear butts resting on the ground, one Greek and one Mauryan talking. Calm, peaceful mood. No horses, no stirrups, no flags with symbols, no modern objects.
+```
+
+## S147E (not generated yet)
+
+```
+One single photorealistic live-action cinema film still, 16:9, ancient India (4th century BCE), 50mm lens, subtle film grain, natural skin and cloth texture, restrained natural grade. Not 3D, CGI, previs or illustration. Full-bleed single frame edge to edge, no black bars, no text, captions, watermark or border.
+Identity: CHANDRAGUPTA has the face of this sheet, aged to a mature man of 40 to 45: short full beard with a few grey hairs, lines at the eyes, heavier build, hair tied under a plain gold-banded cloth turban, cream wrap with shoulder cloth, thin gold necklace, no leather armour: @#25901db4-fd3e-488d-80eb-8356f4318123-story-gen . He appears exactly once; never copy sheet backgrounds or extra views.
+SHOT: medium shot, eye level, slightly from his left side, static, evening in a private timber chamber with carved wooden pillars and ochre curtains. He sits on a low seat at a low wooden table. With one hand he pushes a sheathed sword to the far edge of the table; with the other he draws a tied stack of palm-leaf manuscripts towards himself. Warm light from one oil lamp on the table, deep soft shadows, calm resolved expression. No idols, no paper, no books, no visible writing.
+```

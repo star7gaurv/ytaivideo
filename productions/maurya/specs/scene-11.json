@@ -166,8 +166,34 @@
    "background_characters": [],
    "looks": {},
    "status": "approved",
-   "duration_s": 7,
+   "duration_s": 4,
    "panel_media": "586a9426-98a3-4dae-92e1-689938da9699-0"
+  },
+  {
+   "id": "S147D",
+   "shot_id": "058cfd3d-eeb4-49d4-8061-a88da1eace20",
+   "location": "frontier",
+   "shot_value": "medium-long",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 4,
+   "panel_media": ""
+  },
+  {
+   "id": "S147E",
+   "shot_id": "4c853487-438f-4edf-a3f4-b68e6621d7b3",
+   "location": "pataliputra",
+   "shot_value": "medium",
+   "camera": "static",
+   "characters": [],
+   "background_characters": [],
+   "looks": {},
+   "status": "draft",
+   "duration_s": 4,
+   "panel_media": ""
   },
   {
    "id": "S147A",

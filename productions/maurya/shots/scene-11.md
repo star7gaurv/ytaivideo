@@ -27,16 +27,22 @@ The two armies clash in dust at @places.north_western_frontier_and_pataliputra_c
 A long line of elephants walks west from @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
 
 ## S144 | medium-long | none | 7s
-In @places.pataliputra_court_and_streets, @characters.megasthenes bows before @characters.chandragupta. @characters.narrator (V.O.): "{{VO:आगे चलकर सेल्यूकस}}"
+In @places.pataliputra_court_and_streets, @characters.megasthenes bows before @characters.chandragupta. @characters.narrator (V.O.): "आगे चलकर सेल्यूकस ने अपने दूत मेगस्थनीज़ को पाटलिपुत्र भेजा, जिसने मौर्य राज्य का वर्णन अपनी पुस्तक इंडिका में किया।"
 
 ## S145 | ots | none | 9s
-@characters.megasthenes sits by a window overlooking @places.pataliputra_city and writes. @characters.narrator keeps speaking
+@characters.megasthenes sits by a window overlooking @places.pataliputra_city and writes. @characters.narrator (V.O.): "मेगस्थनीज़ जैसे यूनानी लेखकों ने चंद्रगुप्त को सैंड्रोकोटस लिखा है।"
 
 ## S146 | medium | dolly-in | 11s
-Calcutta, 1793: by candlelight in @places.calcutta_study, a scholar, William Jones, compares a Greek text with Sanskrit manuscripts. @characters.narrator keeps speaking
+Calcutta, 1793: by candlelight in @places.calcutta_study, a scholar, William Jones, compares a Greek text with Sanskrit manuscripts. @characters.narrator (V.O.): "सदियों बाद, 1793 में विद्वान विलियम जोन्स ने पहचाना कि ये दोनों नाम एक ही सम्राट के हैं,"
 
-## S147 | extreme-long | none | 7s
-@places.pataliputra_city spreads wide and calm in daylight. @characters.narrator keeps speaking
+## S147 | extreme-long | none | 4s
+@places.pataliputra_city spreads wide and calm in daylight. @characters.narrator (V.O.): "और इससे प्राचीन भारत की तिथियाँ तय करने में बड़ी सहायता मिली।"
+
+## S147D | medium-long | none | 4s
+At a frontier gate at @places.north_western_mountain_pass, a Greek envoy's caravan passes through peacefully while Greek and Mauryan guards stand at ease side by side. @characters.narrator (V.O.): "उधर सेल्यूकस से मित्रता के बाद पश्चिमी सीमा सुरक्षित हो चुकी थी,"
+
+## S147E | medium | none | 4s
+In his chamber at @places.pataliputra_court_and_streets, @characters.chandragupta lays his sword aside and draws a stack of palm-leaf records towards him by lamplight. @characters.narrator (V.O.): "और अब समय था इस विशाल साम्राज्य को सँभालने का।"
 
 ## S147A | extreme-long | none | 3s
 At dawn, Mauryan soldiers in saffron and cream guard a snowy mountain pass of the Hindu Kush at @places.north_western_mountain_pass. @characters.narrator (V.O.): "अब साम्राज्य पश्चिम में हिंदूकुश से लेकर"
