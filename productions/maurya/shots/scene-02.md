@@ -30,13 +30,13 @@ Medium shot: the wounded @characters.porus kneels beside his fallen war elephant
 On the right side of the frame, facing screen-left, captive @characters.porus stands upright and proud, hands bound. On the left side of the frame, facing screen-right, stands @characters.alexander with his Greek soldiers behind him, at @places.jhelum_riverbank. The voice-over continues.
 
 ## S12A | close-up | dolly-in | 3.3s 
-Close-up of @characters.alexander alone, facing screen-right, asking a question with a measured, curious look, the muddy river soft behind him at @places.jhelum_riverbank. @characters.alexander: "{{VO:तुम्हारे साथ}}"
+Close-up of @characters.alexander alone, facing screen-right, asking a question with a measured, curious look, the muddy river soft behind him at @places.jhelum_riverbank. The voice-over continues.
 
 ## S12B | close-up | dolly-in | 4.9s 
-Close-up of @characters.porus alone, facing screen-left, chin raised, answering without fear, the muddy river soft behind him at @places.jhelum_riverbank. @characters.porus: "{{VO:जैसा एक राजा}}"
+Close-up of @characters.porus alone, facing screen-left, chin raised, answering without fear, the muddy river soft behind him at @places.jhelum_riverbank. The voice-over continues.
 
 ## S13 | medium | dolly-in | 4.8s 
-@characters.alexander holds out a plain ancient Indian iron sword, broad blade, no crossguard, hilt first, to @characters.porus, who takes it with his hands now free; cut ropes lie at their feet, at @places.jhelum_riverbank. Voice-over (V.O.): “{{VO:इस स्वाभिमान}}”
+@characters.alexander holds out a plain ancient Indian iron sword, broad blade, no crossguard, hilt first, to @characters.porus, who takes it with his hands now free; cut ropes lie at their feet, at @places.jhelum_riverbank. The voice-over continues.
 
 ## S13A | extreme-long | crane | 3.9s 
 Extreme long shot: a mud-caked column of Greek soldiers winds down to the broad river Beas, marching away from the camera toward the far bank, at @places.beas_camp. Voice-over (V.O.): "{{VO:इसके बाद यूनानी दल}}"
