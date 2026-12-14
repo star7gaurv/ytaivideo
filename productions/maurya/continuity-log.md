@@ -247,3 +247,7 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Owner: "yes this is better. now go and make chnage in script". Added after "…मुंडक उपनिषद से लिया गया है।": "अथर्ववेद से जुड़ा यह प्राचीन ग्रंथ भारत के प्रमुख उपनिषदों में गिना जाता है, जो सत्य और आत्मज्ञान का मार्ग बताता है।" (script and app S221 text).
 - OPEN: Scene 18 audio must be regenerated; shot durations need about 8 s more; no shot shows the emblem with the motto.
 - WARNING app order: the child shot (S223) now precedes the three memory shots; vault order differs.
+
+## 2026-12-14 S151 (app label; Megasthenes at court) panel redone (owner)
+- Owner: Megasthenes must stand in the aisle right in front of the king, bowing. Shot 416a42da, new media 4cf64cf7-b878-4bdf-97eb-76e8fe415bf7-0 (previous 96a2ad23-92e0-44b3-84e6-a6eaa5d2752b-0 stays in history). Approval pending.
+- Blocking: centre aisle, facing the throne, three-quarter back view, whole body visible. WARNING: the bow is shallow.
