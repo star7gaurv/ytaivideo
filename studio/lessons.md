@@ -7,3 +7,4 @@
 - ScreenWeaver shot labels are numbered across the whole project. Insert a new shot as a continuation of the preceding shot (label S3A) or every later label shifts. A continuation inherits that shot's size and camera, so state the framing in its action text.
 
 - ScreenWeaver timeline edits by page script: `triggerNodeChanges` changes the screen only and is lost on reload. Use the app's `onUpdateNodeData(nodeId, {clips})`, then reload and re-check before reporting.
+- ScreenWeaver narrator dialogue box: each line must read NARRATOR: “text”, one script line per row, taken from the script and never pasted from a shot description (the raw @# ID gives "unknown reference"). Do not delete the NARRATOR prefix or quotes; unquoted or unprefixed text is not voiced.
