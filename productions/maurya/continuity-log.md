@@ -261,3 +261,7 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Six Seedance 2.5 video nodes added in the Scene 3 production group, named S39-S44, prompts and reference edges set, durations set 8/4/4/6/8/10 s (same method and authority as S29-S38). Nothing generated.
 - WARNING (film rule 5, open): S39 line (about 35 Hindi words) is long for 8 s; S40 and S41 carry the same speech off-screen/continued in 3.4 s and 2.6 s shots (nodes held at the 4 s minimum); S42-S44 voice-over (about 60 words, hushed) spans 6+8+10 s and needs a read-time check. Script not changed; owner to rule (lengthen/split shots or trim lines).
 - lint.py not run: specs/scene-03.json does not exist.
+
+## 2026-12-15 Scene 3 pre-generation check (S26-S44)
+- Read-only check of all 22 Scene 3 video nodes: Seedance 2.5, 720p, audio on, every reference resolved, no orphan @# tokens, no empty prompts, no outputs yet. Durations: S26 5, S27/S27A/S27B/S27C 4, S28 5, S29 7, S30/S31 4, S32 7, S33-S38 4, S39 8, S40/S41 4, S42 6, S43 8, S44 10 s.
+- Technically ready to generate. Film rule 5 sync warning (S32, S33, S36, S38, S39-S44 speech and voice-over length) still open; owner to rule or accept before generation. Generation is by the owner in ScreenWeaver (credits).
