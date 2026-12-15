@@ -35,7 +35,7 @@ Slow dolly in. Dhananda holds a stern face and lowers his raised hand in one mea
 
 # Scene 3 video nodes S29-S38 (Seedance 2.5) - prompts set in ScreenWeaver 2026-12-15, not generated
 
-Nodes created by browser control and named S29-S38 in the Scene 3 production group; prompts and reference edges set via MCP. 16:9, 720p, audio on, durations still the 4 s default (shot lengths in headings; trim in the edit). Node ids: see ScreenWeaver get_group, Scene 3.
+Nodes created by browser control and named S29-S38 in the Scene 3 production group; prompts and reference edges set via MCP. 16:9, 720p, audio on, durations 4 s (Seedance minimum) except S29 and S32 at 7 s (shot lengths in headings; trim in the edit). Node ids: see ScreenWeaver get_group, Scene 3.
 
 ## S29 (shot 6.2 s)
 ```

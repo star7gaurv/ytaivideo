@@ -252,3 +252,7 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Owner: Megasthenes must stand in the aisle right in front of the king, bowing. Shot 416a42da, new media 4cf64cf7-b878-4bdf-97eb-76e8fe415bf7-0 (previous 96a2ad23-92e0-44b3-84e6-a6eaa5d2752b-0 stays in history). Approval pending.
 - Blocking: centre aisle, facing the throne, three-quarter back view, whole body visible. WARNING: the bow is shallow.
 - 2026-12-14 owner rejected 4cf64cf7: "HE IS STILL STANDING AT WRONG ANGLE." Redone: seen from directly behind, on the aisle centre line, square to the throne, bowing. Current media 54cc6e6d-71ce-471d-b7a1-c6b6c03e8899-0, approval pending.
+
+## 2026-12-15 Scene 3 video nodes named to shot labels; durations set (owner)
+- ScreenWeaver Scene 3 production row now reads S26, S27, S27A, S27B, S27C, S28, S29-S38 (the six older nodes renamed from "Video"/"Video (1-5)", owner approved). Durations: S26 5 s, S28 5 s, S29 7 s, S32 7 s, all others 4 s (Seedance 2.5 minimum 4 s; shorter shots are trimmed in the edit). Nothing generated.
+- WARNING speaking shots S32, S33, S36, S38: prompts let lips move and add no spoken words; the Hindi lines are added separately by the owner (ruling: owner adds character audio). Film rule 5 sync OPEN: the S32 line (about 25 words) is likely longer than its 7 s; the S36 line (about 18 words) longer than its 3.7 s; S33 continues the S32 speech in 3.8 s; S38 has no line quoted in its action. Owner to decide: lengthen or split the shots, or trim the lines. No script or shot changed.
