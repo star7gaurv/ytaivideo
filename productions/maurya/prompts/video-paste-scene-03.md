@@ -86,3 +86,14 @@ Slow tracking back in front of the group. Two royal soldiers grip Chanakya by th
 ```
 Static shot from behind. Chanakya stands in the aisle with his staff in his right hand and unties his tuft with his left, the long hair falling loose; he turns his head, angry and speaking, towards Dhananda, who points at him from the throne; the two soldiers stand beside him and the counsellors watch. Style: @#ad-text Open on exactly the composition of @#shot-6f7b17e7-efcf-4f83-aa62-4a295e5b28ac-story-gen and keep its architecture, costumes, props and light as shown. Use @#70eab502-6e09-4100-8cf8-dffed7313985-story-gen, @#05309d94-5777-4726-a4f1-26aa94fe723e-story-gen and @#4c335a8d-a0f5-43f7-950c-b0b0da1c90bf-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. His lips move naturally as he speaks; the dialogue is added separately. Audio: natural background sound only (hall echo, cloth and armour). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
 ```
+
+# Scene 3 video nodes S39-S44 (Seedance 2.5) - nodes created, prompts set in ScreenWeaver 2026-12-15, not generated
+
+Same template as S29-S38 (ad-text + shot panel + entity refs; audio line excludes narration, voice-over, speech, music). Durations: S39 8 s, S40 4 s (shot 3.4 s), S41 4 s (shot 2.6 s), S42 6 s, S43 8 s, S44 10 s. Nodes: S39 aiVideoGen-e7e74414, S40 aiVideoGen-e80c8be5, S41 aiVideoGen-b0ef4a52, S42 aiVideoGen-2dff40ec, S43 aiVideoGen-3f194238, S44 aiVideoGen-f8f050e7.
+
+- S39 (Chanakya, Nanda court refs; lips move, dialogue added separately): slow dolly in at the palace threshold; he turns, eyes cold, loose hair over his shoulder, speaks with low cold resolve.
+- S40 (Dhananda, Nanda court refs; no lips): slow dolly in; his laugh fades on the throne, face turning stern.
+- S41 (Chanakya, Nanda court refs; lips move, dialogue added separately): static extreme close-up, gaze held, facing screen-right at the court doors.
+- S42 (Chanakya, palace stairway refs; narration-only): slow dolly out; the great doors slam shut behind him.
+- S43 (Chanakya, palace stairway refs; narration-only): follow from behind; hair loose, staff in right hand, walks down the broad stairway without looking back; two guards watch.
+- S44 (Chanakya, palace stairway refs; narration-only): slow crane up; small and alone, walks the broad road to the distant gate in golden evening light; two guards at the stairway top.

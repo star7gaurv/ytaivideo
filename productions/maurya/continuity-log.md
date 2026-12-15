@@ -256,3 +256,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 ## 2026-12-15 Scene 3 video nodes named to shot labels; durations set (owner)
 - ScreenWeaver Scene 3 production row now reads S26, S27, S27A, S27B, S27C, S28, S29-S38 (the six older nodes renamed from "Video"/"Video (1-5)", owner approved). Durations: S26 5 s, S28 5 s, S29 7 s, S32 7 s, all others 4 s (Seedance 2.5 minimum 4 s; shorter shots are trimmed in the edit). Nothing generated.
 - WARNING speaking shots S32, S33, S36, S38: prompts let lips move and add no spoken words; the Hindi lines are added separately by the owner (ruling: owner adds character audio). Film rule 5 sync OPEN: the S32 line (about 25 words) is likely longer than its 7 s; the S36 line (about 18 words) longer than its 3.7 s; S33 continues the S32 speech in 3.8 s; S38 has no line quoted in its action. Owner to decide: lengthen or split the shots, or trim the lines. No script or shot changed.
+
+## 2026-12-15 Scene 3 video nodes S39-S44 created (owner: "i dont see video node for the shots 39-44")
+- Six Seedance 2.5 video nodes added in the Scene 3 production group, named S39-S44, prompts and reference edges set, durations set 8/4/4/6/8/10 s (same method and authority as S29-S38). Nothing generated.
+- WARNING (film rule 5, open): S39 line (about 35 Hindi words) is long for 8 s; S40 and S41 carry the same speech off-screen/continued in 3.4 s and 2.6 s shots (nodes held at the 4 s minimum); S42-S44 voice-over (about 60 words, hushed) spans 6+8+10 s and needs a read-time check. Script not changed; owner to rule (lengthen/split shots or trim lines).
+- lint.py not run: specs/scene-03.json does not exist.
