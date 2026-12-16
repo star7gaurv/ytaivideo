@@ -316,3 +316,6 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Narration against shots, estimated from text length (not measured): every sentence falls on or within about 3 s of the shot that shows it.
 - Rename in the app: names set just before a reload were lost on S74-S78; set again one at a time and verified.
 - WARNING: light goes pre-dawn (S70), morning (S71, S72), pre-dawn (S73). WARNING: S69 and S77 are long single takes (drift risk). WARNING: boy bare-chested in the S70, S73, S74 panels while the clothed sheet is cited.
+
+## 2026-12-16 Scene 4 video nodes re-aligned (owner approved)
+- S45-S68 moved directly under their shots (positions only; prompts, settings and outputs untouched). Verified after reload.
