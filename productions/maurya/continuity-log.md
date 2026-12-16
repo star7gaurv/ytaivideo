@@ -281,3 +281,11 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - S62-S68 prompts and references and all 24 durations set; S61 done earlier by MCP. Verified live by get_group: 24/24 nodes have a prompt, S62-S68 text matches the vault drafts, all durations match, no takes.
 - Method: MCP writes still returned "unavailable, nothing written" (35-36 s); entered through the app in Chrome.
 - Open before generation: Scene 4 narration-to-shot sync not checked (film rule 5). S63 (17 s) and S65 (23 s) are long single takes; drift risk. S45-S60 prompt text not re-reviewed against panels in this pass.
+
+## 2026-12-16 Scene 4 narration-to-shot sync check (read-only; nothing changed)
+- Audio clip lengths read in the app: 38.74 s (narration + the two sons), 31.92 s (boy verdict + narration), 85.06 s (remaining narration) = 155.7 s. Shot durations S45-S68 total 158.0 s. Sentence times are estimated by character share within each clip; audio not heard. Every sentence has a shot; the failures are timing.
+- BLOCKER S50/S51: potter line about 31.2-34.7 s, its shot starts 33.1 s; headman line about 34.7-38.2 s, its shot is 1.1 s starting 37.1 s.
+- BLOCKER S53: boy verdict about 8.4 s; shot 4.8 s and video node 5 s.
+- WARNING: S49 (Chanakya stops) about 4 s after its sentence; S60 (points to cows) about 2.4 s late; name "Chandragupta" falls on Chanakya (S61/S62); S66 (coins) about 4 s late behind S65 (22.6 s); app order S67 then S68 reverses the script (looks back, then follows); "raises his hand for silence" has no app shot.
+- PROPOSED (owner to approve): S49 6.1, S50 3.5, S51 4.0, S52 2.1 with matching silence before the verdict, S53 8.4 (node 9 s), S57 7.0, S65 18, S68 3.5; swap S67/S68. Picture and voice then both end near 156.8 s.
+- Housekeeping: Scene 4 production group also holds a Scene 5 narration clip (sound-873f9422, 71.29 s) and a second 38.74 s take (sound-5c38e8a3). Storyboard sound timeline reads 3:18.29, 10 clips; contents not checked.
