@@ -9,7 +9,7 @@ Read this every session before judging any shot. Read time = spoken words / 2.4 
 | 3 | INT. NANDA COURT, PATALIPUTRA - DAY | 22 | 110 | 207 | 86 | +24 |
 | 4 | EXT. VILLAGE GROUND BESIDE A TREE - AFTERNOON TO DUSK | 25 | 157 | 379 | 158 | -1 |
 | 5 | EXT./INT. TAKSHASHILA - MONTAGE, PASSING YEARS | 10 | 72 | 155 | 65 | +7 |
-| 6 | EXT. APPROACH TO PATALIPUTRA AND NEARBY FOREST - DAY TO NIGHT | 7 | 40 | 107 | 45 | -5 |
+| 6 | EXT. APPROACH TO PATALIPUTRA AND NEARBY FOREST - DAY TO NIGHT | 7 | 48 | 107 | 45 | +3 |
 | 7 | EXT./INT. VILLAGE HUT - NIGHT | 12 | 70 | 180 | 75 | -5 |
 | 8 | EXT./INT. BORDER VILLAGES AND FRONTIER FORTS - MONTAGE, DAY AND NIGHT | 9 | 35 | 42 | 18 | +18 |
 | 9 | EXT./INT. PLAINS AND PALACE OF PATALIPUTRA - DAWN TO NIGHT | 27 | 124 | 260 | 108 | +16 |
@@ -22,7 +22,7 @@ Read this every session before judging any shot. Read time = spoken words / 2.4 
 | 16 | EXT. ROCK EDICTS, ROADSIDES AND SEASHORE - MORNING | 13 | 66 | 130 | 54 | +11 |
 | 17 | EXT. PARADE GROUND, PATALIPUTRA - DAY | 8 | 36 | 61 | 25 | +10 |
 | 18 | EXT. THE LION CAPITAL, SARNATH, TO PRESENT-DAY INDIA - SUNRISE | 6 | 32 | 88 | 37 | -5 |
-| All | | 236 | 1300 | 2773 | 1155 | +144 |
+| All | | 236 | 1308 | 2773 | 1155 | +152 |
 
 ## Story beats in order
 

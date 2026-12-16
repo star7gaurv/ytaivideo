@@ -319,3 +319,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 
 ## 2026-12-16 Scene 4 video nodes re-aligned (owner approved)
 - S45-S68 moved directly under their shots (positions only; prompts, settings and outputs untouched). Verified after reload.
+- 2026-12-16 (Scene 6): `shots/scene-06.md` synced to the app's labels, order and durations (S79-S85, 47.9 s); `scenes/`, `specs/` still carry the old labels and vault labels for Scene 7 onward are not renumbered. Video nodes S79-S85 created, named and placed under their shots; prompts in `prompts/video-pending-scene-06.md`. Not generated.
+- 2026-12-16 NOTE (Scene 4): an S57 HappyWan generation was seen running in the app, not started by this session (credits 14,566 to 14,386).
+- 2026-12-16 (Scene 6): owner: no panel or shot regeneration (credits low); video prompts rewritten to the voice-over, panels and order S79-S85 kept. Mapping: S79 line 1 (hasty attack), S80 lines 2-4, S81 lines 4-5, S82 line 6, S83 line 7, S84 line 8, S85 line 9.
+- 2026-12-16 WARNING (Scene 6): narration timing is estimated from word counts; line 6 (no nearby lands taken) is carried by S82, which has no march of its own. S84, S85 sword shows a small crossguard, against the sword rule.
+- 2026-12-16 (Scene 6): rewritten prompts are in the vault only; ScreenWeaver set_prompt timed out 4 times, so nodes S79-S85 still hold the earlier prompts. The position move of S80-S85 is also not confirmed saved.
