@@ -302,3 +302,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Not established: whether the message is left over from the HappyWan run or a new Seedance rejection. The model change alone did not clear it.
 - The `chanakya_loose_hair` sheet is used by 12 Scene 4 nodes: S45, S49, S55, S57, S58, S60, S61, S62, S64-S67.
 - Pending owner: one test Generate on S45, or a change to the reference.
+
+## 2026-12-16 S45 generated on HappyWan (by owner)
+- The "may show a real person" rejection did not recur; a 9 s video is on the node (owner screenshot). HappyWan is the owner's choice for lower credit use.
+- Cause of the earlier rejection and why it passed now: not established. 11 other Scene 4 nodes use the same Chanakya sheet.
+- Orange warning "upstream node has unapplied changes" (headman_s_son, potter_s_son sheets): a notice, not a failure. Both sheet images match prompts/sheets.md. Do not regenerate the sheets (face change, credits).
+- S45 video not yet reviewed or approved.
