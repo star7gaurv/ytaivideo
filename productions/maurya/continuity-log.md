@@ -271,3 +271,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Cause: ScreenWeaver set_prompt returned "unavailable, nothing was written" (project check took about 40 s, over the safe call limit) on every attempt for S61-S68. Drafts saved in prompts/video-pending-scene-04.md.
 - WARNING: all 24 Scene 4 nodes are at 4 s; many shots are longer (S63 16.7 s, S64 13.4 s, S65 22.6 s).
 - WARNING (film rule 5, open): Scene 4 narration-to-shot timing not yet checked.
+
+## 2026-12-16 Scene 4 retry (owner: "Retry and set durations")
+- S61 prompt and references written. S62-S68 still empty; no Scene 4 duration changed (all 4 s).
+- Every later set_prompt and set_node_settings call was refused "unavailable, nothing written": the server's project check took 30-38 s.
+- Seedance 2.5 allows 4-30 s, so no Scene 4 shot needs splitting. Target durations and the S62-S68 drafts are in prompts/video-pending-scene-04.md.

@@ -1,13 +1,6 @@
-# Scene 4 video prompts S61-S68 (app labels)
+# Scene 4 video prompts S62-S68 (app labels)
 
 Status 2026-12-16: drafted, NOT written into ScreenWeaver (set_prompt timed out server-side). Paste as is.
-
-## S61
-Node `aiVideoGen-807f2a02-eb59-4c66-9832-a8398471c5c5`
-
-```
-Close-up, camera still. Chanakya slowly smiles with understanding. Style: @#ad-text Open on exactly the composition of @#shot-dd9d0957-84fe-4bb4-bcb2-54e330dc1056-story-gen and keep its architecture, costumes, props and light as shown. Use @#70eab502-6e09-4100-8cf8-dffed7313985-story-gen only as an appearance reference. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (wind in the leaves). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
-```
 
 ## S62
 Node `aiVideoGen-d4b845a7-2621-4673-9054-514a1e396c12`
@@ -57,3 +50,7 @@ Node `aiVideoGen-d7898e86-d259-4a56-bd7e-38e6a2bcb3a6`
 ```
 Close-up at dusk, camera still. The boy looks back at his friends once, then turns forward. Style: @#ad-text Open on exactly the composition of @#shot-29ab586b-b244-48f8-9a87-cbf587d0e5ee-story-gen and keep its architecture, costumes, props and light as shown. Use @#6ce470a9-f41b-4bf2-a18c-bfccedf472bc-story-gen only as an appearance reference. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and no lips move. Audio: natural background sound only (evening wind). No narration, no voice-over, no spoken words, no singing, no music. No text, no new characters, no stirrups, no gore.
 ```
+
+
+## Durations to set (seconds; Seedance 2.5 allows 4-30)
+S45 9, S46 10, S47 4, S48 5, S49 8, S50 4, S51 4, S52 4, S53 5, S54 4, S55 8, S56 7, S57 9, S58 4, S59 4, S60 6, S61 6, S62 4, S63 17, S64 14, S65 23, S66 8, S67 7, S68 4
