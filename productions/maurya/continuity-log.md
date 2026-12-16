@@ -308,3 +308,11 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Cause of the earlier rejection and why it passed now: not established. 11 other Scene 4 nodes use the same Chanakya sheet.
 - Orange warning "upstream node has unapplied changes" (headman_s_son, potter_s_son sheets): a notice, not a failure. Both sheet images match prompts/sheets.md. Do not regenerate the sheets (face change, credits).
 - S45 video not yet reviewed or approved.
+
+## 2026-12-16 Scene 5 video nodes S69-S78 (set, not generated)
+- Ten Seedance 2.5 nodes (720p, 16:9, audio on) named by shot, placed under their shots, prompts and references set. Verified on the server. Prompts: prompts/video-pending-scene-05.md. No credits spent.
+- Durations: S69 24, S70-S74 4, S75 8, S76 5, S77 20, S78 8 s. Trim in edit to the shot length.
+- shots/scene-05.md relabelled and reordered to the live app (old S62-S71). scenes/ and specs/ for Scene 5 and vault labels of later scenes are not yet renumbered.
+- Narration against shots, estimated from text length (not measured): every sentence falls on or within about 3 s of the shot that shows it.
+- Rename in the app: names set just before a reload were lost on S74-S78; set again one at a time and verified.
+- WARNING: light goes pre-dawn (S70), morning (S71, S72), pre-dawn (S73). WARNING: S69 and S77 are long single takes (drift risk). WARNING: boy bare-chested in the S70, S73, S74 panels while the clothed sheet is cited.
