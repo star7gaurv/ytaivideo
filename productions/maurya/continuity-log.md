@@ -324,3 +324,11 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - 2026-12-16 (Scene 6): owner: no panel or shot regeneration (credits low); video prompts rewritten to the voice-over, panels and order S79-S85 kept. Mapping: S79 line 1 (hasty attack), S80 lines 2-4, S81 lines 4-5, S82 line 6, S83 line 7, S84 line 8, S85 line 9.
 - 2026-12-16 WARNING (Scene 6): narration timing is estimated from word counts; line 6 (no nearby lands taken) is carried by S82, which has no march of its own. S84, S85 sword shows a small crossguard, against the sword rule.
 - 2026-12-16 (Scene 6): rewritten prompts are in the vault only; ScreenWeaver set_prompt timed out 4 times, so nodes S79-S85 still hold the earlier prompts. The position move of S80-S85 is also not confirmed saved.
+
+## 2026-12-16 Scene 7 video nodes (partial; not generated)
+- Created through the app's Video option (owner's route), named and placed under their shots: S86-S92. S93-S97 not created: the app connection (Chrome and ScreenWeaver connector) stopped responding.
+- Prompts for S86-S97 are in `prompts/video-pending-scene-07.md` (vault only). Nodes S86-S92 still have no prompt or references and the default 4 s duration (Seedance 2.5, 720p, 16:9, audio on).
+- Durations to set: S86 9, S87 4, S88 9, S89 4, S90 5, S91 4, S92 6, S93 4, S94 5, S95 8, S96 8, S97 8 s.
+- Positions not re-verified after a reload.
+- `shots/scene-07.md`, `specs/`, `scenes/` still carry the old labels S79-S90 (app: S86-S97).
+- WARNING: narration file 74.3 s, shots 66.6 s. WARNING: S91 is 2 s against a 4 s model minimum (trim in edit).
