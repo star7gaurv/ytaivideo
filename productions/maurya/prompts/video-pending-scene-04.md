@@ -1,6 +1,6 @@
 # Scene 4 video prompts S62-S68 (app labels)
 
-Status 2026-12-16: drafted, NOT written into ScreenWeaver (set_prompt timed out server-side). Paste as is.
+Status 2026-12-16: WRITTEN into ScreenWeaver (mostly by hand in Chrome) and verified live; durations set. Not generated.
 
 ## S62
 Node `aiVideoGen-d4b845a7-2621-4673-9054-514a1e396c12`
@@ -52,5 +52,5 @@ Close-up at dusk, camera still. The boy looks back at his friends once, then tur
 ```
 
 
-## Durations to set (seconds; Seedance 2.5 allows 4-30)
+## Durations set (seconds; Seedance 2.5 allows 4-30)
 S45 9, S46 10, S47 4, S48 5, S49 8, S50 4, S51 4, S52 4, S53 5, S54 4, S55 8, S56 7, S57 9, S58 4, S59 4, S60 6, S61 6, S62 4, S63 17, S64 14, S65 23, S66 8, S67 7, S68 4

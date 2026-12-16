@@ -276,3 +276,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - S61 prompt and references written. S62-S68 still empty; no Scene 4 duration changed (all 4 s).
 - Every later set_prompt and set_node_settings call was refused "unavailable, nothing written": the server's project check took 30-38 s.
 - Seedance 2.5 allows 4-30 s, so no Scene 4 shot needs splitting. Target durations and the S62-S68 drafts are in prompts/video-pending-scene-04.md.
+
+## 2026-12-16 Scene 4 video nodes complete, S45-S68 (not generated)
+- S62-S68 prompts and references and all 24 durations set; S61 done earlier by MCP. Verified live by get_group: 24/24 nodes have a prompt, S62-S68 text matches the vault drafts, all durations match, no takes.
+- Method: MCP writes still returned "unavailable, nothing written" (35-36 s); entered through the app in Chrome.
+- Open before generation: Scene 4 narration-to-shot sync not checked (film rule 5). S63 (17 s) and S65 (23 s) are long single takes; drift risk. S45-S60 prompt text not re-reviewed against panels in this pass.
