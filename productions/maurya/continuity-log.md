@@ -265,3 +265,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 ## 2026-12-15 Scene 3 pre-generation check (S26-S44)
 - Read-only check of all 22 Scene 3 video nodes: Seedance 2.5, 720p, audio on, every reference resolved, no orphan @# tokens, no empty prompts, no outputs yet. Durations: S26 5, S27/S27A/S27B/S27C 4, S28 5, S29 7, S30/S31 4, S32 7, S33-S38 4, S39 8, S40/S41 4, S42 6, S43 8, S44 10 s.
 - Technically ready to generate. Film rule 5 sync warning (S32, S33, S36, S38, S39-S44 speech and voice-over length) still open; owner to rule or accept before generation. Generation is by the owner in ScreenWeaver (credits).
+
+## 2026-12-16 Scene 4 video nodes: 16 of 24 set, S61-S68 empty (live check)
+- Scene 4 (app labels S45-S68): all 24 video nodes exist and are named. S45-S60 have prompts and resolved references. S61-S68 have no prompt and no references. Nothing generated.
+- Cause: ScreenWeaver set_prompt returned "unavailable, nothing was written" (project check took about 40 s, over the safe call limit) on every attempt for S61-S68. Drafts saved in prompts/video-pending-scene-04.md.
+- WARNING: all 24 Scene 4 nodes are at 4 s; many shots are longer (S63 16.7 s, S64 13.4 s, S65 22.6 s).
+- WARNING (film rule 5, open): Scene 4 narration-to-shot timing not yet checked.
