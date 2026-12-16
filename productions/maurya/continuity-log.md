@@ -296,3 +296,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Not verified: whether Seedance 2.5 accepts the reference. Known only after the owner generates. The old red message stays on the node until then.
 - If rejected again: do not remove the Chanakya sheet without owner approval (face drift risk).
 - Incident: "S45" was typed into the script title by mistake during browser work; undone at once, verified by script search.
+
+## 2026-12-16 S45 error still showing (checked live; nothing changed)
+- Owner reports the same red message. Node: Seedance 2.5, no output, 0 versions; credits 16,006, unchanged.
+- Not established: whether the message is left over from the HappyWan run or a new Seedance rejection. The model change alone did not clear it.
+- The `chanakya_loose_hair` sheet is used by 12 Scene 4 nodes: S45, S49, S55, S57, S58, S60, S61, S62, S64-S67.
+- Pending owner: one test Generate on S45, or a change to the reference.
