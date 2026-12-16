@@ -289,3 +289,10 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - WARNING: S49 (Chanakya stops) about 4 s after its sentence; S60 (points to cows) about 2.4 s late; name "Chandragupta" falls on Chanakya (S61/S62); S66 (coins) about 4 s late behind S65 (22.6 s); app order S67 then S68 reverses the script (looks back, then follows); "raises his hand for silence" has no app shot.
 - PROPOSED (owner to approve): S49 6.1, S50 3.5, S51 4.0, S52 2.1 with matching silence before the verdict, S53 8.4 (node 9 s), S57 7.0, S65 18, S68 3.5; swap S67/S68. Picture and voice then both end near 156.8 s.
 - Housekeeping: Scene 4 production group also holds a Scene 5 narration clip (sound-873f9422, 71.29 s) and a second 38.74 s take (sound-5c38e8a3). Storyboard sound timeline reads 3:18.29, 10 clips; contents not checked.
+
+## 2026-12-16 S45 provider rejection (model setting only; nothing generated)
+- Error on S45 (HappyWan): reference `chanakya_loose_hair.storyboard_reference` rejected by the provider, "it may show a real person".
+- Change: S45 model set to Seedance 2.5 (vault spec; S46-S68 already on it). Prompt, references and 720p / 16:9 / 9 s unchanged.
+- Not verified: whether Seedance 2.5 accepts the reference. Known only after the owner generates. The old red message stays on the node until then.
+- If rejected again: do not remove the Chanakya sheet without owner approval (face drift risk).
+- Incident: "S45" was typed into the script title by mistake during browser work; undone at once, verified by script search.
