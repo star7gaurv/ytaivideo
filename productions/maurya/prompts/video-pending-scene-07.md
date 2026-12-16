@@ -2,7 +2,7 @@
 
 Seedance 2.5, 720p, 16:9, audio on. Labels are the app's (S86-S97; vault labels S79-S90 are old). Panels and order kept (owner). Narration times are estimated (2.4 words per second, scaled to the 74.3 s narration file), not measured. Narration numbers are sentence numbers in story/scene-07.md.
 
-Node IDs (created 2026-12-16 through the app's Video option): S86 aiVideoGen-115ab6af-f111-4570-8001-f9ebfffd9d80, S87 aiVideoGen-488523f9-9ff7-49bb-967f-3cca42a0e4e8, S88 aiVideoGen-548bf198-e906-46b8-bb41-06d7aa794811, S89 aiVideoGen-2a925881-4453-44b3-a2b8-901d74b407e2, S90 aiVideoGen-44e84a71-fe22-427e-926f-efdd3a63e6bf, S91 aiVideoGen-ede7fb87-dbbc-45be-8d60-ba708aa14394, S92 aiVideoGen-224a4127-7cc6-4e82-bc71-80e73c435811. S93-S97: not created yet.
+Node IDs (created 2026-12-16 through the app's Video option): S86 aiVideoGen-115ab6af-f111-4570-8001-f9ebfffd9d80, S87 aiVideoGen-488523f9-9ff7-49bb-967f-3cca42a0e4e8, S88 aiVideoGen-548bf198-e906-46b8-bb41-06d7aa794811, S89 aiVideoGen-2a925881-4453-44b3-a2b8-901d74b407e2, S90 aiVideoGen-44e84a71-fe22-427e-926f-efdd3a63e6bf, S91 aiVideoGen-ede7fb87-dbbc-45be-8d60-ba708aa14394, S92 aiVideoGen-224a4127-7cc6-4e82-bc71-80e73c435811. S93 aiVideoGen-f7670123-4986-493c-b487-335f2a27f144, S94 aiVideoGen-3c814a28-c1fc-4128-bc77-3720bbc83497, S95 aiVideoGen-56023ff4-f6dc-4038-8677-f57b89ba2ca5, S96 aiVideoGen-c678397c-6cd3-49ed-9fb3-8cc23198f0a2, S97 aiVideoGen-d1eaa411-fd2b-40b7-a2b4-25f79e1aa015.
 
 ## S86
 Shot 9 s, node 9 s. Narration 1-3 (where did it go wrong; hiding in disguise from village to village).
