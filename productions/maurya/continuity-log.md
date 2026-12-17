@@ -335,3 +335,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - ScreenWeaver set_prompt and set_node_settings failed repeatedly with "reading and checking the project took 46-50 s" before succeeding.
 - `shots/scene-07.md`, `specs/`, `scenes/` still carry the old labels S79-S90 (app: S86-S97).
 - WARNING: narration file 74.3 s, shots 66.6 s. WARNING: S91 (2 s) and S87 (3.1 s) are under the 4 s model minimum (trim in edit).
+
+## 2026-12-17 Scene 8 video nodes (nodes exist; prompts NOT yet in ScreenWeaver)
+- Live check: video nodes S98-S106 already exist in the Scene 8 Production group, named by shot label, Seedance 2.5, 720p, 16:9, audio on, 4 s each; prompts empty, no references, nothing generated.
+- Prompts are in the vault only: prompts/video-pending-scene-08.md (S98-S106, written to the voice-over). set_prompt failed 4 times ("reading and checking the project took 47-49 s", nothing written), including a single-node call. Retry needed.
+- Node positions under their shots not re-checked.
+- Open: narration file 18.0 s against 35 s of shots (+18 s slack, see film-overview); a second NARRATOR audio node (16.6 s) sits in the group.
