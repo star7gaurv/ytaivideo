@@ -19,7 +19,7 @@ Generated from the spec file. Edit the JSON, not this file.
 | S49 | tree | medium | eye level, static | headmans-son | approved | 8df3d376-d795-4def-8ae8-b947d36f9855-0 |
 | S50 | tree | medium-long | eye level, static, side view | chanakya | approved | eb7521bf-e222-4810-9117-2d11c70ad6da-0 |
 | S51 | tree | medium | eye level, static |  | approved | bcfbc68b-0522-4f7d-9250-7f9231310a93-0 |
-| S52 | tree | medium-close-up | eye level, static | boy-chandragupta | approved | 9bfa5380-ae15-4122-a7e7-3419aeab2e7c-0 |
+| S52 | tree | medium-close-up | eye level, static | boy-chandragupta | removed from live 2026-12-17 | 9bfa5380-ae15-4122-a7e7-3419aeab2e7c-0 |
 | S53 | tree | long | eye level, static | boy-chandragupta, chanakya | approved | c6897dda-1e1c-4c20-ae84-78f2646e874b-0 |
 | S54 | tree | close-up | eye level, static, three-quarter view | chanakya | approved | f413f93b-6e6c-44b6-9ba1-a2732674033e-0 |
 | S55 | tree | over-the-shoulder | over Chanakya's shoulder at the boy | boy-chandragupta | approved | 0e95cc29-40a8-40a4-adca-54ca2d46fae0-0 |

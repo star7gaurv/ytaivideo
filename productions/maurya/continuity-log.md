@@ -382,3 +382,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Scene 15 (vault 16, live 14): vault S181 (Ashoka's lips tremble) and one of the two "people search for their own" shots (S177 or S186) are not live. Live order differs: "drums gone" (vault S183) comes right after the burnt homes, and the walk, child's call and sword drop follow the narration.
 - Scene 17 (vault 8, live 7): vault S205 is the edit-only cut to black (known).
 - Reading: live looks like a later, narration-driven restructure of Scenes 4 and 15; Scene 4 video nodes and clips exist against the live shots. The vault shot files and specs for those scenes are therefore stale, not the live project. Owner decision needed before the vault is rewritten to match live (and film-overview regenerated).
+
+## 2026-12-17 Vault synced to live, Scenes 4 and 15 (owner: "Yes, sync vault")
+- Matched by ScreenWeaver shot id (specs): `shots/scene-04.md`, `shots/scene-15.md` and `specs/scene-04.json`, `scene-15.json` now follow the live order, shot value, camera and duration (live durations are retimed to the voice-over: Scene 4 158 s, Scene 15 63 s). Vault labels kept (vault S37 = app S45; vault S174 = app S187).
+- Not live, kept as records in a "Not live" section / `removed_from_live`: Scene 4 S52 (raises hand for silence), Scene 15 S181 (lips tremble) and S186 (second "people search" shot, confirmed by id; the duplicate was S186, not S177). Scene docs mark them removed.
+- Checks: lint scene-04 0 errors; scene-15 0 errors, 1 warning (S179 same camera and characters as S177, copy risk, live order puts them two shots apart); compile_prompts --check 233 shots 0 errors; film-overview regenerated: 233 shots (232 live + S205 edit cut), 1289 s of shots, Scene 4 gap +0 s, Scene 15 +4 s (was +23 s).
+- Open: Scene 15 shot time now 63 s against 60 s of narration; the earlier "+23 s dead stretch" warning no longer applies. Story paragraph-to-shot links not re-checked.

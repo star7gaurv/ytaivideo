@@ -33,7 +33,7 @@
       "staff_hand": "right",
       "status": "approved",
       "panel_media": "abac0d74-03c2-4e6e-acb2-5afa9745c219-0",
-      "duration_s": 7
+      "duration_s": 8.4
     },
     {
       "id": "S38",
@@ -47,7 +47,23 @@
       "looks": {},
       "status": "approved",
       "panel_media": "8644ca88-69b4-467b-9959-30cded636435-0",
-      "duration_s": 6
+      "duration_s": 9.9
+    },
+    {
+      "id": "S40",
+      "shot_id": "7584b328-eb0b-43fb-ac9d-b131da1cd5a8",
+      "location": "lane",
+      "shot_value": "medium-close-up",
+      "camera": "eye level, static",
+      "characters": [
+        "headmans-son"
+      ],
+      "looks": {
+        "headmans-son": "frame right"
+      },
+      "status": "approved",
+      "panel_media": "d6d1d686-0640-446d-baeb-cc45d937dec7-0",
+      "duration_s": 1.8
     },
     {
       "id": "S39",
@@ -64,22 +80,6 @@
       },
       "status": "approved",
       "panel_media": "785699c4-a5c8-4b01-bcc6-2f9290f19074-0",
-      "duration_s": 5
-    },
-    {
-      "id": "S40",
-      "shot_id": "7584b328-eb0b-43fb-ac9d-b131da1cd5a8",
-      "location": "lane",
-      "shot_value": "medium-close-up",
-      "camera": "eye level, static",
-      "characters": [
-        "headmans-son"
-      ],
-      "looks": {
-        "headmans-son": "frame right"
-      },
-      "status": "approved",
-      "panel_media": "d6d1d686-0640-446d-baeb-cc45d937dec7-0",
       "duration_s": 5
     },
     {
@@ -129,7 +129,7 @@
       },
       "status": "approved",
       "panel_media": "9e3d2217-4346-4cf3-9e83-a2fbeb4107f3-0",
-      "duration_s": 4
+      "duration_s": 1.1
     },
     {
       "id": "S44",
@@ -149,7 +149,7 @@
       },
       "status": "approved",
       "panel_media": "94befd9c-e65e-4efa-88e7-f5325e189f3c-0",
-      "duration_s": 3
+      "duration_s": 2.1
     },
     {
       "id": "S45",
@@ -165,56 +165,7 @@
       },
       "status": "approved",
       "panel_media": "376c0b17-2fc7-48aa-add0-95cb52514a28-0",
-      "duration_s": 8
-    },
-    {
-      "id": "S46",
-      "shot_id": "051d015c-727c-43ed-974f-1cd607c5e01c",
-      "location": "tree",
-      "shot_value": "close-up",
-      "camera": "eye level, static, three-quarter view",
-      "characters": [
-        "chanakya"
-      ],
-      "looks": {
-        "chanakya": "frame right"
-      },
-      "status": "approved",
-      "notes": "expression reads serious more than surprised",
-      "panel_media": "bd7c18f3-12eb-475b-a385-44226e75164d-0"
-    },
-    {
-      "id": "S47",
-      "shot_id": "47f79d8f-a364-4d61-b014-2661ad78bfde",
-      "location": "tree",
-      "shot_value": "medium",
-      "camera": "eye level, static",
-      "characters": [
-        "boy-chandragupta"
-      ],
-      "looks": {
-        "boy-chandragupta": "frame left"
-      },
-      "status": "approved",
-      "panel_media": "be78ce5b-3fb5-4895-97d7-42ce29382ed6-0"
-    },
-    {
-      "id": "S48",
-      "shot_id": "be6193a2-7320-4ebc-803a-8cd40425e594",
-      "location": "path",
-      "shot_value": "long",
-      "camera": "follows from behind, slightly left",
-      "characters": [
-        "chanakya"
-      ],
-      "background_characters": [
-        "boy-chandragupta"
-      ],
-      "looks": {},
-      "staff_hand": "right",
-      "status": "approved",
-      "duration_s": 8,
-      "panel_media": "f0522309-11c1-47b8-80d7-5b44776f315d-0"
+      "duration_s": 4.8
     },
     {
       "id": "S49",
@@ -234,6 +185,57 @@
       "panel_media": "8df3d376-d795-4def-8ae8-b947d36f9855-0"
     },
     {
+      "id": "S46",
+      "shot_id": "051d015c-727c-43ed-974f-1cd607c5e01c",
+      "location": "tree",
+      "shot_value": "close-up",
+      "camera": "eye level, static, three-quarter view",
+      "characters": [
+        "chanakya"
+      ],
+      "looks": {
+        "chanakya": "frame right"
+      },
+      "status": "approved",
+      "notes": "expression reads serious more than surprised",
+      "panel_media": "bd7c18f3-12eb-475b-a385-44226e75164d-0",
+      "duration_s": 8
+    },
+    {
+      "id": "S47",
+      "shot_id": "47f79d8f-a364-4d61-b014-2661ad78bfde",
+      "location": "tree",
+      "shot_value": "medium",
+      "camera": "eye level, static",
+      "characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {
+        "boy-chandragupta": "frame left"
+      },
+      "status": "approved",
+      "panel_media": "be78ce5b-3fb5-4895-97d7-42ce29382ed6-0",
+      "duration_s": 7
+    },
+    {
+      "id": "S48",
+      "shot_id": "be6193a2-7320-4ebc-803a-8cd40425e594",
+      "location": "path",
+      "shot_value": "long",
+      "camera": "follows from behind, slightly left",
+      "characters": [
+        "chanakya"
+      ],
+      "background_characters": [
+        "boy-chandragupta"
+      ],
+      "looks": {},
+      "staff_hand": "right",
+      "status": "approved",
+      "duration_s": 8.9,
+      "panel_media": "f0522309-11c1-47b8-80d7-5b44776f315d-0"
+    },
+    {
       "id": "S50",
       "shot_id": "9800cad4-cf54-4a4c-b4ec-d4c92cf95c07",
       "location": "tree",
@@ -249,7 +251,8 @@
       "staff_hand": "right",
       "notes": "left hand open palm-up for alms (confirmed 2026-12-08)",
       "status": "approved",
-      "panel_media": "eb7521bf-e222-4810-9117-2d11c70ad6da-0"
+      "panel_media": "eb7521bf-e222-4810-9117-2d11c70ad6da-0",
+      "duration_s": 2.4
     },
     {
       "id": "S51",
@@ -262,20 +265,8 @@
       "looks": {},
       "notes": "unnamed laughing village children in the foreground",
       "status": "approved",
-      "panel_media": "bcfbc68b-0522-4f7d-9250-7f9231310a93-0"
-    },
-    {
-      "id": "S52",
-      "shot_id": "a56ef640-3d92-4e2d-9cde-fb28a3da002b",
-      "location": "tree",
-      "shot_value": "medium-close-up",
-      "camera": "eye level, static",
-      "characters": [
-        "boy-chandragupta"
-      ],
-      "looks": {},
-      "status": "approved",
-      "panel_media": "9bfa5380-ae15-4122-a7e7-3419aeab2e7c-0"
+      "panel_media": "bcfbc68b-0522-4f7d-9250-7f9231310a93-0",
+      "duration_s": 1.3
     },
     {
       "id": "S53",
@@ -292,7 +283,8 @@
       },
       "staff_hand": "right",
       "status": "approved",
-      "panel_media": "c6897dda-1e1c-4c20-ae84-78f2646e874b-0"
+      "panel_media": "c6897dda-1e1c-4c20-ae84-78f2646e874b-0",
+      "duration_s": 5.2
     },
     {
       "id": "S54",
@@ -305,7 +297,8 @@
       ],
       "looks": {},
       "status": "approved",
-      "panel_media": "f413f93b-6e6c-44b6-9ba1-a2732674033e-0"
+      "panel_media": "f413f93b-6e6c-44b6-9ba1-a2732674033e-0",
+      "duration_s": 6
     },
     {
       "id": "S55",
@@ -321,7 +314,8 @@
       ],
       "looks": {},
       "status": "approved",
-      "panel_media": "0e95cc29-40a8-40a4-adca-54ca2d46fae0-0"
+      "panel_media": "0e95cc29-40a8-40a4-adca-54ca2d46fae0-0",
+      "duration_s": 2.7
     },
     {
       "id": "S56",
@@ -334,7 +328,8 @@
       ],
       "looks": {},
       "status": "approved",
-      "panel_media": "1634e89b-7604-40ff-a621-90ae2e079e59-0"
+      "panel_media": "1634e89b-7604-40ff-a621-90ae2e079e59-0",
+      "duration_s": 16.7
     },
     {
       "id": "S57",
@@ -348,7 +343,8 @@
       "looks": {},
       "staff_hand": "right",
       "status": "approved",
-      "panel_media": "c271740f-d7ea-422c-a52d-d3e2fc93d312-0"
+      "panel_media": "c271740f-d7ea-422c-a52d-d3e2fc93d312-0",
+      "duration_s": 13.4
     },
     {
       "id": "S58",
@@ -365,7 +361,8 @@
       "looks": {},
       "staff_hand": "right",
       "status": "approved",
-      "panel_media": "4b59650d-047d-4eb3-abb8-fe5157458acc-0"
+      "panel_media": "4b59650d-047d-4eb3-abb8-fe5157458acc-0",
+      "duration_s": 22.6
     },
     {
       "id": "S59",
@@ -380,9 +377,21 @@
       "looks": {},
       "staff_hand": "right",
       "status": "approved",
-      "duration_s": 12,
+      "duration_s": 7.3,
       "notes": "no dusk location sheet yet; boy not in frame",
       "panel_media": "822bf7c6-182c-4131-a8a1-be645eb27cab-0"
+    },
+    {
+      "id": "S61",
+      "shot_id": "b1744e2e-e781-4d4a-bc8e-3215b7935c7e",
+      "location": "dusk-village",
+      "shot_value": "extreme-long",
+      "camera": "slightly high angle, seen from behind; dusk",
+      "characters": [],
+      "looks": {},
+      "status": "approved",
+      "panel_media": "4da08f39-3535-478c-ac65-a49d8f53d096-0",
+      "duration_s": 6.1
     },
     {
       "id": "S60",
@@ -395,18 +404,15 @@
       ],
       "looks": {},
       "status": "approved",
-      "panel_media": "ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0"
-    },
+      "panel_media": "ed0d97e2-7a50-4b2d-ad67-bc6bb3c4251f-0",
+      "duration_s": 2.3
+    }
+  ],
+  "removed_from_live": [
     {
-      "id": "S61",
-      "shot_id": "b1744e2e-e781-4d4a-bc8e-3215b7935c7e",
-      "location": "dusk-village",
-      "shot_value": "extreme-long",
-      "camera": "slightly high angle, seen from behind; dusk",
-      "characters": [],
-      "looks": {},
-      "status": "approved",
-      "panel_media": "4da08f39-3535-478c-ac65-a49d8f53d096-0"
+      "id": "S52",
+      "shot_id": "a56ef640-3d92-4e2d-9cde-fb28a3da002b",
+      "note": "not in ScreenWeaver as of 2026-12-17; kept as record"
     }
   ]
 }

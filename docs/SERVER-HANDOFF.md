@@ -27,7 +27,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 ## Live status (2026-12-17, read from ScreenWeaver by MCP; supersedes every older video, shot-count and clip note below)
 
-**Storyboard (live):** 18 scenes, 232 shots, every shot has a panel (228 generated, 4 as_is); 0 unscheduled. Vault `film-overview.md` still counts 236: Scene 4 live 24 vs vault 25, Scene 15 live 14 vs vault 16, Scene 17 live 7 vs vault 8 (vault S205 is the cut to black made in the edit). The Scene 4 and Scene 15 differences are NOT yet reconciled shot by shot (open).
+**Storyboard (live):** 18 scenes, 232 shots, every shot has a panel (228 generated, 4 as_is); 0 unscheduled. Vault `film-overview.md` still counts 236: Scene 4 live 24 vs vault 25, Scene 15 live 14 vs vault 16, Scene 17 live 7 vs vault 8 (vault S205 is the cut to black made in the edit). Reconciled 2026-12-17: vault Scenes 4 and 15 synced to live (order, shot values, durations); vault S52, S181, S186 are not live and are kept as records; film-overview now 233 shots (232 live + the edit-only S205 cut to black). Vault labels differ from app labels (vault S37 = app S45).
 
 **Video nodes (live, aiVideoGen in each scene's Production group):** Scenes 1-8 only, 112 nodes. Scenes 9-18 have no video nodes (Scene 9 prompts drafted in `prompts/video-pending-scene-09.md`, untracked draft, not approved).
 | Scene | Nodes | With output | Models |
