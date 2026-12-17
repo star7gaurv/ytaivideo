@@ -375,3 +375,10 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Live video nodes: 112 in Scenes 1-8; all have outputs except S105 and S106 (seedance-2.5, 4 s, never generated). S104 now has an output and is happywan (older log said S104-S106 on seedance). Scenes 9-18 have no video nodes.
 - STALE and corrected in docs/SERVER-HANDOFF.md: "20 clips to generate, about 4,630 credits" and "no Scene 3-18 videos recorded" (Scenes 1-7 and S98-S104 are generated).
 - Not verified: credit balance, clip quality, motion and sound. Read by a Haiku subagent (read-only); no ScreenWeaver writes.
+
+## 2026-12-17 Shot-count trace: vault 236 vs live 232 (director request)
+- Method: compared vault `shots/scene-04.md`, `scene-15.md` with live list_shots (action text). Nothing changed in ScreenWeaver.
+- Scene 4 (vault 25, live 24): vault S52 "boy raises his hand for silence" is not live. Order also differs: live plays potter's son (vault S39) after headman folds arms (S40); headman mends the cart (vault S49) comes before Chanakya's surprise (S46); live "follows down the path" (vault S61) comes before "looks back at friends" (S60). Live durations differ from vault (e.g. S45 8.4 s vs 7 s).
+- Scene 15 (vault 16, live 14): vault S181 (Ashoka's lips tremble) and one of the two "people search for their own" shots (S177 or S186) are not live. Live order differs: "drums gone" (vault S183) comes right after the burnt homes, and the walk, child's call and sword drop follow the narration.
+- Scene 17 (vault 8, live 7): vault S205 is the edit-only cut to black (known).
+- Reading: live looks like a later, narration-driven restructure of Scenes 4 and 15; Scene 4 video nodes and clips exist against the live shots. The vault shot files and specs for those scenes are therefore stale, not the live project. Owner decision needed before the vault is rewritten to match live (and film-overview regenerated).
