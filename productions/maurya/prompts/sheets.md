@@ -159,7 +159,7 @@ No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, water
 ## Scene 9 sheet (2026-12-09, gpt-image-2.5-sunburst, 16:9, 1K)
 - NANDA COMMANDER: four views plus face inset, photorealistic wording replacing the default 3D previs template, no references. Media `5f9089fb-1c8f-43e8-85d3-f7da43e31477-0`. Result: faces, maroon turban, scale breastplate and plain sword consistent across views; not yet owner-approved.
 
-## Scene 9 missing sheets (2026-12-17, owner instructed creation in ScreenWeaver; draft, not yet approved)
+## Scene 9 missing sheets (2026-12-17, owner instructed creation in ScreenWeaver; GENERATED 2026-12-17, nano-banana-2, 16:9, 1K, 7 credits each, 21 total; node <id>-story-gen; media ids: saffron cloth 31c64d72-abe5-410b-aabe-1d5827a23783-0, battle plain e5e6d0e2-782c-4f45-b4c6-c3da9e3dfb3a-0, lamp-lit stage 91cfa63e-d491-4409-b5f3-45c94275d382-0; not yet owner-approved)
 Models: nano-banana-2, 16:9, 1K (as Template C and the object template). Wording replaces any default 3D-previs text. No references.
 
 ### SAFFRON CLOTH (`7fcbfbdc-fc2d-43bc-854b-38d1a9145a51`, object)

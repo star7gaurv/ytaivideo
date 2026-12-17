@@ -9,7 +9,7 @@ One flat weathered grey-brown boulder under a large tree, flat on top, about wai
 ## KHICHDI PLATE (`@objects.khichdi_plate`, sheet: yes)
 A shallow plain earthen or metal plate of steaming yellow khichdi.
 
-## SAFFRON CLOTH (`@objects.saffron_cloth`, sheet: no)
+## SAFFRON CLOTH (`@objects.saffron_cloth`, sheet: yes, media 31c64d72-abe5-410b-aabe-1d5827a23783-0)
 A length of saffron cotton cloth used as a battle signal.
 
 ## ASHOKA'S SWORD (`@objects.ashoka_s_sword`, sheet: yes)

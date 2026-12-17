@@ -56,7 +56,7 @@ Frontier villages and small timber and mud-brick forts on the edges of Magadha, 
 ## PLAINS AND PALACE OF PATALIPUTRA (`@places.plains_and_palace_of_pataliputra`, sheet: yes, Scene 9)
 The plains before Pataliputra and the timber palace within its walls.
 
-## PATALIPUTRA BATTLE PLAIN (`@places.pataliputra_battle_plain`, sheet: no)
+## PATALIPUTRA BATTLE PLAIN (`@places.pataliputra_battle_plain`, sheet: yes, media e5e6d0e2-782c-4f45-b4c6-c3da9e3dfb3a-0)
 A wide dusty plain before the wooden ramparts and towers of Pataliputra.
 
 ## PATALIPUTRA CITY (`@places.pataliputra_city`, sheet: no)
@@ -107,7 +107,7 @@ A large reservoir in Saurashtra with an earth and stone embankment, rocky hills,
 ## MANUSCRIPT ROOM 1905 (`@places.manuscript_room_1905`, sheet: no)
 A quiet library room in early twentieth century Mysore: wooden shelves of cloth-wrapped palm-leaf manuscripts, soft window light.
 
-## LAMP-LIT STAGE (`@places.lamp_lit_stage`, sheet: no)
+## LAMP-LIT STAGE (`@places.lamp_lit_stage`, sheet: yes, media 91cfa63e-d491-4409-b5f3-45c94275d382-0)
 A classical Indian theatre stage with wooden pillars, rows of oil lamps and a painted curtain, audience in shadow.
 
 ## PARADE GROUND, PATALIPUTRA (`@places.parade_ground_pataliputra`, sheet: no, Scene 17)
