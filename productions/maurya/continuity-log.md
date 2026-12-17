@@ -342,6 +342,6 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Node positions under their shots not re-checked.
 - Open: narration file 18.0 s against 35 s of shots (+18 s slack, see film-overview); a second NARRATOR audio node (16.6 s) sits in the group.
 
-## 2026-12-17 ScreenWeaver support ticket sent (by owner)
-- Subject: set_prompt / set_node_settings fail with "reading and checking the project took 47-49 s". Text: docs/support-ticket-screenweaver-set-prompt.md. No reply yet.
+## 2026-12-17 ScreenWeaver support ticket drafted (NOT yet sent; correction)
+- Subject: set_prompt / set_node_settings fail with "reading and checking the project took 47-49 s". Text: docs/support-ticket-screenweaver-set-prompt.md. Owner asked Claude to send it; support address needed.
 - Scene 8 prompts S98-S106 remain unset in the app (vault: prompts/video-pending-scene-08.md). Next: retry set_prompt, or owner pastes by hand; then verify with get_group.
