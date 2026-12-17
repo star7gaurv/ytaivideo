@@ -388,3 +388,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Not live, kept as records in a "Not live" section / `removed_from_live`: Scene 4 S52 (raises hand for silence), Scene 15 S181 (lips tremble) and S186 (second "people search" shot, confirmed by id; the duplicate was S186, not S177). Scene docs mark them removed.
 - Checks: lint scene-04 0 errors; scene-15 0 errors, 1 warning (S179 same camera and characters as S177, copy risk, live order puts them two shots apart); compile_prompts --check 233 shots 0 errors; film-overview regenerated: 233 shots (232 live + S205 edit cut), 1289 s of shots, Scene 4 gap +0 s, Scene 15 +4 s (was +23 s).
 - Open: Scene 15 shot time now 63 s against 60 s of narration; the earlier "+23 s dead stretch" warning no longer applies. Story paragraph-to-shot links not re-checked.
+
+## 2026-12-17 Scene 9 video nodes created (owner: "make all the video nodes ... add prompts and with proper references")
+- 27 aiVideoGen nodes S107-S133 added to the Scene 9 Production group via a Haiku subagent, then verified independently against the saved get_group output: 27 unique names, prompts identical to `prompts/video-pending-scene-09.md`, all references resolved (art style, own shot panel, character/place sheets), none has output. HappyWan, 720p, 16:9, audio on; durations = shot length rounded up (S109 9 s, S124 6, S125 7, S127 12, S128 5, S130 8, S131 14, S133 10; rest 4 s). Nothing generated, no credits spent.
+- Model for Scene 9 chosen by the director (HappyWan, as Scenes 3-8); owner had named MAGI-2 only for S105/S106 (set to MAGI-2, 1080p; not generated).
+- Sync: Scene 9 shots 107.6 s vs 93.7 s narration; S116 (1 s) carries VO2 narration, editor must hold it. Node placement below shots not controllable via MCP (grid layout): owner to arrange if wanted.
+- Open: Scenes 10-18 video nodes (one scene per session); credit estimate and approval before generating any clip.
