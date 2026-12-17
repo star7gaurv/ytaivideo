@@ -394,3 +394,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Model for Scene 9 chosen by the director (HappyWan, as Scenes 3-8); owner had named MAGI-2 only for S105/S106 (set to MAGI-2, 1080p; not generated).
 - Sync: Scene 9 shots 107.6 s vs 93.7 s narration; S116 (1 s) carries VO2 narration, editor must hold it. Node placement below shots not controllable via MCP (grid layout): owner to arrange if wanted.
 - Open: Scenes 10-18 video nodes (one scene per session); credit estimate and approval before generating any clip.
+
+## 2026-12-17 Owner ruling: video node placement (owner: "video node must be just below every shot not like this")
+- Owner screenshot shows Scene 8/9 video nodes in a grid, not under their shots. Cause: ScreenWeaver `add_nodes` has no position setting and always lays nodes out in a grid; no other MCP tool moves nodes.
+- Scenes 10-18 (93 shots, S134 onward) NOT created: no node was added, so the layout is not made worse. Live shot data for Scenes 10-18 was read; prompts not yet written.
+- Open: owner to choose prompts-only (nodes placed by hand) or grid nodes; request a position option from ScreenWeaver support; Scenes 8-9 nodes need hand placement.

@@ -29,7 +29,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 **Storyboard (live):** 18 scenes, 232 shots, every shot has a panel (228 generated, 4 as_is); 0 unscheduled. Vault `film-overview.md` still counts 236: Scene 4 live 24 vs vault 25, Scene 15 live 14 vs vault 16, Scene 17 live 7 vs vault 8 (vault S205 is the cut to black made in the edit). Reconciled 2026-12-17: vault Scenes 4 and 15 synced to live (order, shot values, durations); vault S52, S181, S186 are not live and are kept as records; film-overview now 233 shots (232 live + the edit-only S205 cut to black). Vault labels differ from app labels (vault S37 = app S45).
 
-**Video nodes (live, aiVideoGen in each scene's Production group):** Scenes 1-8 only, 112 nodes. Scenes 9-18 have no video nodes (Scene 9 prompts drafted in `prompts/video-pending-scene-09.md`, untracked draft, not approved).
+**Video nodes (live, aiVideoGen in each scene's Production group):** Scenes 1-9, 139 nodes (Scene 9: S107-S133, HappyWan 720p, prompts in `prompts/video-pending-scene-09.md`, not generated). Scenes 10-18 (93 shots, S134 onward) have no video nodes. Owner ruling: video nodes must sit directly below their shot; the ScreenWeaver MCP cannot position nodes (`add_nodes` lays out a grid), so Scenes 8-9 nodes are in a grid and need hand placement. Scenes 10-18 held until the owner chooses prompts-only or grid nodes.
 | Scene | Nodes | With output | Models |
 |---|---|---|---|
 | 1 | 8 | 8 | seedance-2.5 4, happywan 4 |
@@ -49,7 +49,7 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 
 **Next**
 1. Owner decision: HappyWan vs Seedance 2.5 for S105, S106 and Scene 9; then generate S105-S106.
-2. Scene 9 (next scene in a new session): director note, approve `video-pending-scene-09.md`, create nodes S107-S133 (app labels), decide the seven shots longer than 4 s.
+2. Scenes 10-18: owner to choose (a) prompts-only files, nodes placed by hand below shots, or (b) grid nodes via MCP then drag. Ask ScreenWeaver support for a node-position option. Scene 9 nodes done; seven shots longer than 4 s kept at shot length.
 3. Reconcile the 4 shot-count differences (Scenes 4, 15, 17) and regenerate `film-overview.md`.
 
 ## Carry forward (2026-12-13; SUPERSEDED by the live status above for video, clip and credit facts; the open decisions listed here still apply unless ruled on)
