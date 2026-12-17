@@ -348,3 +348,10 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 
 ## 2026-12-17 set_prompt retry (owner request)
 - 2 more calls (1 prompt, 3 prompts) failed: "reading and checking the project took 49-50 s", nothing written. Total failures today: 7. Waiting on ScreenWeaver support reply (ticket sent by chat and email). Scene 8 prompts remain in prompts/video-pending-scene-08.md only.
+
+## 2026-12-17 ScreenWeaver support reply (Daniel, 1:42 PM, via Crisp email)
+- Confirmed: no partial writes; Scenes 6, 7 and 8 unchanged by the failed calls.
+- Cause: MCP calls have a 45 s limit; loading and checking the whole project (18 scenes, 232 shots) takes 47-49 s whatever the batch size. Smaller batches will not help.
+- Passed to their technical team (slow check, time limit); no date given.
+- Workarounds offered: (1) in-app Assistant (right dock, Ctrl+J) rewrites the S98-S106 prompts with the same tools and no MCP limit; uses credits, pay for actual use. (2) Edit each node by hand in the canvas (Production tab, Scene 8 group); free.
+- Owner decision pending. No further MCP set_prompt retries until ScreenWeaver changes the limit.
