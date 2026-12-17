@@ -355,3 +355,7 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Passed to their technical team (slow check, time limit); no date given.
 - Workarounds offered: (1) in-app Assistant (right dock, Ctrl+J) rewrites the S98-S106 prompts with the same tools and no MCP limit; uses credits, pay for actual use. (2) Edit each node by hand in the canvas (Production tab, Scene 8 group); free.
 - Owner decision pending. No further MCP set_prompt retries until ScreenWeaver changes the limit.
+
+## 2026-12-17 Reply sent to ScreenWeaver support (2:15 PM)
+- Owner-approved reply sent in the same Crisp thread from mycellstuffofficial@gmail.com: Assistant unusable (low credits), hand edit too slow against the delivery date; asked for a fix to the slow project check / 45 s limit, compensating credits if delayed, progress updates and an interim limit increase for project ZV8ltFyMoY1z1myWrYu4; suggested an MCP for a cheaper video generation platform; praised the platform and the 2026-12-16 updates. Signed "Maurya production team".
+- Scene 8 prompts S98-S106 still unset in the app. Awaiting reply.
