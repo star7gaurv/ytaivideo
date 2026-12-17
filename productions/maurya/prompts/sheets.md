@@ -158,3 +158,47 @@ No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, water
 
 ## Scene 9 sheet (2026-12-09, gpt-image-2.5-sunburst, 16:9, 1K)
 - NANDA COMMANDER: four views plus face inset, photorealistic wording replacing the default 3D previs template, no references. Media `5f9089fb-1c8f-43e8-85d3-f7da43e31477-0`. Result: faces, maroon turban, scale breastplate and plain sword consistent across views; not yet owner-approved.
+
+## Scene 9 missing sheets (2026-12-17, owner instructed creation in ScreenWeaver; draft, not yet approved)
+Models: nano-banana-2, 16:9, 1K (as Template C and the object template). Wording replaces any default 3D-previs text. No references.
+
+### SAFFRON CLOTH (`7fcbfbdc-fc2d-43bc-854b-38d1a9145a51`, object)
+```
+Photorealistic prop reference sheet of SAFFRON CLOTH, based on this description: a single length of plain saffron-orange handwoven cotton cloth, about two metres by one metre, soft and slightly crumpled, with a plain unfrayed woven selvedge and lightly frayed short ends, an even saffron-orange colour with natural uneven dye and faint dust, no pattern, no border, no emblem, no writing. Used by Chanakya as a battle signal in the 4th century BCE .
+
+Use the description as the single source of truth. Four complete views at the same scale (folded flat, hanging from one corner, loosely spread on a surface, three-quarter) and one close-up of the weave. Identical cloth in every view.
+
+Real handmade film prop photographed in a studio: true cotton texture, softbox lighting, plain white background.
+
+No hands or people. Not 3D, not CGI, not stylized. No text, labels, logos, watermarks, borders.
+```
+
+### PATALIPUTRA BATTLE PLAIN (`c15f02c4-6c69-482d-83ea-6cb62b7be262`, place)
+```
+Photorealistic live-action reference image of PATALIPUTRA BATTLE PLAIN, based on this description: Pataliputra, 4th century BCE: a wide dusty open plain of the Ganges valley, flat packed earth and dry trampled grass with low scrub, a gentle low ridge on the left and on the right flank, and a small rise to one side with a view of the whole field. On the far horizon a long plain reddish-brown timber palisade with tall square wooden watchtowers and a closed timber city gate. Early morning light, low sun, thin mist and dust, far blue haze. Plain ochre banners on the towers, no emblem.
+
+Use the description as the single source of truth. One single wide, slightly elevated view showing the full layout: the plain, both flank ridges, the rise and the palisade on the horizon.
+
+Real film location scout photograph: true-to-life earth, grass, timber and dust, with wear and age. Natural light, realistic shadows and scale, restrained natural colour grading, mature grounded mood.
+
+Accurate to the period in the description, with no stone fort, no domes, no arches, and no elements from any other period.
+
+Empty location, no people, no animals, no vehicles. Not 3D, not CGI, not animated, not painterly, not a collage.
+
+No text, labels, logos, watermarks, borders.
+```
+
+### LAMP-LIT STAGE (`0cf8a000-456e-40f9-abfa-783bc645e130`, place)
+```
+Photorealistic live-action reference image of LAMP-LIT STAGE, based on this description: a classical Indian theatre stage of ancient India: a low raised wooden platform with two plain carved timber pillars, a plain hand-painted cloth curtain at the back with a simple geometric pattern, a row of small clay oil lamps burning along the front edge of the stage, more hanging lamps, warm flickering amber light, deep shadow beyond the lamps, bare swept floor and woven reed mats laid in rows in the foreground for the audience.
+
+Use the description as the single source of truth. One single wide, slightly elevated view from the audience side showing the whole stage, pillars, curtain, lamps and the mat rows.
+
+Real film location scout photograph: true-to-life timber, cloth, clay and flame, with wear and age. Natural lamplight, realistic shadows and scale, restrained natural colour grading, mature grounded mood.
+
+No statues, no idols, no religious images, no figures painted on the curtain, and no elements from any other period.
+
+Empty location, no people. Not 3D, not CGI, not animated, not painterly, not a collage.
+
+No text, labels, logos, watermarks, borders.
+```

@@ -399,3 +399,8 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - Owner screenshot shows Scene 8/9 video nodes in a grid, not under their shots. Cause: ScreenWeaver `add_nodes` has no position setting and always lays nodes out in a grid; no other MCP tool moves nodes.
 - Scenes 10-18 (93 shots, S134 onward) NOT created: no node was added, so the layout is not made worse. Live shot data for Scenes 10-18 was read; prompts not yet written.
 - Open: owner to choose prompts-only (nodes placed by hand) or grid nodes; request a position option from ScreenWeaver support; Scenes 8-9 nodes need hand placement.
+
+## 2026-12-17 Scene 9 video prompts and missing sheets (WARNING/IDEA)
+- Scene 9 video prompts drafted (`prompts/video-pending-scene-09.md`, 27 nodes, app labels S107-S133), not approved, no nodes created.
+- Red names on shot nodes = element without a reference sheet: SAFFRON CLOTH, PATALIPUTRA BATTLE PLAIN, LAMP-LIT STAGE (NARRATOR is audio, none needed). Sheet prompts drafted in `prompts/sheets.md` ("Scene 9 missing sheets"). Owner instructed creation in ScreenWeaver (Pre-production > story elements). Browser run started; ScreenWeaver project open, Chrome tool then stopped responding (hook timeout) before any sheet was generated. Nothing generated, no credits spent.
+- Video prompts for S116 and S133 omit the missing sheets; add them back once approved sheets exist.
