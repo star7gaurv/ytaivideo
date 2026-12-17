@@ -25,7 +25,34 @@ All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a d
 - After every approval, ruling or change: vault first, then ScreenWeaver, then `python3 -I tools/compile_prompts.py --prod <slug> --check` and `python3 -I tools/lint.py productions/<slug>/specs/scene-NN.json`, then commit and push.
 - `git pull` at session start, `git push` at session end, so any machine continues from the same state.
 
-## Carry forward (2026-12-13; supersedes all older video, credit and next-step notes below)
+## Live status (2026-12-17, read from ScreenWeaver by MCP; supersedes every older video, shot-count and clip note below)
+
+**Storyboard (live):** 18 scenes, 232 shots, every shot has a panel (228 generated, 4 as_is); 0 unscheduled. Vault `film-overview.md` still counts 236: Scene 4 live 24 vs vault 25, Scene 15 live 14 vs vault 16, Scene 17 live 7 vs vault 8 (vault S205 is the cut to black made in the edit). The Scene 4 and Scene 15 differences are NOT yet reconciled shot by shot (open).
+
+**Video nodes (live, aiVideoGen in each scene's Production group):** Scenes 1-8 only, 112 nodes. Scenes 9-18 have no video nodes (Scene 9 prompts drafted in `prompts/video-pending-scene-09.md`, untracked draft, not approved).
+| Scene | Nodes | With output | Models |
+|---|---|---|---|
+| 1 | 8 | 8 | seedance-2.5 4, happywan 4 |
+| 2 | 20 | 20 | happywan 14, seedance-2.5 6 |
+| 3 | 22 | 22 | happywan 22 |
+| 4 | 24 | 24 | happywan 24 |
+| 5 | 10 | 10 | happywan 10 |
+| 6 | 7 | 7 | happywan 7 |
+| 7 | 12 | 12 | happywan 12 |
+| 8 | 9 | 7 | happywan 7 (S98-S104), seedance-2.5 2 (S105, S106: no output yet) |
+
+- Clips therefore exist for Scenes 1-7 and S98-S104. Not yet generated: S105, S106, and all of Scenes 9-18 (127 shots; nodes still to be created).
+- Node-level only: motion, sound and match to panels of these clips are not reviewed in the vault; the API exposes no failed flag on video nodes.
+- Narrator audio nodes live: S1 two (24.086, 19.306 s); S2 five; S3 three; S4 five; S5 two; S6 two; S7 one (74.346 s); S8 two (18.026, 16.563 s). Which Scene 8 clip is intended is still unconfirmed.
+- ScreenWeaver credit balance NOT re-read this session (last recorded 7,786 after the Scene 8 run).
+- MCP: support fixed the 45 s timeout on 2026-12-17; `set_prompt` verified working.
+
+**Next**
+1. Owner decision: HappyWan vs Seedance 2.5 for S105, S106 and Scene 9; then generate S105-S106.
+2. Scene 9 (next scene in a new session): director note, approve `video-pending-scene-09.md`, create nodes S107-S133 (app labels), decide the seven shots longer than 4 s.
+3. Reconcile the 4 shot-count differences (Scenes 4, 15, 17) and regenerate `film-overview.md`.
+
+## Carry forward (2026-12-13; SUPERSEDED by the live status above for video, clip and credit facts; the open decisions listed here still apply unless ruled on)
 
 **State**
 - Scenes 1-2 video setup is ready, nothing generated: 28 video nodes named by shot label, prompts and lengths set. List: `productions/maurya/prompts/video-final-scene-01-02.md`.

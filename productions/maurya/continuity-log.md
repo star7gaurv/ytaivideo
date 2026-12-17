@@ -369,3 +369,9 @@ Proposed fix order (none approved): 1) Scene 2 (S8A, S13B); 2) S154, S201, S143,
 - OPEN WARNING: about 20 s of shots against two NARRATOR clips (18.026 s and 16.563 s); which clip is intended is unconfirmed.
 - OPEN IDEA: start-frame input unwired on all Scene 8 nodes; wiring each storyboard panel to its node's start frame would tighten the match.
 - OPEN: model standardisation (happywan vs seedance-2.5) for S104-S106.
+
+## 2026-12-17 Live check of ScreenWeaver (director request: "check on live and update the stale information")
+- Live: 18 scenes, 232 shots, all with panels. Vault overview says 236: Scene 4 (24 vs 25), Scene 15 (14 vs 16), Scene 17 (7 vs 8; vault S205 is the edit-only cut to black). Scene 4 and 15 differences not yet traced to specific shots. OPEN.
+- Live video nodes: 112 in Scenes 1-8; all have outputs except S105 and S106 (seedance-2.5, 4 s, never generated). S104 now has an output and is happywan (older log said S104-S106 on seedance). Scenes 9-18 have no video nodes.
+- STALE and corrected in docs/SERVER-HANDOFF.md: "20 clips to generate, about 4,630 credits" and "no Scene 3-18 videos recorded" (Scenes 1-7 and S98-S104 are generated).
+- Not verified: credit balance, clip quality, motion and sound. Read by a Haiku subagent (read-only); no ScreenWeaver writes.
