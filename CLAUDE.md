@@ -22,7 +22,7 @@ This repository is the single source of truth for a YouTube video studio. You ar
 5. Storyboard and voice-over must be in sync before any video work: every narration sentence has a shot that shows it, long enough to hold the read. No video generation or video prompt work for a scene until it is synced.
 
 ## Productions
-One folder per video: `productions/<slug>/`. Its `README.md` says what it is and holds the ScreenWeaver project ID. Keep status, scene numbers and IDs out of this file; current state is in `docs/SERVER-HANDOFF.md`.
+One folder per video: `productions/<slug>/`. Its `README.md` says what it is and holds the ScreenWeaver project ID. Keep status, scene numbers and IDs out of this file; current state is in `docs/SERVER-HANDOFF.md`. At session start read its FIX FIRST section and raise those items to the owner before other work.
 
 ## Skills and handoff
 Project skills are in `.claude/skills/` (mirrored in `studio/skills/`). Server setup and current state: `docs/SERVER-HANDOFF.md`. Check a machine with `tools/bootstrap_check.sh`.

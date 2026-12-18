@@ -17,8 +17,15 @@
     tools/bootstrap_check.sh
 All lines should say OK (the ScreenWeaver line checks the terminal CLI only; a desktop app session can work even when it shows MISSING).
 
+## FIX FIRST (priority; the Director must raise this at the start of every new session or device, before other work, and ask the owner to decide)
+Added 2026-12-18. Remove each item only when the owner confirms it is fixed (check live with `get_group`).
+1. **Narration audio nodes sit one scene early in Scenes 14-16.** Kalinga clip (21.9 s, mediaId aud-f281c361, first shot S187) is in Scene 14, should be Scene 15. Buddhist-turn clip (23.3 s, aud-63b9ab15) is in Scene 15, its shots are in Scene 16. The 232 BC clip (22.7 s, aud-c9460dbf, first shot S214) is in Scene 16, should be Scene 17. Per scene: Scene 14 audio 44.1 s vs shots 25.2 s; Scene 17 audio 6.2 s vs shots 28.0 s. Film totals match (Sc14-17: 172.0 s narration vs 174.4 s shots). Fix or accept before any timeline or video work (film rule 5).
+2. **Duplicate audio nodes:** same clip twice in Scene 10 (aud-dd8ccaec), three times in Scene 12 (aud-090eaffe), twice in Scene 13 (aud-f46cb327); clips also repeat across Scenes 11-12 and 12-13. Check on the timeline that nothing plays twice.
+3. **Scenes 10-18 video nodes (93, S134-S226) are in a grid:** owner to drag each under its shot (tools cannot position nodes); same for Scenes 8-9. Nothing is generated; credit estimate and approval first.
+Details: `productions/maurya/continuity-log.md`, entry "Narration sync check, Scenes 10-18".
+
 ## First message in any new session
-    Read CLAUDE.md and continue as Director. Active production: maurya. State the current scene, last approved shot and pending approvals.
+    Read CLAUDE.md and continue as Director. Active production: maurya. First read the FIX FIRST section of docs/SERVER-HANDOFF.md and raise every item to the owner as the first suggestion. State the current scene, last approved shot and pending approvals.
 
 ## Daily rules (also in CLAUDE.md)
 - Show drafts before applying anything in ScreenWeaver; state credits before generating.
