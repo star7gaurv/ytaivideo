@@ -1,0 +1,116 @@
+# Scene 11 video prompts (from the shot action and voice-over; DRAFT for owner approval; nodes NOT created; not generated)
+
+
+HappyWan, 720p, 16:9, audio on. Labels are the app's (S143-S158). Form as `video-pending-scene-09.md`. Prompts follow the shot action and the narration heard over it; battle wording is bloodless; no instruments in audio. Nodes are not created: ScreenWeaver tools cannot place a node below its shot (owner ruling), so paste each prompt into a node you place under its shot. Node length = shot length rounded up, minimum 4 s.
+
+## S143
+Shot 9.0 s, node 9 s.
+
+```
+Medium shot, camera static, warm lamp light. Generals lean over a spread map around a table and gesture sharply at each other, quarrelling over it. Style: @#ad-text Open on exactly the composition of @#shot-2b4f99c1-fd97-430e-ab3e-7272aab0b017-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a tent interior: cloth, leather creak, low murmur without words, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S144
+Shot 9.0 s, node 9 s.
+
+```
+Long shot, camera tracking follow, hard daylight. Seleucus rides east at the head of a column of horsemen and foot soldiers along a dusty road toward a distant river, the camera following. Style: @#ad-text Open on exactly the composition of @#shot-cba04626-6577-4320-b707-f3a2dd6280d8-story-gen and keep its architecture, costumes, props and light as shown. Use @#0d755cb4-347d-456d-97b7-a9f1552bf105-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of hooves on dry ground, armour clinks, wind, dust, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S145
+Shot 9.2 s, node 10 s.
+
+```
+Extreme long shot, camera static, clear daylight. Across the wide river, Greek bronze and blue ranks face Mauryan saffron and cream ranks, war elephants looming behind the Mauryan lines; the lines stand still. Style: @#ad-text Open on exactly the composition of @#shot-97ec3c7f-8af8-42af-a387-73516167887e-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a river and open plain: wind, water, a distant elephant call, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S146
+Shot 7.0 s, node 7 s.
+
+```
+Medium long shot, camera static, clear daylight. Chandragupta stands before his lines, upright and calm, hand resting at his belt, and looks across the river. Style: @#ad-text Open on exactly the composition of @#shot-2b2fe383-70a8-4703-90cf-5a0e52ae21aa-story-gen and keep its architecture, costumes, props and light as shown. Use @#939519e2-8370-4a43-b002-7cd734f95d72-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of wind, cloth flapping, a distant elephant call, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S147
+Shot 7.0 s, node 7 s.
+
+```
+Medium long shot, camera static, clear daylight. Seleucus faces him from the far bank, armoured, steady and watchful, his cloak moving in the wind. Style: @#ad-text Open on exactly the composition of @#shot-84a9ef90-8923-4407-84ff-f8bc8d24dda7-story-gen and keep its architecture, costumes, props and light as shown. Use @#0d755cb4-347d-456d-97b7-a9f1552bf105-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of wind, cloth flapping, horses shifting, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S148
+Shot 8.7 s, node 9 s.
+
+```
+Extreme long shot, camera static, dusty daylight. Two armies close in a rising cloud of dust, seen from afar; shapes move and banners sway, nothing in close view. Style: @#ad-text Open on exactly the composition of @#shot-3e28127c-d95a-43e5-a254-4fa1d8b7bb57-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a distant roar of a field of men without words, dust wind, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S149
+Shot 8.9 s, node 9 s.
+
+```
+Medium shot, camera static, soft tent light. Seleucus and a mature Chandragupta sit across a low table and slide a sealed scroll between them, then nod. Style: @#ad-text Open on exactly the composition of @#shot-7144c41c-a2bb-45b8-99aa-e702dac5314c-story-gen and keep its architecture, costumes, props and light as shown. Use @#0d755cb4-347d-456d-97b7-a9f1552bf105-story-gen and @#939519e2-8370-4a43-b002-7cd734f95d72-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a tent interior: a scroll sliding, cloth, quiet breath, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S150
+Shot 7.0 s, node 7 s.
+
+```
+Extreme long shot, camera slow pan left, late warm daylight. A long line of elephants walks west along the road, the camera panning left to follow them. Style: @#ad-text Open on exactly the composition of @#shot-8d42ca07-5172-45d7-a99e-4030cad174c0-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of heavy footfalls, bells without melody, dust wind, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S151
+Shot 7.0 s, node 7 s.
+
+```
+Medium long shot, camera static, warm court light. Megasthenes bows before Chandragupta, who sits upright on the throne and acknowledges him with a small nod. Style: @#ad-text Open on exactly the composition of @#shot-416a42da-b9a6-4b08-98c9-71dfffcf5f96-story-gen and keep its architecture, costumes, props and light as shown. Use @#6803ac70-4017-48c7-b149-c231d1e18cf9-story-gen and @#939519e2-8370-4a43-b002-7cd734f95d72-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a court hall: cloth, soft footsteps on stone, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S152
+Shot 9.0 s, node 9 s.
+
+```
+Over-the-shoulder shot, camera static, warm window light. Megasthenes sits by a window overlooking the city and writes steadily on a scroll with a reed pen. Style: @#ad-text Open on exactly the composition of @#shot-04a93027-7fdf-4e26-abf7-042ebff9448b-story-gen and keep its architecture, costumes, props and light as shown. Use @#6803ac70-4017-48c7-b149-c231d1e18cf9-story-gen and @#71229684-41aa-433b-9acc-601936b1d188-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a quiet room: pen scratching, a soft breeze, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S153
+Shot 13.6 s, node 14 s.
+
+```
+Medium shot, camera slow dolly in, warm candlelight. Over a scholar's shoulder in 1793 Calcutta, William Jones compares a Greek text with a Sanskrit manuscript by candlelight and slowly turns a page, the camera pushing in. Style: @#ad-text Open on exactly the composition of @#shot-8c8f5314-2239-4f07-b24d-1132b18bb316-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a quiet room: a flickering candle, paper turning, crickets outside, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S154
+Shot 4.0 s, node 4 s.
+
+```
+Medium long shot, camera static, clear daylight. A Greek envoy's caravan passes peacefully through a frontier gate while Greek and Mauryan guards stand at ease side by side. Style: @#ad-text Open on exactly the composition of @#shot-058cfd3d-eeb4-49d4-8061-a88da1eace20-story-gen and keep its architecture, costumes, props and light as shown. Use @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of hooves, cart wheels, wind, quiet murmur without words, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S155
+Shot 5.1 s, node 6 s.
+
+```
+Medium shot, camera static, warm lamp light. Chandragupta lays his sword aside on the table and draws a stack of palm-leaf records towards him. Style: @#ad-text Open on exactly the composition of @#shot-4c853487-438f-4edf-a3f4-b68e6621d7b3-story-gen and keep its architecture, costumes, props and light as shown. Use @#939519e2-8370-4a43-b002-7cd734f95d72-story-gen and @#570c7b83-db39-43f0-a44a-c7288671f67b-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a quiet chamber: metal set on wood, leaves rustling, a flickering lamp, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S156
+Shot 3.0 s, node 4 s.
+
+```
+Extreme long shot, camera static, cold dawn light. Mauryan soldiers in saffron and cream guard a snowy Hindu Kush pass at dawn, still and watchful. Style: @#ad-text Open on exactly the composition of @#shot-4ff8c322-a83f-41a7-8e2b-ee4dda46cbf1-story-gen and keep its architecture, costumes, props and light as shown. Use @#7ea362b8-4053-43de-adfb-dd653c0c5948-story-gen only as appearance references. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of mountain wind, cloth flapping, snow crunch, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S157
+Shot 2.1 s, node 4 s.
+
+```
+Extreme long shot, camera static, soft daylight. A wide green river delta of Bengal, cargo boats gliding on the water and Mauryan soldiers standing on the bank. Style: @#ad-text Open on exactly the composition of @#shot-d99c328b-2c94-42cf-9823-cef1f8238acc-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of water lapping, birdsong, wind in reeds, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
+
+## S158
+Shot 4.0 s, node 4 s.
+
+```
+Extreme long shot, camera static, hard daylight. A column of Mauryan soldiers and elephants crosses the rocky Deccan plateau. Style: @#ad-text Open on exactly the composition of @#shot-d8e5ee7d-44af-4aa8-ad13-45377c48bac8-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of footfalls on stone, bells without melody, wind, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
