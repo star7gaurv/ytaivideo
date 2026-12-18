@@ -1,4 +1,4 @@
-# Scene 16 video prompts (from the shot action and voice-over; DRAFT for owner approval; nodes NOT created; not generated)
+# Scene 16 video prompts (from the shot action and voice-over; APPLIED as grid nodes 2026-12-18; owner to drag each under its shot; not generated; clips need owner approval and credit estimate)
 
 
 HappyWan, 720p, 16:9, audio on. Labels are the app's (S201-S213). Form as `video-pending-scene-09.md`. Prompts follow the shot action and the narration heard over it; battle wording is bloodless; no instruments in audio. Nodes are not created: ScreenWeaver tools cannot place a node below its shot (owner ruling), so paste each prompt into a node you place under its shot. Node length = shot length rounded up, minimum 4 s.
