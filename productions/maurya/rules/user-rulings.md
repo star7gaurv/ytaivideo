@@ -144,3 +144,6 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 
 ## 2026-12-20 S149 prompt rewrite
 Owner: "start with shot 149 ... add details so the video looks realistic not robotic or sloppy; people should not be identical; people movement should be unlike or different not in sync". Then "approv" (S149 draft prompt and camera change to dolly-in).
+
+## 2026-12-20 S149 and S150
+Owner: "149 prompt is good. go on next". Then "yes" to applying the S150 prompt to the S150 video node (vault and ScreenWeaver, no generation).

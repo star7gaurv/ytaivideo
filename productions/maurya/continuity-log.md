@@ -514,3 +514,8 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 ## 2026-12-20 S149 (vault S142) video prompt rewritten and applied; not generated
 - Prompt: open riverside canopy (the old "tent interior" contradicted the panel), staggered timed beats for Seleucus and Chandragupta, different actions for each officer and guard, named environment motion, closed lips. Camera field none -> dolly-in (shot 7144c41c). Panel unchanged. Node aiVideoGen-b4fec522 still HappyWan 720p, 9 s; MAGI-2 1080p suggested for faces, owner decision pending. No credits spent.
 - Template for the remaining 77 prompts; next: S150-S158 (S156/S157/S158 crowd and army rules).
+
+## 2026-12-20 S150 (vault S143) video prompt rewritten and applied; not generated
+- Node aiVideoGen-5aa0953f, HappyWan 720p, 7 s, pan-left unchanged. Prompt: varied pace so gaps open and close, different action per mahout, elephant and escort soldier, named pennant, dust and footfall motion, closed lips.
+- OPEN WARNING: panel elephants look to face screen-right (toward camera) while the shot text says they walk west, right to left; panel is evenly spaced and has black bars top and bottom (crop in timeline, free). Panel redraw about 8 credits if owner wants the direction changed.
+- S149 prompt owner-approved ("149 prompt is good"); S149 not generated (estimate 180 credits, awaiting approval).
