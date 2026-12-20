@@ -18,11 +18,15 @@ Long shot, camera tracking follow, hard daylight. Seleucus rides east at the hea
 ```
 
 ## S145
-Shot 9.2 s, node 10 s.
+Shot 5 s, node 5 s. Reworked 2026-12-20 under the crowd rules; MAGI-2 1080p.
 
 ```
-Extreme long shot, camera static, clear daylight. Across the wide river, Greek bronze and blue ranks face Mauryan saffron and cream ranks, war elephants looming behind the Mauryan lines; the lines stand still. Style: @#ad-text Open on exactly the composition of @#shot-97ec3c7f-8af8-42af-a387-73516167887e-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of a river and open plain: wind, water, a distant elephant call, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+Wide shot from the near bank, slow pan right along the river, clear daylight. Foreground Mauryan soldiers shift weight, one tightens a shield strap, another glances at the man beside him, a third looks across the water; spear tips sway out of unison. An elephant steps forward and lifts its trunk while the mahout leans. Orange pennants snap at different rhythms, dust drifts across the sand, the river races and breaks white against the stones. On the far bank the Greek bronze and blue block stays tight, blue banners stirring. No two figures move alike. Style: @#ad-text Open on exactly the composition of @#shot-97ec3c7f-8af8-42af-a387-73516167887e-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of wind, running water, cloth and armour, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
 ```
+
+## S145A
+Shot 4.2 s. Video node not created yet; prompt to be written after its panel is approved.
+
 
 ## S146
 Shot 7.0 s, node 7 s.

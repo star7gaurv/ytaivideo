@@ -467,3 +467,10 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 - Good earlier crowd shots (Scene 2, Seedance): S6 (boats on river, slow pan right), S7 (dolly in), S10 (raging river, rain, Porus on elephant large in the foreground, pan left), S12 (crane up, surge, spray). They have a large foreground subject or strong natural motion, a camera move, and short motion-first prompts.
 - Scene 10-11 wide crowd shots use "camera static" and generic actions on distant uniform panels.
 - Proposed fix rules (awaiting owner approval, not yet rulings): crowd panels with large varied foreground figures and motion cues; camera move on every wide crowd shot; motion-first prompts with specific verbs; one test clip per shot type viewed before batching.
+
+## 2026-12-20 S145 rework (owner: "S145 first", "Approve draft")
+- Vault S138 (app S145): camera none -> pan-right, 9.2 s -> 5 s; new panel prompt (foreground soldiers in varied poses, loose ranks, two elephants, fast braided river, dust, pennants; no grids). New shot S138A (app S145A, 4.2 s, continuation) covers the rest of the narration line "दोनों शक्तियाँ आमने-सामने हो गईं" with a closer, livelier view.
+- Applied in ScreenWeaver (no credits): S145 shot spec, S145 panel prompt (custom), S145 video prompt (motion first, no "camera static"), S145 node duration 5 s, S145A shot and panel prompt. S143 node duration restored to 9 s.
+- NOT generated: S145 panel (old image still in place), S145A panel, S145 video, S145A video node (not created yet).
+- WARNING: S145A inherits framing and camera from its chain head (extreme-long, pan-right); its closeness comes from the action text only. S145A panel model is nano-banana-3 while S145 is nano-banana-2; align before generating.
+- Per rule 4 of the crowd rules, S145 is the test clip for army shots; view it before generating S148, S150, S156-S158.
