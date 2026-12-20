@@ -498,3 +498,15 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 
 ## 2026-12-20 OPEN ISSUE: S145 video not rerun (owner ruling)
 - Owner: "i dont want to rerun S145". The S145 node holds the 80 cr clip made on the stale panel (old high-angle grid look, static). It is NOT approved. Decide later: keep it, cover S145 with S145A and a cutaway, or rerun on the approved panel (about 80 cr).
+
+## 2026-12-20 OPEN ISSUE: prompt review of the 78 video nodes not yet generated (S149-S226, Scenes 11-18; Scenes 1-10 have none open)
+Read-only review, nothing changed in ScreenWeaver. Findings:
+- Every prompt is one short sentence of action; none has the S145A standard (specific verbs, one different action per person or group, named secondary motion such as dust, cloth, water, pennants).
+- BLOCKER (crowd rules 2-3, "static" or "still" wide multi-person shots): S154, S156, S157, S158, S160, S164, S166 (hand-to-hand chain, escalator risk), S177, S182 (whole crowd lowers sticks together), S187 (armies collide, tiny uniform figures), S189, S193, S216 (tired soldiers "stand").
+- WARNING (single-file or ranked lines, check the panel): S150, S217, S181.
+- WARNING (speech vs "no lip-sync" line): S201 (monk speaks), S168, S185 (whispering), S194 (child calls). Use closed-mouth gestures instead.
+- WARNING (named character without its sheet): S201 (Ashoka after Kalinga), S209 (Mahendra), S210 (Sanghamitra).
+- WARNING (abstract or transition effects risk a graphic look): S215 (map provinces fade), S222 (wheel dissolves into chakra).
+- WARNING (long clip, little change): S169 18 s, S223 17 s, S179 15 s, S153 14 s, S170 14 s, S212 13 s.
+- WARNING (model): S149+ use HappyWan 720p, S143-S148 use MAGI-2 1080p, so Scene 11 changes quality mid-scene. Owner decision.
+- Too much action for the clip length: S154 (4 s).
