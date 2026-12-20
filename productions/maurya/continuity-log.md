@@ -541,7 +541,7 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 - Nodes S160-S170 (HappyWan 720p, audio on, references unchanged). Each prompt: staggered different actions per person, named environment motion, lips closed, plain field-recording audio. No credits spent.
 - Camera fields: S160/S162/S163/S168/S169/S170 dolly-in; S161/S164/S166 pan-right; S165 pan-follow and S167 pan-right unchanged. Owner approved S160's change; the others followed "update all" and are reversible.
 - OPEN WARNING S167 (10 s, carved letters): the model may rewrite the lettering; prompt says letters never change; check the clip before use and consider 5-6 s.
-- OPEN WARNING S169 (18 s node, 12 s shot) and S170 (14 s node, 9-13 s shot): long clips with little change; trim node length before generation to save credits (owner decision).
+- CORRECTION (owner 2026-12-20: shot lengths follow the voiceover): S169 (18 s) and S170 (13.3 s) shots in ScreenWeaver are voiceover-timed, so the 18 s and 14 s nodes are correct and must NOT be trimmed. The vault shots/scene-12.md durations for S156/S157 (12 s / 9 s) are out of date versus ScreenWeaver and need a sync check. Long clips with little change remain a cost risk, not a trim.
 - OPEN WARNING S161 (4 s node vs 3.3 s shot), S162 (4 s node vs 2 s shot), S163 (4 s node vs 2 s shot): the nodes are longer than the shots; trim in the timeline.
 - OPEN WARNING S168: whisper shown by a cupped hand over the mouth to avoid lip-sync; audio set to street ambience only.
 - Panels S166 (crowd) and S164 (grain line) have no soldier/worker entities; panel is the only appearance reference.
