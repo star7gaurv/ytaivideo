@@ -482,3 +482,9 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 ## 2026-12-20 S145A panel redone (owner: "Approve 8 credits")
 - New S145A panel `18d5c50d-89fb-44c4-a8ed-60323d1cff06-0` (nano-banana-2, 8 cr; earlier nano-banana-3 version `246364d2-...-0` rejected as illustrated and grid-like). Awaiting owner approval.
 - Director review: photoreal, clearly closer than S145, three different men and one elephant, dust and pennants. WARNING: far-bank banners are red, not Greek blue (S145 has blue); the Greek block is not visible, only a distant dusty line. The video prompt should not mention the far bank. The elephant's head is cropped at the right edge.
+
+## 2026-12-20 S145 video run on the WRONG panel (80 cr) - issue
+- Owner approved 80 cr; clip `vid-e34ffe6d-8798-423d-b470-ccd828467e1a` (5 s) was generated. Frames show the OLD high-angle composition (dense uniform ranks, tiny figures), not the approved panel. Cause (proved by get_group): after "run_generations" on a shot panel that already had an image, the node's selected output stayed on an older version (`f0de396a-...-0`); the video node cites the selected output. Same risk for S145A.
+- Fix applied (free): `set_shot_panel` selected the approved panels, S145 `2b4a56ff-...-0` and S145A `18d5c50d-...-0`.
+- The 80 cr clip is NOT a valid test of the new panel and is not judged against the crowd rules. A new run needs a new estimate and approval.
+- Lesson: after regenerating a panel, always read back the selected output (get_group) and compare with the approved media id BEFORE any video run.

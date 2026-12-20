@@ -10,3 +10,6 @@
 - ScreenWeaver narrator dialogue box: each line must read NARRATOR: “text”, one script line per row, taken from the script and never pasted from a shot description (the raw @# ID gives "unknown reference"). Do not delete the NARRATOR prefix or quotes; unquoted or unprefixed text is not voiced.
 
 - Crowd and army shots: when a retry on another model with the same panel and prompt gives the same near-still, uniform result, the cause is the panel and prompt, not the model. Give wide crowd panels a large foreground subject, varied figures and motion cues, add a slow camera move, write motion-first prompts with specific verbs, and test one clip per shot type before batching (Maurya S137, S145; owner-approved 2026-12-20).
+
+## ScreenWeaver: regenerated panel may not become the selected panel (2026-12-20)
+Regenerating a shot panel that already has an image adds a version but the selected output can stay on an older one; video nodes read the selected output. Before estimating a video, read the panel node (get_group) and confirm its output mediaId equals the approved panel; if not, call set_shot_panel (free). Cost of missing this: 80 credits.
