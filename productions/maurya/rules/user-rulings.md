@@ -171,3 +171,5 @@ Owner: "these shot length is as per the voiceover. if i shorten the length of sh
 
 ## 2026-12-20 S184 (vault S171, Scene 14) panel: remove crowned figure
 Owner: "improvise shot 184... i can see dhanand sitting beind on the throne. remove him and rewrite this prompt with detail", then "add it there" (add the no-crowned-figure line to the panel prompt). Panel prompt edited in ScreenWeaver (free edit); panel not yet regenerated; video prompt draft not yet applied.
+
+Owner (same shot): "but empty throne should be there". Panel prompt reworded: the gilded throne stands EMPTY on its dais, clearly visible, nobody on it; no crowned figure. Not regenerated yet.

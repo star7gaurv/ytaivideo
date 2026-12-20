@@ -549,3 +549,4 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 ## 2026-12-20 S184 (vault S171) panel prompt amended; not regenerated
 - Defect: a crowned figure stood behind the princes in the selected panel (653df8bc-...-0), wrong after the king's death. Added to the panel prompt: "The late king is dead: no throne, no seated or standing king and no crowned figure anywhere in the frame; behind the princes only the red and ochre curtains and the empty dais."
 - Video node b6fd0627 keeps its old prompt until the panel is redone and approved. A video prompt cannot remove a figure that is in the panel.
+- S184 panel prompt reworded 2026-12-20 per owner: empty throne must stay visible on the dais between the curtains; no crowned figure anywhere. Estimate for panel redo 9 credits (max 11), awaiting owner approval.
