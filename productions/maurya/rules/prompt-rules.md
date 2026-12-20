@@ -51,3 +51,12 @@ Reference sheet (place) 5; character sheet 3; shot draft 7-12 depending on refer
 - Never put several similar unnamed rulers in one frame (S3A: three near-identical kings, action unreadable). One ruler per shot, distinct age, build, colour, place and a visible task.
 - New-shot panels were generated straight into the shot nodes (16 panels, 2026-12-12), against the draft-node step in workflow.md. Draft first; apply only after approval.
 - Video audio block (S1, ScreenWeaver, Seedance 2.5, task cgt-20261213180021-2gbrk: "output audio may be related to copyright restrictions"; 0 credits kept). Cause not proven; likely generated music. Write audio as a plain field recording of named ambient sounds "and nothing else", and exclude music, score, instruments, drums and chanting.
+
+## Crowd and army shots (owner ruling 2026-12-20, "Approve rules")
+Evidence: S137 (escalator crowd, robotic faces) and S145 (near-still army, fake river) look like AI slop on MAGI-2 and on a HappyWan retry with the same panel and prompt, so panel and prompt decide the motion, not the model. Good Scene 2 crowd shots (S6, S7, S10, S12) had a camera move, a large foreground subject or strong natural motion, and a short motion-first prompt.
+1. Panels: a crowd or army panel has a large foreground group or subject, varied poses and headings, overlapping figures and visible motion cues (dust, wind, banners, water). No grids, no evenly spaced single-file lines, no thousands of tiny uniform figures.
+2. Camera: every wide crowd or army shot gets a slow move (pan, dolly or crane). No "camera static" on a wide multi-person shot.
+3. Prompts: lead with the motion and use specific verbs and named dynamic elements (water speed, banners snapping, riders cantering). One action per group; never "stand still" or one generic action for the whole crowd.
+4. Test first: one test clip per shot type (crowd, army, aerial), viewed by the director, before the rest are generated.
+5. Cutting: a wide establishing shot that cannot be made lively is kept to 3-4 s and covered with a closer, livelier shot.
+Open: S137, S143 (clip judged acceptable by director; owner's view pending), S145 and the ungenerated wide shots S148, S150, S156, S157, S158 (app labels) need review against these rules before generation.
