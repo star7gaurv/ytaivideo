@@ -168,3 +168,6 @@ Owner: "ok.. update all the scene 12 prompts" (after the S160 draft with dolly-i
 
 ## 2026-12-20 Do not trim nodes against voiceover timing
 Owner: "these shot length is as per the voiceover. if i shorten the length of shot it might affect the synchrocity". Ruling: shot and node lengths follow the voiceover; never shorten a node below its shot to save credits.
+
+## 2026-12-20 S184 (vault S171, Scene 14) panel: remove crowned figure
+Owner: "improvise shot 184... i can see dhanand sitting beind on the throne. remove him and rewrite this prompt with detail", then "add it there" (add the no-crowned-figure line to the panel prompt). Panel prompt edited in ScreenWeaver (free edit); panel not yet regenerated; video prompt draft not yet applied.
