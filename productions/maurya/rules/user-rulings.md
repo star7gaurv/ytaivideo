@@ -139,3 +139,5 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-20: "Approve S145A" (S145A panel `18d5c50d-89fb-44c4-a8ed-60323d1cff06-0` approved).
 
 - 2026-12-20: Owner approved the S145A video (job 2d292ffd, `vid-2d292ffd-1f70-478b-a4eb-9f3f81b60dc6`, MAGI-2 5 s). Quote: "Approve S145A". Director's trim to 4.2 s proposed in the same message.
+
+- 2026-12-20: Owner declined to rerun the S145 video. Quote: "i dont want to rerun S145". The S145 node keeps the clip generated on the stale panel (`vid-e34ffe6d-...`); the panel and prompt stay approved in case the owner reverses.

@@ -495,3 +495,6 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 ## 2026-12-20 S145A video approved
 - Clip `vid-2d292ffd-...` viewed (contact sheet): three soldiers with different, staggered actions, elephant and mahout natural, pennants and river moving. Passes crowd rules 1-4 (first army/crowd test clip). Warnings: elephant enters from the right edge instead of being in frame at start; mahout scrambles late; faint regular ranks on the far bank haze (do not cut to it). Trim to 4.2 s at the timeline.
 - Rule 4 result: foreground-group panel plus motion-first prompt works on MAGI-2. S145 video still has no valid clip (80 cr clip was on the wrong panel).
+
+## 2026-12-20 OPEN ISSUE: S145 video not rerun (owner ruling)
+- Owner: "i dont want to rerun S145". The S145 node holds the 80 cr clip made on the stale panel (old high-angle grid look, static). It is NOT approved. Decide later: keep it, cover S145 with S145A and a cutaway, or rerun on the approved panel (about 80 cr).
