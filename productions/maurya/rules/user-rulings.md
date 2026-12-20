@@ -156,3 +156,6 @@ Owner: "S155", then "yes" (S155 draft prompt and camera change to dolly-in; no g
 
 ## 2026-12-20 S156
 Owner: "S156", then "yes, next" (S156 draft prompt and camera change to dolly-in; no generation).
+
+## 2026-12-20 S157 and next five shots
+Owner: "yes" (S157 draft prompt and camera change to pan-left; no generation). Then "keep working on the next five shot" (S158 onward, drafts for approval).

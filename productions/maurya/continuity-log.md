@@ -529,3 +529,6 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 
 ## 2026-12-20 S156 (vault S147A) video prompt rewritten and applied; not generated
 - Node aiVideoGen-ca3b0f9d, HappyWan 720p, 4 s. Camera static -> dolly-in (shot 4ff8c322). Old "still and watchful" removed (crowd rule 3); four guards each with a different action, drifting mist, blowing snow, creeping light. Panel unchanged. No credits spent.
+
+## 2026-12-20 S157 (vault S147B) video prompt rewritten and applied; not generated
+- Node aiVideoGen-0c88351c, HappyWan 720p, 4 s (narration 2.1 s). Camera static -> pan-left (shot d99c328b). Four foreground soldiers with different actions, boats at different speeds, net, egrets, smoke. Panel unchanged (black bars, crop in timeline). No credits spent.

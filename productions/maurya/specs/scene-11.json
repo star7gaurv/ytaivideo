@@ -217,7 +217,7 @@
       "shot_id": "d99c328b-2c94-42cf-9823-cef1f8238acc",
       "location": "bengal",
       "shot_value": "extreme-long",
-      "camera": "static",
+      "camera": "pan-left",
       "characters": [],
       "background_characters": [],
       "looks": {},

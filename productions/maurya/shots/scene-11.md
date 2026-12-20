@@ -47,7 +47,7 @@ In his chamber at @places.pataliputra_court_and_streets, @characters.chandragupt
 ## S147A | extreme-long | dolly-in | 3s
 At dawn, Mauryan soldiers in saffron and cream guard a snowy mountain pass of the Hindu Kush at @places.north_western_mountain_pass. @characters.narrator (V.O.): "अब साम्राज्य पश्चिम में हिंदूकुश से लेकर"
 
-## S147B | extreme-long | none | 2.1s
+## S147B | extreme-long | pan-left | 2.1s
 A wide river delta of Bengal at @places.pataliputra_and_the_provinces, cargo boats on the water and Mauryan soldiers on the green bank. @characters.narrator (V.O.): "पूर्व में बंगाल तक"
 
 ## S147C | extreme-long | none | 4s
