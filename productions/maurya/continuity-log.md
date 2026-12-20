@@ -519,3 +519,7 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 - Node aiVideoGen-5aa0953f, HappyWan 720p, 7 s, pan-left unchanged. Prompt: varied pace so gaps open and close, different action per mahout, elephant and escort soldier, named pennant, dust and footfall motion, closed lips.
 - OPEN WARNING: panel elephants look to face screen-right (toward camera) while the shot text says they walk west, right to left; panel is evenly spaced and has black bars top and bottom (crop in timeline, free). Panel redraw about 8 credits if owner wants the direction changed.
 - S149 prompt owner-approved ("149 prompt is good"); S149 not generated (estimate 180 credits, awaiting approval).
+
+## 2026-12-20 S154 (vault S147D) video prompt rewritten and applied; not generated
+- Node aiVideoGen-8855bdcf, HappyWan 720p, 4 s. Camera static -> dolly-in (shot 058cfd3d). Prompt follows the panel (warm afternoon, dry hills; old text said "clear daylight"), a different action for each of four guards, envoy, porters and camels, closed lips. Panel unchanged. No credits spent.
+- Skipped so far in order: S151, S152, S153 (owner chose S154).

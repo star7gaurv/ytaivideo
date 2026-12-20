@@ -38,7 +38,7 @@ In @places.pataliputra_court_and_streets, @characters.megasthenes bows before @c
 ## S146 | medium | dolly-in | 13.6s
 Calcutta, 1793: by candlelight in @places.calcutta_study, a scholar, William Jones, compares a Greek text with Sanskrit manuscripts. @characters.narrator (V.O.): "सदियों बाद, 1793 में विद्वान विलियम जोन्स ने पहचाना कि ये दोनों नाम एक ही सम्राट के हैं,"
 
-## S147D | medium-long | none | 4s
+## S147D | medium-long | dolly-in | 4s
 At a frontier gate at @places.north_western_mountain_pass, a Greek envoy's caravan passes through peacefully while Greek and Mauryan guards stand at ease side by side. @characters.narrator (V.O.): "उधर सेल्यूकस से मित्रता के बाद पश्चिमी सीमा सुरक्षित हो चुकी थी,"
 
 ## S147E | medium | none | 5.1s

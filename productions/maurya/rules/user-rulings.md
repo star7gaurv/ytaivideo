@@ -147,3 +147,6 @@ Owner: "start with shot 149 ... add details so the video looks realistic not rob
 
 ## 2026-12-20 S149 and S150
 Owner: "149 prompt is good. go on next". Then "yes" to applying the S150 prompt to the S150 video node (vault and ScreenWeaver, no generation).
+
+## 2026-12-20 S154
+Owner: "work on 154", then "approv" (S154 draft prompt and camera change to dolly-in; no generation).
