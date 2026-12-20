@@ -159,3 +159,6 @@ Owner: "S156", then "yes, next" (S156 draft prompt and camera change to dolly-in
 
 ## 2026-12-20 S157 and next five shots
 Owner: "yes" (S157 draft prompt and camera change to pan-left; no generation). Then "keep working on the next five shot" (S158 onward, drafts for approval).
+
+## 2026-12-20 S158 skipped, S159 approved
+Owner: "leave this one... continue working on next prompt" (S158 rewrite not applied; original prompt stays). Then "ok" (S159 draft prompt, no camera change; no generation).

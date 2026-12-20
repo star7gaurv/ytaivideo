@@ -532,3 +532,7 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 
 ## 2026-12-20 S157 (vault S147B) video prompt rewritten and applied; not generated
 - Node aiVideoGen-0c88351c, HappyWan 720p, 4 s (narration 2.1 s). Camera static -> pan-left (shot d99c328b). Four foreground soldiers with different actions, boats at different speeds, net, egrets, smoke. Panel unchanged (black bars, crop in timeline). No credits spent.
+
+## 2026-12-20 S159 (vault S148, Scene 12) video prompt rewritten and applied; not generated
+- Node aiVideoGen-c6445d6f, HappyWan 720p, 8 s, camera crane unchanged. River boats at different speeds, smoke, carts, porters, field workers; no new structures. References: art style, panel, city sheet. No credits spent.
+- S158 rewrite offered and declined by owner; original prompt kept (static, generic crowd) - still a BLOCKER-class crowd shot if generated as is.
