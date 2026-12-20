@@ -458,3 +458,12 @@ Owner: crowd moves "like an escalator", people look like robots/zombies, nothing
 - Seen: (1) embankment line of about 15 figures, evenly spaced, same stride, single file, all same direction; (2) bridge crowd packed, all heading the same way at one pace, faces soft and similar, heads not turning; (3) marigold petals drift in the air over water without clear source; (4) camera move reveals more of the town; crowd stays a few pixels per figure at full frame.
 - Likely causes (not proven): panel composition is the source (model copies the evenly spaced line and uniform flow); figures too small for the model to give individual gait; prompt has one generic action ("People pour into the streets") with no direction, variation or individual action.
 - Proposed (awaiting owner decision): rework the S137 panel (looser crowd, no single-file line, larger figures, varied heading and activity) before regenerating; rewrite the prompt with per-group actions. Nothing generated.
+
+### 2026-12-20 S145 clip reviewed (10 s, MAGI-2); same result on HappyWan retry
+Owner: river fake, soldiers stand still like robots; HappyWan retry with the same prompt and panel gives the same result.
+- Frames at 0, 2, 4, 6, 8 s are almost identical: the clip is close to a still of the panel. Water, ranks and banners barely change.
+- Same output on two models with the same panel and prompt means the model is not the cause; panel and prompt are.
+- Panel S145: calm river, thousands of tiny, uniform figures in dense grids, no foreground subject, no motion cue. Camera static. Nothing for the model to animate.
+- Good earlier crowd shots (Scene 2, Seedance): S6 (boats on river, slow pan right), S7 (dolly in), S10 (raging river, rain, Porus on elephant large in the foreground, pan left), S12 (crane up, surge, spray). They have a large foreground subject or strong natural motion, a camera move, and short motion-first prompts.
+- Scene 10-11 wide crowd shots use "camera static" and generic actions on distant uniform panels.
+- Proposed fix rules (awaiting owner approval, not yet rulings): crowd panels with large varied foreground figures and motion cues; camera move on every wide crowd shot; motion-first prompts with specific verbs; one test clip per shot type viewed before batching.
