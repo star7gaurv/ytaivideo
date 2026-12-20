@@ -478,3 +478,7 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 ## 2026-12-20 S145 and S145A panels generated (owner approved 19 credits)
 - Place token removed from both panel prompts (the frontier place has no reference image, so the run was refused); setting is described in words. Panels: S145 `2b4a56ff-b8c1-4970-a401-9cea077f14a9-0` (nano-banana-2, 7 cr), S145A `246364d2-e52b-4500-995f-66a156f3b467-0` (nano-banana-3, 12 cr). Both awaiting owner approval; old S145 panel `e5364f25-...-0` kept as an earlier version.
 - Director review: S145 meets the crowd rules (large varied foreground group, fast river with white water, elephants, dust, pennants); WARNING: the Greek block is a thin strip at top left, faces in the foreground are similar, palette is very warm. S145A: WARNING clean, slightly illustrated look versus S145; far-bank Greek ranks and spears are evenly spaced (grid-like); framing is not much closer than S145 (copy risk).
+
+## 2026-12-20 S145A panel redone (owner: "Approve 8 credits")
+- New S145A panel `18d5c50d-89fb-44c4-a8ed-60323d1cff06-0` (nano-banana-2, 8 cr; earlier nano-banana-3 version `246364d2-...-0` rejected as illustrated and grid-like). Awaiting owner approval.
+- Director review: photoreal, clearly closer than S145, three different men and one elephant, dust and pennants. WARNING: far-bank banners are red, not Greek blue (S145 has blue); the Greek block is not visible, only a distant dusty line. The video prompt should not mention the far bank. The elephant's head is cropped at the right edge.

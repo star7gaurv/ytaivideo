@@ -48,10 +48,10 @@
       "characters": [],
       "background_characters": [],
       "looks": {},
-      "status": "draft",
+      "status": "approved",
       "duration_s": 5,
       "panel_media": "2b4a56ff-b8c1-4970-a401-9cea077f14a9-0",
-      "note": "new panel generated 2026-12-20, awaiting owner approval"
+      "note": "new panel approved 2026-12-20 (owner: \"Approve S145, redo S145A\")"
     },
     {
       "id": "S138A",
@@ -64,8 +64,8 @@
       "looks": {},
       "status": "draft",
       "duration_s": 4.2,
-      "panel_media": "246364d2-e52b-4500-995f-66a156f3b467-0",
-      "note": "panel generated 2026-12-20, awaiting owner approval"
+      "panel_media": "18d5c50d-89fb-44c4-a8ed-60323d1cff06-0",
+      "note": "panel redone 2026-12-20 (nano-banana-2, 8 cr), awaiting owner approval"
     },
     {
       "id": "S139",
