@@ -474,3 +474,7 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 - NOT generated: S145 panel (old image still in place), S145A panel, S145 video, S145A video node (not created yet).
 - WARNING: S145A inherits framing and camera from its chain head (extreme-long, pan-right); its closeness comes from the action text only. S145A panel model is nano-banana-3 while S145 is nano-banana-2; align before generating.
 - Per rule 4 of the crowd rules, S145 is the test clip for army shots; view it before generating S148, S150, S156-S158.
+
+## 2026-12-20 S145 and S145A panels generated (owner approved 19 credits)
+- Place token removed from both panel prompts (the frontier place has no reference image, so the run was refused); setting is described in words. Panels: S145 `2b4a56ff-b8c1-4970-a401-9cea077f14a9-0` (nano-banana-2, 7 cr), S145A `246364d2-e52b-4500-995f-66a156f3b467-0` (nano-banana-3, 12 cr). Both awaiting owner approval; old S145 panel `e5364f25-...-0` kept as an earlier version.
+- Director review: S145 meets the crowd rules (large varied foreground group, fast river with white water, elephants, dust, pennants); WARNING: the Greek block is a thin strip at top left, faces in the foreground are similar, palette is very warm. S145A: WARNING clean, slightly illustrated look versus S145; far-bank Greek ranks and spears are evenly spaced (grid-like); framing is not much closer than S145 (copy risk).

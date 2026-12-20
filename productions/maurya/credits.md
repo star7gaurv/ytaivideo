@@ -68,3 +68,4 @@ S1 video redo (new map), Seedance 2.5, 720p, 5 s, job 8f3033b0: 35 Higgsfield cr
 
 2026-12-14: S151 (app) Megasthenes panel redo, nano-banana-2 1K, 9 credits (ScreenWeaver).
 2026-12-14: S151 (app) second redo (angle and bow), nano-banana-2 1K, 9 credits.
+- 2026-12-20: S145 panel 7 cr + S145A panel 12 cr = 19 cr (Scene 11 rework, not yet approved)
