@@ -65,7 +65,9 @@
       "status": "approved",
       "duration_s": 4.2,
       "panel_media": "18d5c50d-89fb-44c4-a8ed-60323d1cff06-0",
-      "note": "panel approved 2026-12-20 (owner: \"Approve S145A\")"
+      "note": "panel approved 2026-12-20 (owner: \"Approve S145A\")",
+      "video_media": "vid-2d292ffd-1f70-478b-a4eb-9f3f81b60dc6",
+      "video_status": "approved"
     },
     {
       "id": "S139",

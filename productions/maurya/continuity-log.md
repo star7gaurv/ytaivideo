@@ -491,3 +491,7 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 
 ## 2026-12-20 S145A video node created and run (80 cr)
 - Owner: "add next video node for s145a and generate ... with proper reference and elements"; "Approve 80 credits". Panel selection read back before the run: `18d5c50d-...-0`. Job `2d292ffd-1f70-478b-a4eb-9f3f81b60dc6`. No entity exists for Mauryan soldiers or elephants and the frontier place has no sheet image, so refs are art style + panel only. S145 video NOT rerun (owner order).
+
+## 2026-12-20 S145A video approved
+- Clip `vid-2d292ffd-...` viewed (contact sheet): three soldiers with different, staggered actions, elephant and mahout natural, pennants and river moving. Passes crowd rules 1-4 (first army/crowd test clip). Warnings: elephant enters from the right edge instead of being in frame at start; mahout scrambles late; faint regular ranks on the far bank haze (do not cut to it). Trim to 4.2 s at the timeline.
+- Rule 4 result: foreground-group panel plus motion-first prompt works on MAGI-2. S145 video still has no valid clip (80 cr clip was on the wrong panel).

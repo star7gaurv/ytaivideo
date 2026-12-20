@@ -137,3 +137,5 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-20: "S145 first" then "Approve draft" (S145 rework under the crowd rules). S145 (vault S138) cut from 9.2 s to 5 s with a slow pan right; new continuation shot S145A (vault S138A, 4.2 s) added after it; new panel prompts and a new motion-first video prompt. No generation is approved by this ruling; panel and video each need a credit estimate and approval.
 - 2026-12-20: "Approve S145, redo S145A" (new S145 panel `2b4a56ff-b8c1-4970-a401-9cea077f14a9-0` approved; S145A panel to be redone on nano-banana-2 with a tighter prompt, about 7 credits, estimate first).
 - 2026-12-20: "Approve S145A" (S145A panel `18d5c50d-89fb-44c4-a8ed-60323d1cff06-0` approved).
+
+- 2026-12-20: Owner approved the S145A video (job 2d292ffd, `vid-2d292ffd-1f70-478b-a4eb-9f3f81b60dc6`, MAGI-2 5 s). Quote: "Approve S145A". Director's trim to 4.2 s proposed in the same message.
