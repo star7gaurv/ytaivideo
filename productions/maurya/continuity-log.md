@@ -536,3 +536,12 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 ## 2026-12-20 S159 (vault S148, Scene 12) video prompt rewritten and applied; not generated
 - Node aiVideoGen-c6445d6f, HappyWan 720p, 8 s, camera crane unchanged. River boats at different speeds, smoke, carts, porters, field workers; no new structures. References: art style, panel, city sheet. No credits spent.
 - S158 rewrite offered and declined by owner; original prompt kept (static, generic crowd) - still a BLOCKER-class crowd shot if generated as is.
+
+## 2026-12-20 Scene 12 video prompts S160-S170 rewritten and applied; not generated
+- Nodes S160-S170 (HappyWan 720p, audio on, references unchanged). Each prompt: staggered different actions per person, named environment motion, lips closed, plain field-recording audio. No credits spent.
+- Camera fields: S160/S162/S163/S168/S169/S170 dolly-in; S161/S164/S166 pan-right; S165 pan-follow and S167 pan-right unchanged. Owner approved S160's change; the others followed "update all" and are reversible.
+- OPEN WARNING S167 (10 s, carved letters): the model may rewrite the lettering; prompt says letters never change; check the clip before use and consider 5-6 s.
+- OPEN WARNING S169 (18 s node, 12 s shot) and S170 (14 s node, 9-13 s shot): long clips with little change; trim node length before generation to save credits (owner decision).
+- OPEN WARNING S161 (4 s node vs 3.3 s shot), S162 (4 s node vs 2 s shot), S163 (4 s node vs 2 s shot): the nodes are longer than the shots; trim in the timeline.
+- OPEN WARNING S168: whisper shown by a cupped hand over the mouth to avoid lip-sync; audio set to street ambience only.
+- Panels S166 (crowd) and S164 (grain line) have no soldier/worker entities; panel is the only appearance reference.

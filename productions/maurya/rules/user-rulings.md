@@ -162,3 +162,6 @@ Owner: "yes" (S157 draft prompt and camera change to pan-left; no generation). T
 
 ## 2026-12-20 S158 skipped, S159 approved
 Owner: "leave this one... continue working on next prompt" (S158 rewrite not applied; original prompt stays). Then "ok" (S159 draft prompt, no camera change; no generation).
+
+## 2026-12-20 S160 approved; all Scene 12 prompts
+Owner: "ok.. update all the scene 12 prompts" (after the S160 draft with dolly-in). Prompts S160-S170 rewritten in the same house pattern and applied; camera fields changed where the prompt moves the camera (S160, S162, S163, S168, S169, S170 dolly-in; S161, S164, S166 pan-right). S158 stays unchanged ("leave this one"). No generation.
