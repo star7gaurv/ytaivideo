@@ -510,3 +510,7 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 - WARNING (long clip, little change): S169 18 s, S223 17 s, S179 15 s, S153 14 s, S170 14 s, S212 13 s.
 - WARNING (model): S149+ use HappyWan 720p, S143-S148 use MAGI-2 1080p, so Scene 11 changes quality mid-scene. Owner decision.
 - Too much action for the clip length: S154 (4 s).
+
+## 2026-12-20 S149 (vault S142) video prompt rewritten and applied; not generated
+- Prompt: open riverside canopy (the old "tent interior" contradicted the panel), staggered timed beats for Seleucus and Chandragupta, different actions for each officer and guard, named environment motion, closed lips. Camera field none -> dolly-in (shot 7144c41c). Panel unchanged. Node aiVideoGen-b4fec522 still HappyWan 720p, 9 s; MAGI-2 1080p suggested for faces, owner decision pending. No credits spent.
+- Template for the remaining 77 prompts; next: S150-S158 (S156/S157/S158 crowd and army rules).

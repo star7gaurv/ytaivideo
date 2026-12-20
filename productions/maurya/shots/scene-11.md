@@ -23,7 +23,7 @@ Closer on the near bank at @places.north_western_frontier_and_pataliputra_court,
 ## S141 | extreme-long | none | 8.7s
 The two armies clash in dust at @places.north_western_frontier_and_pataliputra_court, seen from afar. @characters.narrator (V.O.): "{{VO:दोनों शक्तियाँ टकराईं}}"
 
-## S142 | medium | none | 8.9s
+## S142 | medium | dolly-in | 8.9s
 @characters.seleucus and a now mature @characters.chandragupta sit across a low table and seal a treaty at @places.north_western_frontier_and_pataliputra_court. @characters.narrator keeps speaking
 
 ## S143 | extreme-long | pan-left | 7s

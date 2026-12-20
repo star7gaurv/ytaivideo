@@ -141,3 +141,6 @@ Newest rulings go at the bottom. Each is binding until the owner changes it.
 - 2026-12-20: Owner approved the S145A video (job 2d292ffd, `vid-2d292ffd-1f70-478b-a4eb-9f3f81b60dc6`, MAGI-2 5 s). Quote: "Approve S145A". Director's trim to 4.2 s proposed in the same message.
 
 - 2026-12-20: Owner declined to rerun the S145 video. Quote: "i dont want to rerun S145". The S145 node keeps the clip generated on the stale panel (`vid-e34ffe6d-...`); the panel and prompt stay approved in case the owner reverses.
+
+## 2026-12-20 S149 prompt rewrite
+Owner: "start with shot 149 ... add details so the video looks realistic not robotic or sloppy; people should not be identical; people movement should be unlike or different not in sync". Then "approv" (S149 draft prompt and camera change to dolly-in).

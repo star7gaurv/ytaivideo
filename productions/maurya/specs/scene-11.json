@@ -113,7 +113,7 @@
       "shot_id": "7144c41c-a2bb-45b8-99aa-e702dac5314c",
       "location": "frontier",
       "shot_value": "medium",
-      "camera": "static",
+      "camera": "dolly-in",
       "characters": [],
       "background_characters": [],
       "looks": {},
