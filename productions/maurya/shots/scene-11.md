@@ -41,7 +41,7 @@ Calcutta, 1793: by candlelight in @places.calcutta_study, a scholar, William Jon
 ## S147D | medium-long | dolly-in | 4s
 At a frontier gate at @places.north_western_mountain_pass, a Greek envoy's caravan passes through peacefully while Greek and Mauryan guards stand at ease side by side. @characters.narrator (V.O.): "उधर सेल्यूकस से मित्रता के बाद पश्चिमी सीमा सुरक्षित हो चुकी थी,"
 
-## S147E | medium | none | 5.1s
+## S147E | medium | dolly-in | 5.1s
 In his chamber at @places.pataliputra_court_and_streets, @characters.chandragupta lays his sword aside and draws a stack of palm-leaf records towards him by lamplight. @characters.narrator (V.O.): "और अब समय था इस विशाल साम्राज्य को सँभालने का।"
 
 ## S147A | extreme-long | none | 3s

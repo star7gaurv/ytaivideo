@@ -523,3 +523,6 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 ## 2026-12-20 S154 (vault S147D) video prompt rewritten and applied; not generated
 - Node aiVideoGen-8855bdcf, HappyWan 720p, 4 s. Camera static -> dolly-in (shot 058cfd3d). Prompt follows the panel (warm afternoon, dry hills; old text said "clear daylight"), a different action for each of four guards, envoy, porters and camels, closed lips. Panel unchanged. No credits spent.
 - Skipped so far in order: S151, S152, S153 (owner chose S154).
+
+## 2026-12-20 S155 (vault S147E) video prompt rewritten and applied; not generated
+- Node aiVideoGen-7fed5ff5, HappyWan 720p, 6 s. Camera static -> dolly-in (shot 4c853487). Prompt starts from the panel's end pose (sword already at table edge), separate beats for each hand, gaze, curtain, wavering lamp light, closed lips. Panel unchanged. No credits spent.
