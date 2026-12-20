@@ -173,3 +173,6 @@ Owner: "these shot length is as per the voiceover. if i shorten the length of sh
 Owner: "improvise shot 184... i can see dhanand sitting beind on the throne. remove him and rewrite this prompt with detail", then "add it there" (add the no-crowned-figure line to the panel prompt). Panel prompt edited in ScreenWeaver (free edit); panel not yet regenerated; video prompt draft not yet applied.
 
 Owner (same shot): "but empty throne should be there". Panel prompt reworded: the gilded throne stands EMPTY on its dais, clearly visible, nobody on it; no crowned figure. Not regenerated yet.
+
+## 2026-12-20 S185 (vault S172, Scene 14) panel: three ministers look alike
+Owner: "in S185 all three look similar", then "update" (apply the new panel prompt with three clearly different men). Panel prompt updated in ScreenWeaver (free edit); panel not yet regenerated; video prompt draft held until the new panel is approved.

@@ -550,3 +550,7 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 - Defect: a crowned figure stood behind the princes in the selected panel (653df8bc-...-0), wrong after the king's death. Added to the panel prompt: "The late king is dead: no throne, no seated or standing king and no crowned figure anywhere in the frame; behind the princes only the red and ochre curtains and the empty dais."
 - Video node b6fd0627 keeps its old prompt until the panel is redone and approved. A video prompt cannot remove a figure that is in the panel.
 - S184 panel prompt reworded 2026-12-20 per owner: empty throne must stay visible on the dais between the curtains; no crowned figure anywhere. Estimate for panel redo 9 credits (max 11), awaiting owner approval.
+
+## 2026-12-20 S185 (vault S172) panel prompt rewritten; not regenerated
+- Defect: the three ministers in the selected panel (ce86ae71-...-0) share one face, age, build and expression. Panel prompt now describes three different men (about 65 white-bearded thin; about 45 heavy clean-shaven round-faced, ochre; about 35 lean moustached, grey-green turban) with three different expressions. Estimate for redo about 9 credits, awaiting owner approval.
+- Video node fd1522f5 keeps its old prompt until the new panel is approved; draft video prompt (dolly-in, staggered whisper/listen actions, hand over mouth) is in the chat history only.
