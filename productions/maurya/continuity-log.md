@@ -526,3 +526,6 @@ Read-only review, nothing changed in ScreenWeaver. Findings:
 
 ## 2026-12-20 S155 (vault S147E) video prompt rewritten and applied; not generated
 - Node aiVideoGen-7fed5ff5, HappyWan 720p, 6 s. Camera static -> dolly-in (shot 4c853487). Prompt starts from the panel's end pose (sword already at table edge), separate beats for each hand, gaze, curtain, wavering lamp light, closed lips. Panel unchanged. No credits spent.
+
+## 2026-12-20 S156 (vault S147A) video prompt rewritten and applied; not generated
+- Node aiVideoGen-ca3b0f9d, HappyWan 720p, 4 s. Camera static -> dolly-in (shot 4ff8c322). Old "still and watchful" removed (crowd rule 3); four guards each with a different action, drifting mist, blowing snow, creeping light. Panel unchanged. No credits spent.

@@ -44,7 +44,7 @@ At a frontier gate at @places.north_western_mountain_pass, a Greek envoy's carav
 ## S147E | medium | dolly-in | 5.1s
 In his chamber at @places.pataliputra_court_and_streets, @characters.chandragupta lays his sword aside and draws a stack of palm-leaf records towards him by lamplight. @characters.narrator (V.O.): "और अब समय था इस विशाल साम्राज्य को सँभालने का।"
 
-## S147A | extreme-long | none | 3s
+## S147A | extreme-long | dolly-in | 3s
 At dawn, Mauryan soldiers in saffron and cream guard a snowy mountain pass of the Hindu Kush at @places.north_western_mountain_pass. @characters.narrator (V.O.): "अब साम्राज्य पश्चिम में हिंदूकुश से लेकर"
 
 ## S147B | extreme-long | none | 2.1s
