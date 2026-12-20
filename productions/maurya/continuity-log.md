@@ -488,3 +488,6 @@ Owner: river fake, soldiers stand still like robots; HappyWan retry with the sam
 - Fix applied (free): `set_shot_panel` selected the approved panels, S145 `2b4a56ff-...-0` and S145A `18d5c50d-...-0`.
 - The 80 cr clip is NOT a valid test of the new panel and is not judged against the crowd rules. A new run needs a new estimate and approval.
 - Lesson: after regenerating a panel, always read back the selected output (get_group) and compare with the approved media id BEFORE any video run.
+
+## 2026-12-20 S145A video node created and run (80 cr)
+- Owner: "add next video node for s145a and generate ... with proper reference and elements"; "Approve 80 credits". Panel selection read back before the run: `18d5c50d-...-0`. Job `2d292ffd-1f70-478b-a4eb-9f3f81b60dc6`. No entity exists for Mauryan soldiers or elephants and the frontier place has no sheet image, so refs are art style + panel only. S145 video NOT rerun (owner order).

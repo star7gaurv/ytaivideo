@@ -71,3 +71,4 @@ S1 video redo (new map), Seedance 2.5, 720p, 5 s, job 8f3033b0: 35 Higgsfield cr
 - 2026-12-20: S145 panel 7 cr + S145A panel 12 cr = 19 cr (Scene 11 rework, not yet approved)
 - 2026-12-20: S145A panel redo 8 cr (total rework so far 27 cr)
 - 2026-12-20: S145 video 80 cr, generated from a stale panel (invalid); total rework spend 107 cr
+- 2026-12-20: S145A video 80 cr (job 2d292ffd); total rework spend 187 cr

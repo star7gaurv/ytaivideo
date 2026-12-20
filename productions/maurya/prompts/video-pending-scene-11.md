@@ -25,7 +25,11 @@ Wide shot from the near bank, slow pan right along the river, clear daylight. Fo
 ```
 
 ## S145A
-Shot 4.2 s. Video node not created yet; prompt to be written after its panel is approved.
+Shot 4.2 s, node 5 s (trim to 4.2). MAGI-2 1080p. Node `aiVideoGen-29580cf0-a777-41cf-9a88-5d0e81cad32a`, refs: @#ad-text and the S145A panel only (selected panel verified `18d5c50d-...-0`). Far bank left out (red banners).
+
+```
+Closer eye-level shot on the near bank, slow pan right, clear late-morning daylight. Three Mauryan front-rank soldiers in saffron and cream fill the left half, each doing something different: one adjusts his grip on his spear and glances at the man beside him, one shifts his weight and looks out across the water, one tightens a shield strap. A war elephant at the right steps forward, its trunk lifting, the mahout leaning forward on its neck. Orange pennants snap at different rhythms, dust drifts across the sand. The far bank stays a soft out-of-focus haze. No two figures move alike. Style: @#ad-text Open on exactly the composition of @#shot-32b1fd14-c601-4a3a-b711-7d13ef13be2d-story-gen and keep its architecture, costumes, props and light as shown. Natural weight and speed, one continuous take, no cuts. No one speaks to camera and there is no lip-synced speech. Audio: a plain field recording of wind, cloth, armour and an elephant's low footfall, and nothing else. No narration, no voice-over, no spoken words, no singing, no music, no score, no instruments, no drums, no chanting. No text, no new characters, no gore.
+```
 
 
 ## S146
